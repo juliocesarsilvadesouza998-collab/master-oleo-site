@@ -1,3 +1,20 @@
+|## 2026-11-30 14:45 (Atendente IA - cron tick #321 - segunda-feira)
+
+### Diagnóstico do ciclo
+- ✅ sync_formspree.py — 142 bounces cache, 0 notificações Formspree novas (OK)
+- ✅ corrigir_emails.py — 0 bounces novos (todos os 142 já tentados; nenhum bounce novo)
+- ✅ prospecao_followup.py — 0 follow-ups processados (fila zerada)
+- ✅ bot_oleo.py send_sequence — sequência processada, 0 envios novos (fila drenada)
+- ✅ bot_oleo.py check-replies — 0 respostas (replies_pending.json vazio)
+- ⏭️ proposta_contrato/relatorio_ESG — não acionados (0 leads com volume ou solicitação)
+- 🔴 **66º dia sem respostas humanas** (última: Tauste 30/09)
+- 🔴 Fila de prospecção zerada — sem fonte gratuita para repor
+
+### Observações
+Sistema SMTP/IMAP OK. 521 leads (325 ativos, 24 respondidos). 13 leads QUENTES parados — todos dependem de ação humana (WhatsApp/telefone). Nada novo neste ciclo. Lead inbound WhatsApp (indústria 6-25t/ano) atendido por Júlio 25/11 — aguarda retorno.
+
+---
+
 |## 2026-11-26 17:34 (Atendente IA - cron tick #303 - quinta-feira)
 
 ### Diagnóstico do ciclo
