@@ -1,0 +1,1007 @@
+[
+ {
+  "razao_social": "Sendas Distribuidora S.A. (Assaí Atacadista)",
+  "perfil": "1",
+  "segmento": "Cash & carry / atacarejo de alimentos",
+  "cidade": "Campinas",
+  "uf": "SP",
+  "cnpj": "",
+  "telefone": "(19) 3274-3100",
+  "telefone_tipo": "fixo",
+  "site": "https://www.assai.com.br/",
+  "email_publicado": "",
+  "contato_area": "",
+  "fonte_url": "https://www.assai.com.br/loja/assai-campinas",
+  "unidades": [
+   {
+    "loja": "Assaí Campinas Centro",
+    "endereco": "Av. Senador Saraiva, 835",
+    "telefone": "(19) 3274-3100",
+    "televendas": "(19) 99647-2032"
+   }
+  ]
+ },
+ {
+  "razao_social": "Sendas Distribuidora S.A. (Assaí Atacadista)",
+  "perfil": "1",
+  "segmento": "Cash & carry / atacarejo de alimentos",
+  "cidade": "Sorocaba",
+  "uf": "SP",
+  "cnpj": "",
+  "telefone": "(15) 3219-6700",
+  "telefone_tipo": "fixo",
+  "site": "https://www.assai.com.br/",
+  "email_publicado": "",
+  "contato_area": "",
+  "fonte_url": "https://www.assai.com.br/cidades/sorocaba",
+  "unidades": [
+   {
+    "loja": "Assaí Sorocaba Campolim",
+    "endereco": "Rua Sra. Maria Ap. Pessutti Milego, 250",
+    "telefone": "(15) 3219-6700",
+    "televendas": "(15) 99649-3136"
+   },
+   {
+    "loja": "Assaí Sorocaba Santa Rosália",
+    "endereco": "Rua Maria Cinto Biaggi, 164",
+    "telefone": "(15) 3219-6100"
+   },
+   {
+    "loja": "Assaí Sorocaba Itavuvu",
+    "endereco": "Av. Itavuvu, 1766",
+    "telefone": "(15) 3239-3204"
+   }
+  ]
+ },
+ {
+  "razao_social": "Atacadão S.A.",
+  "perfil": "1",
+  "segmento": "Cash & carry / atacarejo de alimentos",
+  "cidade": "Campinas",
+  "uf": "SP",
+  "cnpj": "75.315.333/0023-14",
+  "telefone": "(19) 3716-8480",
+  "telefone_tipo": "fixo",
+  "site": "https://www.atacadao.com.br/",
+  "email_publicado": "",
+  "contato_area": "",
+  "fonte_url": "https://www.atacadao.com.br/",
+  "unidades": [
+   {
+    "loja": "Atacadão Campinas Dom Pedro",
+    "endereco": "Rod. Dom Pedro I, km 139,9",
+    "telefone": "(19) 3716-8480"
+   },
+   {
+    "loja": "Atacadão Campinas Dunlop",
+    "endereco": "Av. Império do Sol Nascente, 6946",
+    "telefone": "(19) 3727-1900"
+   },
+   {
+    "loja": "Atacadão Campinas Jd. Yeda",
+    "endereco": "Av. Ruy Rodrigues, 3100",
+    "telefone": "(19) 3723-2044"
+   },
+   {
+    "loja": "Atacadão Piracicaba",
+    "endereco": "Rua Ricardo Melotto, 578",
+    "telefone": "(19) 3415-9725",
+    "cidade": "Piracicaba"
+   }
+  ]
+ },
+ {
+  "razao_social": "Tenda Atacado S.A.",
+  "perfil": "1",
+  "segmento": "Cash & carry / atacarejo de alimentos",
+  "cidade": "Campinas",
+  "uf": "SP",
+  "cnpj": "01.157.555/0010-03",
+  "telefone": "(19) 3716-8700",
+  "telefone_tipo": "fixo",
+  "site": "https://www.tendaatacado.com.br/",
+  "email_publicado": "",
+  "contato_area": "",
+  "fonte_url": "https://www.encontracampinas.com.br/sobre/tenda-atacado-campinas/",
+  "unidades": [
+   {
+    "loja": "Tenda Campinas Dom Pedro (Ceasa)",
+    "endereco": "Rod. D. Pedro I, km 140,5",
+    "telefone": "(19) 3716-8700"
+   },
+   {
+    "loja": "Tenda Campinas Amoreiras",
+    "endereco": "Rua João Felipe Xavier da Silva, 68-190",
+    "telefone": "(19) 3772-4999"
+   },
+   {
+    "loja": "Tenda Sorocaba Itavuvu",
+    "endereco": "Av. Itavuvu, 2182",
+    "cnpj": "01.157.555/0054-16"
+   }
+  ]
+ },
+ {
+  "razao_social": "Roldão Atacadista",
+  "perfil": "1",
+  "segmento": "Atacadista de alimentos / cash & carry",
+  "cidade": "Campinas",
+  "uf": "SP",
+  "cnpj": "",
+  "telefone": "(19) 3772-1790",
+  "telefone_tipo": "fixo",
+  "site": "https://roldaopay.com.br/lojas/",
+  "email_publicado": "",
+  "contato_area": "",
+  "fonte_url": "https://roldaopay.com.br/lojas/",
+  "unidades": [
+   {
+    "loja": "Roldão Campinas",
+    "endereco": "Rua Padre José de Quadros, 244 - Parque Industrial",
+    "telefone": "(19) 3772-1790"
+   },
+   {
+    "loja": "Roldão Salto",
+    "endereco": "Av. Getúlio Vargas, 1000",
+    "telefone": "(11) 3164-3522",
+    "cidade": "Salto"
+   },
+   {
+    "loja": "Roldão Itu",
+    "endereco": "Itu/SP",
+    "telefone": ""
+   },
+   {
+    "loja": "Roldão Sorocaba",
+    "endereco": "Av. Ipanema, 3865 - Jd. Novo Horizonte",
+    "telefone": "",
+    "cidade": "Sorocaba"
+   }
+  ]
+ },
+ {
+  "razao_social": "Higa Atacado",
+  "perfil": "1",
+  "segmento": "Atacadista de alimentos / cash & carry",
+  "cidade": "Campinas",
+  "uf": "SP",
+  "cnpj": "",
+  "telefone": "(19) 3716-8681",
+  "telefone_tipo": "fixo",
+  "site": "https://www.higa.com.br/contato",
+  "email_publicado": "",
+  "contato_area": "",
+  "fonte_url": "https://www.higa.com.br/lojas",
+  "unidades": [
+   {
+    "loja": "Higa Atacado Campinas Amarais",
+    "telefone": "(19) 3716-8681"
+   },
+   {
+    "loja": "Higa Atacado Campinas Bela Aliança",
+    "telefone": "(19) 3009-5050"
+   },
+   {
+    "loja": "Higa Atacado Sorocaba",
+    "endereco": "Av. Juvenal de Campos, 550",
+    "telefone": "(15) 3218-7901",
+    "cidade": "Sorocaba"
+   }
+  ]
+ },
+ {
+  "razao_social": "Savegnago-Supermercados Ltda (Paulistão Atacadista)",
+  "perfil": "1",
+  "segmento": "Atacarejo / atacadista de alimentos",
+  "cidade": "Campinas",
+  "uf": "SP",
+  "cnpj": "71.322.150/0088-10",
+  "telefone": "(19) 3268-1741",
+  "telefone_tipo": "fixo",
+  "site": "https://www.paulistaosupermercados.com.br/",
+  "email_publicado": "",
+  "contato_area": "",
+  "fonte_url": "https://www.econodata.com.br/consulta-empresa/71322150008810-savegnagosupermercados-ltda",
+  "unidades": [
+   {
+    "loja": "Paulistão Atacadista Campinas",
+    "endereco": "Av. Ruy Rodrigues, 4580 - Cidade Satélite Íris",
+    "telefone": "(19) 3268-1741"
+   },
+   {
+    "loja": "Paulistão Supermercados Campinas",
+    "endereco": "Rua Sílvio Rizzardo, 925",
+    "telefone": "(19) 3268-1741"
+   }
+  ]
+ },
+ {
+  "razao_social": "Grupo Mega (Mega Atacarejo)",
+  "perfil": "1",
+  "segmento": "Atacarejo / atacadista de alimentos",
+  "cidade": "Sorocaba",
+  "uf": "SP",
+  "cnpj": "",
+  "telefone": "(15) 3229-0000",
+  "telefone_tipo": "fixo",
+  "site": "https://rhmega.com.br/sobre/",
+  "email_publicado": "",
+  "contato_area": "",
+  "fonte_url": "https://rhmega.com.br/sobre/",
+  "unidades": [
+   {
+    "loja": "Mega Sorocaba/Itupeva",
+    "telefone": "(15) 3229-0000"
+   },
+   {
+    "loja": "Mega Campinas",
+    "telefone": "(19) 3307-7976"
+   }
+  ]
+ },
+ {
+  "razao_social": "Avec Campinas Distribuidora de Alimentos",
+  "perfil": "2",
+  "segmento": "Distribuidora de food service (restaurantes, conveniências, cozinhas industriais)",
+  "cidade": "Campinas",
+  "uf": "SP",
+  "cnpj": "",
+  "telefone": "(19) 3728-2200",
+  "telefone_tipo": "fixo",
+  "site": "https://aveccampinas.com.br/food-service/",
+  "email_publicado": "avec@aveccampinas.com.br",
+  "contato_area": "",
+  "fonte_url": "https://aveccampinas.com.br/food-service/"
+ },
+ {
+  "razao_social": "Brasil Food Services",
+  "perfil": "2",
+  "segmento": "Distribuidora de food service",
+  "cidade": "Campinas",
+  "uf": "SP",
+  "cnpj": "",
+  "telefone": "(19) 3342-4736",
+  "telefone_tipo": "fixo",
+  "site": "http://brasilfoodservices.com.br/Contato/",
+  "email_publicado": "comercial@brasilfoodservices.com.br",
+  "contato_area": "comercial",
+  "fonte_url": "http://brasilfoodservices.com.br/Contato/"
+ },
+ {
+  "razao_social": "Formaggio Distribuidora",
+  "perfil": "2",
+  "segmento": "Distribuidora de alimentos p/ padarias, restaurantes, hotéis, fast-foods",
+  "cidade": "Campinas",
+  "uf": "SP",
+  "cnpj": "",
+  "telefone": "(19) 3276-7733",
+  "telefone_tipo": "fixo",
+  "site": "https://www.formaggiodistribuidora.com.br/",
+  "email_publicado": "",
+  "contato_area": "",
+  "fonte_url": "https://www.formaggiodistribuidora.com.br/"
+ },
+ {
+  "razao_social": "Apetito Foods",
+  "perfil": "2",
+  "segmento": "Distribuidora de food service (restaurante, churrascaria, hotel, buffet)",
+  "cidade": "Campinas",
+  "uf": "SP",
+  "cnpj": "",
+  "telefone": "(19) 3781-7979",
+  "telefone_tipo": "fixo",
+  "site": "https://www.apetitofoods.com.br/",
+  "email_publicado": "",
+  "contato_area": "",
+  "fonte_url": "https://www.apetitofoods.com.br/"
+ },
+ {
+  "razao_social": "Nova Atacado Importação e Exportação Ltda",
+  "perfil": "2",
+  "segmento": "Distribuidora food service / atacado e varejo de alimentos",
+  "cidade": "Valinhos",
+  "uf": "SP",
+  "cnpj": "05.192.092/0001-72",
+  "telefone": "(19) 99943-9111",
+  "telefone_tipo": "celular",
+  "site": "https://novaatacadoevarejo.com.br/",
+  "email_publicado": "",
+  "contato_area": "",
+  "fonte_url": "https://www.econodata.com.br/consulta-empresa/05192092000172-nova-atacado-importacao-e-exportacao-ltda"
+ },
+ {
+  "razao_social": "Dalle Distribuidora de Alimentos",
+  "perfil": "2",
+  "segmento": "Distribuidora de alimentos e bebidas (varejo e food service)",
+  "cidade": "Sorocaba",
+  "uf": "SP",
+  "cnpj": "",
+  "telefone": "(15) 3313-3184",
+  "telefone_tipo": "fixo",
+  "site": "https://dalledistribuidora.com.br/",
+  "email_publicado": "",
+  "contato_area": "",
+  "fonte_url": "https://dalledistribuidora.com.br/"
+ },
+ {
+  "razao_social": "Rocha Distribuidora",
+  "perfil": "2",
+  "segmento": "Distribuidora de alimentos / food service",
+  "cidade": "Sorocaba",
+  "uf": "SP",
+  "cnpj": "",
+  "telefone": "(15) 3227-9696",
+  "telefone_tipo": "fixo",
+  "site": "https://www.rochadist.com.br/",
+  "email_publicado": "",
+  "contato_area": "",
+  "fonte_url": "https://www.rochadist.com.br/"
+ },
+ {
+  "razao_social": "Brancatti Distribuidora",
+  "perfil": "2",
+  "segmento": "Distribuidora de alimentos e bebidas de grandes marcas",
+  "cidade": "Piracicaba",
+  "uf": "SP",
+  "cnpj": "",
+  "telefone": "(19) 99768-0821",
+  "telefone_tipo": "celular",
+  "site": "https://brancatti.com.br/",
+  "email_publicado": "",
+  "contato_area": "",
+  "fonte_url": "https://brancatti.com.br/"
+ },
+ {
+  "razao_social": "Nutricesta Comércio de Alimentos",
+  "perfil": "2",
+  "segmento": "Distribuidora de food & beverage service",
+  "cidade": "Piracicaba",
+  "uf": "SP",
+  "cnpj": "",
+  "telefone": "(19) 3434-8305",
+  "telefone_tipo": "fixo",
+  "site": "",
+  "email_publicado": "",
+  "contato_area": "",
+  "fonte_url": "https://saborcidade.com/fornecedores/piracicaba/distribuidoras/nutricesta-comercio-de-alimentos"
+ },
+ {
+  "razao_social": "MLEMOS Distribuidora",
+  "perfil": "2",
+  "segmento": "Distribuidora de bebidas e alimentos p/ estabelecimentos",
+  "cidade": "Piracicaba",
+  "uf": "SP",
+  "cnpj": "",
+  "telefone": "(19) 3411-0222",
+  "telefone_tipo": "fixo",
+  "site": "https://mlemosdistribuidora.com.br/",
+  "email_publicado": "",
+  "contato_area": "",
+  "fonte_url": "https://mlemosdistribuidora.com.br/"
+ },
+ {
+  "razao_social": "JCA Foods (Junior Food Service Campinas)",
+  "perfil": "2",
+  "segmento": "Distribuidor food service",
+  "cidade": "Campinas",
+  "uf": "SP",
+  "cnpj": "",
+  "telefone": "(19) 2515-8085",
+  "telefone_tipo": "fixo",
+  "site": "https://junior.com.br/sao-paulo/",
+  "email_publicado": "",
+  "contato_area": "",
+  "fonte_url": "https://junior.com.br/sao-paulo/"
+ },
+ {
+  "razao_social": "Sabor Gourmet Brasileiro Refeições Coletivas",
+  "perfil": "3",
+  "segmento": "Refeições coletivas / catering corporativo",
+  "cidade": "Campinas",
+  "uf": "SP",
+  "cnpj": "",
+  "telefone": "(19) 3829-8000",
+  "telefone_tipo": "fixo",
+  "site": "https://www.saborgourmetbr.com.br/",
+  "email_publicado": "comercial@saborgourmetbr.com.br",
+  "contato_area": "comercial",
+  "fonte_url": "https://www.saborgourmetbr.com.br/"
+ },
+ {
+  "razao_social": "Degusta Nutrição (Refeições para Empresas)",
+  "perfil": "3",
+  "segmento": "Refeições coletivas / cozinha industrial / restaurante corporativo",
+  "cidade": "Campinas",
+  "uf": "SP",
+  "cnpj": "",
+  "telefone": "(19) 99846-7033",
+  "telefone_tipo": "celular",
+  "site": "https://degustanutricao.com.br/contato/",
+  "email_publicado": "comercial@degustanutricao.com",
+  "contato_area": "comercial",
+  "fonte_url": "https://degustanutricao.com.br/contato/"
+ },
+ {
+  "razao_social": "Rede Alimentare (Alimentação Coletiva)",
+  "perfil": "3",
+  "segmento": "Alimentação coletiva / restaurantes corporativos",
+  "cidade": "Campinas",
+  "uf": "SP",
+  "cnpj": "",
+  "telefone": "(19) 2512-1414",
+  "telefone_tipo": "fixo",
+  "site": "https://redealimentare.com.br/contato/",
+  "email_publicado": "contratos@redealimentare.com.br",
+  "contato_area": "contratos",
+  "fonte_url": "https://redealimentare.com.br/contato/"
+ },
+ {
+  "razao_social": "Sodexo do Brasil Comercial S.A.",
+  "perfil": "3",
+  "segmento": "Refeições coletivas / catering industrial",
+  "cidade": "Campinas",
+  "uf": "SP",
+  "cnpj": "49.930.514/0262-82",
+  "telefone": "(19) 99797-7646",
+  "telefone_tipo": "celular",
+  "site": "https://br.sodexo.com/",
+  "email_publicado": "legalizacoes.fms.br@sodexo.com",
+  "contato_area": "",
+  "fonte_url": "https://www.datastone.com.br/consulta/empresa/49930514026282-sodexo-do-brasil-comercial"
+ },
+ {
+  "razao_social": "Habib's (rede)",
+  "perfil": "4",
+  "segmento": "Rede de fast-food (árabe/frituras)",
+  "cidade": "Campinas",
+  "uf": "SP",
+  "cnpj": "",
+  "telefone": "(19) 3255-0404",
+  "telefone_tipo": "fixo",
+  "site": "https://www.habibs.com.br/",
+  "email_publicado": "",
+  "contato_area": "",
+  "fonte_url": "https://www.encontracampinas.com.br/sobre/habibs-campinas/",
+  "unidades": [
+   {
+    "loja": "Habib's Cambuí",
+    "endereco": "Av. José de Souza Campos, 1104",
+    "telefone": "(19) 3255-0404"
+   },
+   {
+    "loja": "Habib's Jd. Londres",
+    "endereco": "Rua Oswaldo Oscar Barthelson, 1057",
+    "telefone": "(19) 3229-9100"
+   },
+   {
+    "loja": "Habib's Pq. Dom Pedro",
+    "endereco": "Av. Guilherme Campos, 500",
+    "telefone": "(19) 3756-9540"
+   },
+   {
+    "loja": "Habib's Guanabara",
+    "endereco": "Av. Barão de Itapura, 1605",
+    "telefone": "(19) 3365-4241"
+   },
+   {
+    "loja": "Habib's Sorocaba",
+    "endereco": "R. Porphyrio Loureiro, 103",
+    "telefone": "(15) 3234-7702",
+    "cidade": "Sorocaba"
+   }
+  ]
+ },
+ {
+  "razao_social": "Frango a Tropelado",
+  "perfil": "4",
+  "segmento": "Rede de restaurantes (frango/frituras) - Campinas",
+  "cidade": "Campinas",
+  "uf": "SP",
+  "cnpj": "",
+  "telefone": "(19) 3242-9838",
+  "telefone_tipo": "fixo",
+  "site": "https://frangoatropelado.com.br/unidades/",
+  "email_publicado": "",
+  "contato_area": "",
+  "fonte_url": "https://frangoatropelado.com.br/unidades/",
+  "unidades": [
+   {
+    "loja": "Un. Castelo",
+    "telefone": "(19) 3242-9838"
+   },
+   {
+    "loja": "Un. Primavera",
+    "telefone": "(19) 3256-8883"
+   },
+   {
+    "loja": "Un. Baden Powell",
+    "telefone": "(19) 3278-2177"
+   }
+  ]
+ },
+ {
+  "razao_social": "Discamp",
+  "perfil": "4",
+  "segmento": "Rede de restaurantes - Campinas/região",
+  "cidade": "Campinas",
+  "uf": "SP",
+  "cnpj": "",
+  "telefone": "(19) 3232-7279",
+  "telefone_tipo": "fixo",
+  "site": "https://discamp.com.br/contato/",
+  "email_publicado": "",
+  "contato_area": "",
+  "fonte_url": "https://discamp.com.br/contato/",
+  "unidades": [
+   {
+    "loja": "Discamp Ponte Preta",
+    "telefone": "(19) 3232-7279"
+   },
+   {
+    "loja": "Discamp Castelo",
+    "telefone": "(19) 3232-9255"
+   },
+   {
+    "loja": "Discamp Paulínia",
+    "telefone": "(19) 3844-0519"
+   }
+  ]
+ },
+ {
+  "razao_social": "Patropi Lanches",
+  "perfil": "4",
+  "segmento": "Rede de lanches/restaurante - Campinas",
+  "cidade": "Campinas",
+  "uf": "SP",
+  "cnpj": "",
+  "telefone": "(19) 3396-8786",
+  "telefone_tipo": "fixo",
+  "site": "https://www.patropilanches.com.br/lojas-contato",
+  "email_publicado": "",
+  "contato_area": "",
+  "fonte_url": "https://www.patropilanches.com.br/lojas-contato",
+  "unidades": [
+   {
+    "loja": "Patropi Princesa",
+    "telefone": "(19) 3396-8786"
+   },
+   {
+    "loja": "Patropi Ayrton Senna",
+    "telefone": "(19) 3365-3446"
+   }
+  ]
+ },
+ {
+  "razao_social": "Hotéis Royal Palm Plaza Ltda (Royal Palm Plaza Resort)",
+  "perfil": "5",
+  "segmento": "Resort/hotel com restaurante e centro de convenções",
+  "cidade": "Campinas",
+  "uf": "SP",
+  "cnpj": "",
+  "telefone": "(19) 2117-8000",
+  "telefone_tipo": "fixo",
+  "site": "https://royalpalm.com.br/",
+  "email_publicado": "guestservice@royalpalm.com.br",
+  "contato_area": "",
+  "fonte_url": "https://royalpalm.com.br/en/hoteis/royal-palm-plaza-resort/"
+ },
+ {
+  "razao_social": "Hotel Fazenda Brisa Itu",
+  "perfil": "5",
+  "segmento": "Hotel fazenda com restaurante",
+  "cidade": "Itu",
+  "uf": "SP",
+  "cnpj": "",
+  "telefone": "(11) 2178-2525",
+  "telefone_tipo": "fixo",
+  "site": "https://www.hotelfazendabrisaitu.com.br/contato",
+  "email_publicado": "reservas@hotelfazendabrisaitu.com.br",
+  "contato_area": "reservas",
+  "fonte_url": "https://www.hotelfazendabrisaitu.com.br/contato"
+ },
+ {
+  "razao_social": "Grand Hotel Royal (Atlantica)",
+  "perfil": "5",
+  "segmento": "Hotel com restaurante e serviço de banquetes",
+  "cidade": "Sorocaba",
+  "uf": "SP",
+  "cnpj": "",
+  "telefone": "(15) 2102-8900",
+  "telefone_tipo": "fixo",
+  "site": "http://www.grandhotelroyal.com.br/",
+  "email_publicado": "",
+  "contato_area": "eventos",
+  "fonte_url": "http://www.grandhotelroyal.com.br/"
+ },
+ {
+  "razao_social": "S.G.P. Hotel Ltda (Golden Park Sorocaba e Convenções)",
+  "perfil": "5",
+  "segmento": "Hotel com restaurante e centro de convenções (1.200 pessoas)",
+  "cidade": "Sorocaba",
+  "uf": "SP",
+  "cnpj": "24.772.199/0001-34",
+  "telefone": "(15) 3218-6969",
+  "telefone_tipo": "fixo",
+  "site": "https://sites.nacionalinn.com.br/hotel-sorocaba/golden-park",
+  "email_publicado": "reservas@goldenparksorocaba.com.br",
+  "contato_area": "",
+  "fonte_url": "https://sites.nacionalinn.com.br/hotel-sorocaba/golden-park"
+ },
+ {
+  "razao_social": "Hotel Vila Rica Campinas",
+  "perfil": "5",
+  "segmento": "Hotel com restaurante (Le Jardin) e eventos",
+  "cidade": "Campinas",
+  "uf": "SP",
+  "cnpj": "",
+  "telefone": "(19) 3114-8900",
+  "telefone_tipo": "fixo",
+  "site": "https://www.hoteisvilaricacampinas.com.br/",
+  "email_publicado": "reservascpq@hotelvilarica.com.br",
+  "contato_area": "",
+  "fonte_url": "https://www.hoteisvilaricacampinas.com.br/"
+ },
+ {
+  "razao_social": "Premium Hotel Campinas",
+  "perfil": "5",
+  "segmento": "Hotel com restaurante e 27 salas de eventos",
+  "cidade": "Campinas",
+  "uf": "SP",
+  "cnpj": "",
+  "telefone": "(19) 3781-8000",
+  "telefone_tipo": "fixo",
+  "site": "https://hotelpremiumcampinas.com.br/",
+  "email_publicado": "contato@hotelpremiumcampinas.com.br",
+  "contato_area": "",
+  "fonte_url": "https://hotelpremiumcampinas.com.br/"
+ },
+ {
+  "razao_social": "Intercity Hotels (Hotel Intercity Campinas)",
+  "perfil": "5",
+  "segmento": "Hotel com restaurante e centro de eventos",
+  "cidade": "Campinas",
+  "uf": "SP",
+  "cnpj": "",
+  "telefone": "(19) 3733-7700",
+  "telefone_tipo": "fixo",
+  "site": "https://www.intercityhoteis.com.br/hotel-campinas/hotel-intercity-campinas",
+  "email_publicado": "",
+  "contato_area": "",
+  "fonte_url": "https://www.intercityhoteis.com.br/hotel-campinas/hotel-intercity-campinas"
+ },
+ {
+  "razao_social": "Novotel Sorocaba (Accor)",
+  "perfil": "5",
+  "segmento": "Hotel com restaurante e salas de eventos",
+  "cidade": "Sorocaba",
+  "uf": "SP",
+  "cnpj": "",
+  "telefone": "(15) 3500-1850",
+  "telefone_tipo": "fixo",
+  "site": "https://all.accor.com/hotel/9456/index.pt-br.shtml",
+  "email_publicado": "h9456-re@accor.com",
+  "contato_area": "",
+  "fonte_url": "https://all.accor.com/hotel/9456/index.pt-br.shtml"
+ },
+ {
+  "razao_social": "Itu Plaza Hotel",
+  "perfil": "5",
+  "segmento": "Hotel com restaurante",
+  "cidade": "Itu",
+  "uf": "SP",
+  "cnpj": "",
+  "telefone": "(11) 4023-8000",
+  "telefone_tipo": "fixo",
+  "site": "",
+  "email_publicado": "",
+  "contato_area": "",
+  "fonte_url": "https://www.itu.com.br/hotel/hoteis.asp"
+ },
+ {
+  "razao_social": "San Raphael Country Hotel",
+  "perfil": "5",
+  "segmento": "Hotel fazenda/country com restaurante",
+  "cidade": "Itu",
+  "uf": "SP",
+  "cnpj": "",
+  "telefone": "(11) 4813-8877",
+  "telefone_tipo": "fixo",
+  "site": "",
+  "email_publicado": "",
+  "contato_area": "",
+  "fonte_url": "https://www.itu.com.br/hotel/hoteis.asp"
+ },
+ {
+  "razao_social": "Savegnago-Supermercados Ltda",
+  "perfil": "6",
+  "segmento": "Supermercados de grande porte (rede regional)",
+  "cidade": "Campinas",
+  "uf": "SP",
+  "cnpj": "71.322.150/0076-87",
+  "telefone": "(19) 2519-0557",
+  "telefone_tipo": "fixo",
+  "site": "https://www.savegnago.com.br/",
+  "email_publicado": "",
+  "contato_area": "",
+  "fonte_url": "https://www.tiendeo.com.br/Lojas/campinas/av-das-amoreiras/896915",
+  "unidades": [
+   {
+    "loja": "Savegnago Campinas Av. das Amoreiras",
+    "telefone": "(19) 2519-0557"
+   },
+   {
+    "loja": "Savegnago Campinas Av. General Carneiro",
+    "telefone": "(19) 2515-1172"
+   },
+   {
+    "loja": "Savegnago Matriz (Ribeirão Preto)",
+    "telefone": "(16) 3946-2088",
+    "cidade": "Ribeirão Preto"
+   }
+  ]
+ },
+ {
+  "razao_social": "Covabra Supermercados Ltda",
+  "perfil": "6",
+  "segmento": "Supermercados (rede regional - rotisserie/fritura)",
+  "cidade": "Campinas",
+  "uf": "SP",
+  "cnpj": "61.233.151/0035-23",
+  "telefone": "(19) 3803-0000",
+  "telefone_tipo": "fixo",
+  "site": "https://www.covabra.com.br/campinas",
+  "email_publicado": "sac@covabra.com.br",
+  "contato_area": "SAC",
+  "fonte_url": "https://www.covabra.com.br/campinas",
+  "unidades": [
+   {
+    "loja": "Covabra ADM/CD Campinas",
+    "telefone": "(19) 3803-0000"
+   },
+   {
+    "loja": "Covabra Indaiatuba",
+    "endereco": "Av. Presidente Vargas, 375",
+    "cnpj": "61.233.151/0035-23",
+    "cidade": "Indaiatuba"
+   }
+  ]
+ },
+ {
+  "razao_social": "Carrefour (hipermercado)",
+  "perfil": "6",
+  "segmento": "Hipermercado (rotisserie/fritura)",
+  "cidade": "Campinas",
+  "uf": "SP",
+  "cnpj": "",
+  "telefone": "(19) 3776-7000",
+  "telefone_tipo": "fixo",
+  "site": "https://www.carrefour.com.br/",
+  "email_publicado": "",
+  "contato_area": "",
+  "fonte_url": "https://www.listamais.com.br/categoria/B57D-1355/mercados-em-campinas-sp"
+ },
+ {
+  "razao_social": "Extra Hipermercado (Grupo Pão de Açúcar)",
+  "perfil": "6",
+  "segmento": "Hipermercado (rotisserie/fritura)",
+  "cidade": "Campinas",
+  "uf": "SP",
+  "cnpj": "",
+  "telefone": "(19) 3723-8000",
+  "telefone_tipo": "fixo",
+  "site": "https://www.paodeacucar.com/",
+  "email_publicado": "",
+  "contato_area": "",
+  "fonte_url": "https://www.listamais.com.br/categoria/B57D-1355/mercados-em-campinas-sp"
+ },
+ {
+  "razao_social": "Pão de Açúcar (CBD)",
+  "perfil": "6",
+  "segmento": "Supermercado/hipermercado",
+  "cidade": "Campinas",
+  "uf": "SP",
+  "cnpj": "",
+  "telefone": "(19) 3289-0039",
+  "telefone_tipo": "fixo",
+  "site": "https://www.paodeacucar.com/",
+  "email_publicado": "",
+  "contato_area": "",
+  "fonte_url": "https://www.waze.com/live-map/directions/pao-de-acucar-av.-albino-jose-barbosa-de-oliveira-1340-barao-geraldo-(campinas)"
+ },
+ {
+  "razao_social": "Rondello Buffet",
+  "perfil": "7",
+  "segmento": "Buffet de casamentos/eventos",
+  "cidade": "Sorocaba",
+  "uf": "SP",
+  "cnpj": "",
+  "telefone": "(15) 99765-0209",
+  "telefone_tipo": "celular",
+  "site": "https://rondellobuffet.com.br/",
+  "email_publicado": "",
+  "contato_area": "",
+  "fonte_url": "https://rondellobuffet.com.br/"
+ },
+ {
+  "razao_social": "Maria Celeste Dondelli (Buffet Dondelli)",
+  "perfil": "7",
+  "segmento": "Buffet de eventos sociais e corporativos",
+  "cidade": "Piracicaba",
+  "uf": "SP",
+  "cnpj": "08.618.932/0001-04",
+  "telefone": "(19) 98152-8792",
+  "telefone_tipo": "celular",
+  "site": "https://www.buffetdondelli.com.br/",
+  "email_publicado": "comercial@buffetdondelli.com.br",
+  "contato_area": "comercial",
+  "fonte_url": "https://www.buffetdondelli.com.br/"
+ },
+ {
+  "razao_social": "Zara Eventos Ltda (Grupo Zara Eventos)",
+  "perfil": "7",
+  "segmento": "Buffet e espaços de eventos (Haras/Catavento)",
+  "cidade": "Piracicaba",
+  "uf": "SP",
+  "cnpj": "53.997.208/0001-93",
+  "telefone": "(19) 99700-0955",
+  "telefone_tipo": "celular",
+  "site": "https://grupozaraeventos.com.br/",
+  "email_publicado": "",
+  "contato_area": "corporativos",
+  "fonte_url": "https://grupozaraeventos.com.br/"
+ },
+ {
+  "razao_social": "Lorizolla & Mafra Buffet e Gastronomia Ltda (Mafras Eventos)",
+  "perfil": "7",
+  "segmento": "Buffet e gastronomia premium (eventos corporativos)",
+  "cidade": "Campinas",
+  "uf": "SP",
+  "cnpj": "38.467.835/0001-29",
+  "telefone": "(19) 98873-9596",
+  "telefone_tipo": "celular",
+  "site": "https://mafraseventos.com.br/",
+  "email_publicado": "",
+  "contato_area": "",
+  "fonte_url": "https://mafras.ueniweb.com/"
+ },
+ {
+  "razao_social": "Espaço Vip Buffet e Eventos",
+  "perfil": "7",
+  "segmento": "Buffet e espaço para eventos",
+  "cidade": "Indaiatuba",
+  "uf": "SP",
+  "cnpj": "",
+  "telefone": "(19) 99427-3579",
+  "telefone_tipo": "celular",
+  "site": "https://espacovipbuffet.com/",
+  "email_publicado": "contato@espacovipbuffet.com.br",
+  "contato_area": "",
+  "fonte_url": "https://espacovipbuffet.com/"
+ },
+ {
+  "razao_social": "Ernane's Buffet",
+  "perfil": "7",
+  "segmento": "Buffet de casamentos/15 anos/formaturas",
+  "cidade": "Indaiatuba",
+  "uf": "SP",
+  "cnpj": "",
+  "telefone": "(19) 98770-8674",
+  "telefone_tipo": "celular",
+  "site": "https://www.buffetindaiatuba.com.br/",
+  "email_publicado": "",
+  "contato_area": "",
+  "fonte_url": "https://www.buffetindaiatuba.com.br/"
+ },
+ {
+  "razao_social": "Galpão do Churrasco",
+  "perfil": "7",
+  "segmento": "Buffet especializado em eventos corporativos",
+  "cidade": "Indaiatuba",
+  "uf": "SP",
+  "cnpj": "",
+  "telefone": "(19) 97406-1829",
+  "telefone_tipo": "celular",
+  "site": "https://www.galpaodochurrasco.com.br/servicos/evento-corporativo/",
+  "email_publicado": "",
+  "contato_area": "eventos",
+  "fonte_url": "https://www.galpaodochurrasco.com.br/servicos/evento-corporativo/"
+ },
+ {
+  "razao_social": "Buffet Arrelia Rock",
+  "perfil": "7",
+  "segmento": "Buffet infantil e eventos (grande porte)",
+  "cidade": "Campinas",
+  "uf": "SP",
+  "cnpj": "",
+  "telefone": "(19) 3256-3684",
+  "telefone_tipo": "fixo",
+  "site": "https://www.arreliarockbuffet.com.br/",
+  "email_publicado": "",
+  "contato_area": "",
+  "fonte_url": "https://www.arreliarockbuffet.com.br/"
+ },
+ {
+  "razao_social": "Fort Atacadista (Grupo Pereira)",
+  "perfil": "1",
+  "segmento": "Cash & carry / atacarejo de alimentos",
+  "cidade": "Jundiaí",
+  "uf": "SP",
+  "cnpj": "",
+  "telefone": "(11) 3395-2015",
+  "telefone_tipo": "fixo",
+  "site": "https://www.fortatacadista.com.br/",
+  "email_publicado": "",
+  "contato_area": "",
+  "fonte_url": "https://www.jundiaionline.com.br/guia/alimentos/mercados-24"
+ },
+ {
+  "razao_social": "Atacadão S.A.",
+  "perfil": "1",
+  "segmento": "Cash & carry / atacarejo de alimentos",
+  "cidade": "Jundiaí",
+  "uf": "SP",
+  "cnpj": "",
+  "telefone": "(11) 4497-7525",
+  "telefone_tipo": "fixo",
+  "site": "https://www.atacadao.com.br/",
+  "email_publicado": "",
+  "contato_area": "",
+  "fonte_url": "https://www.jundiaionline.com.br/guia/alimentos/mercados-24"
+ },
+ {
+  "razao_social": "JJ Atacadista",
+  "perfil": "1",
+  "segmento": "Atacado alimentar geral / distribuidora",
+  "cidade": "Jundiaí",
+  "uf": "SP",
+  "cnpj": "",
+  "telefone": "(11) 7100-6598",
+  "telefone_tipo": "celular",
+  "site": "",
+  "email_publicado": "contato@exattas.com.br",
+  "contato_area": "comercial",
+  "fonte_url": "https://distribuidorasdealimentos.com.br/sp/jundiai/jj-atacadista"
+ },
+ {
+  "razao_social": "Ferperez Distribuidora de Alimentos",
+  "perfil": "2",
+  "segmento": "Distribuidora de food service / panificação e confeitaria",
+  "cidade": "Jundiaí",
+  "uf": "SP",
+  "cnpj": "",
+  "telefone": "(11) 2152-6600",
+  "telefone_tipo": "fixo",
+  "site": "https://ferperez.com.br/",
+  "email_publicado": "contato@ferperez.com.br",
+  "contato_area": "",
+  "fonte_url": "https://ferperez.com.br/"
+ },
+ {
+  "razao_social": "Agrovalle Atacadista de Hortifruti",
+  "perfil": "2",
+  "segmento": "Atacadista/distribuidora de hortifruti (food service)",
+  "cidade": "Jundiaí",
+  "uf": "SP",
+  "cnpj": "",
+  "telefone": "(11) 3599-3698",
+  "telefone_tipo": "fixo",
+  "site": "",
+  "email_publicado": "",
+  "contato_area": "",
+  "fonte_url": "https://distribuidorasdealimentos.com.br/sp/jundiai"
+ },
+ {
+  "razao_social": "Viva Food",
+  "perfil": "3",
+  "segmento": "Alimentação coletiva / refeições para empresas",
+  "cidade": "Jundiaí",
+  "uf": "SP",
+  "cnpj": "",
+  "telefone": "(11) 99726-1001",
+  "telefone_tipo": "celular",
+  "site": "https://www.vivafood.com.br/contato",
+  "email_publicado": "contato@vivafood.com.br",
+  "contato_area": "",
+  "fonte_url": "https://www.vivafood.com.br/contato"
+ }
+]
