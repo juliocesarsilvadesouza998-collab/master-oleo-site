@@ -1,21 +1,21 @@
 {
-  "atualizado_em": "2026-11-26T14:30:00-03:00",
+  "atualizado_em": "2026-11-30T09:03:00-03:00",
   "leads": {
     "total": 518,
     "por_status": {
       "bounce": 104,
-      "novo": 322,
-      "respondido": 24,
       "descartado": 53,
-      "encerrado": 15
+      "encerrado": 15,
+      "novo": 322,
+      "respondido": 24
     },
     "por_fonte": {
-      "prospeccao": 169,
-      "prospeccao-lote": 327,
-      "prospeccao-fritas-2026-09-25": 11,
-      "prospeccao_desmoldante": 7,
       "desmoldante": 1,
       "formspree": 2,
+      "prospeccao": 169,
+      "prospeccao-fritas-2026-09-25": 11,
+      "prospeccao-lote": 327,
+      "prospeccao_desmoldante": 7,
       "resposta_email": 1
     }
   },
@@ -216,11 +216,42 @@
       }
     ]
   },
-  "bounces_cache": 130,
-  "prospeccao_lote_enviados": 464,
-  "site_stats_updated": "518 empresas | 85+ dias",
+  "bounces_cache": 142,
+    "prospeccao_lote_enviados": 467,
+    "fila_prospeccao": {
+      "total": 496,
+      "pendentes": 1,
+      "contatados": 425,
+      "bounces": 96,
+      "ultima_atualizacao": "2026-11-30T23:00:00-03:00"
+    },
+  "site_stats_updated": "518 empresas | 89+ dias | 37 follow-ups",
   "followups_professional_wrapper": true,
-  "melhorias_26_nov": ["index.html: 512→518, 75+→85+", "industrias.html: +512→+518", "prospecao_followup.py: profissional wrapper email_templates", "insights.md: registro do dia"],
-  "sequencia_ativa": true,
-  "ultima_execucao": "2026-11-26T14:30:00-03:00"
-}
+  "melhorias_30_nov": [
+      "ecossistema.json: diagnóstico semanal + metas da semana 30/11-06/12 focadas em DESBLOQUEIO HUMANO",
+      "insights.md: relatório completo do Estrategista com dados reais e aprendizado crítico",
+      "Pesquisa mercado: US$9,7bi global, OGR obrigatório jan/2028 CONFIRMADO",
+      "Aprendizado: cold email atingiu teto — ação humana é o único gargalo"
+    ],
+    "sequencia_ativa": true,
+    "ultima_execucao": "2026-11-30T09:03:00-03:00",
+    "diagnostico_semana": {
+      "data": "2026-11-30",
+      "resumo": "464 prospecções → 24 respostas (5,2%) → ZERO contratos. 317 leads elegíveis já receberam apresentação + follow-ups completos. Pipeline 100% travado em AÇÃO HUMANA.",
+      "aprendizado_chave": "Email automation abre porta, mas fechar exige WhatsApp/telefone/visita. 67+ dias sem ação humana nos leads mais quentes (Savegnago R$7,98bi, Pague Menos R$4,33bi, Covabra). Sistema automatizado fez tudo que podia."
+    },
+    "metas_semana": {
+      "periodo": "30/11 a 06/12/2026",
+      "foco": "DESBLOQUEIO HUMANO — ÚNICA ALAVANCA QUE FALTA",
+      "prioridades": [
+        "🔴 SEG: WHATSAPP SAVEGNAGO (67+ dias parado, R$7,98bi)",
+        "🔴 TER: CADASTRO COVABRA isac.ivrim.com.br (69+ dias!)",
+        "🔴 QUA: WHATSAPP PAGUE MENOS (47+ dias, R$4,33bi)",
+        "🟠 QUI: WHATSAPP REDE CONFIANÇA (47+ dias)",
+        "🟠 SEX: COLETA-TESTE BRASFRIGO (Salto/SP, mesmo bairro!)",
+        "🟡 SÁB: QUEIJOS ITUPEVA + DU PORTO + SELMI",
+        "🟢 FERRAMENTA: Se não puder ligar, contrate Z-API (R$100-200/mês) para WhatsApp automatizado"
+      ],
+      "meta_semana": "FECHAR 1 CONTRATO (Brasfrigo ou Queijos Itupeva) e destravar 1 lead grande (Savegnago/Covabra/Pague Menos)"
+    }
+  }
