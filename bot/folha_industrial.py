@@ -51,15 +51,25 @@ def dig(s: str) -> str:
 
 
 def distancia(cidade: str) -> int | None:
-    """km de Salto pela tabela do módulo de logística. Cidade vazia/curta NÃO casa com nada."""
+    """km de Salto: tabela do módulo de logística + cidades do interior medidas por roteirizador.
+
+    Cidade vazia/curta NÃO casa com nada (cidade vazia já virou "0 km" e subiu para o topo da folha uma vez).
+    """
     c = norm(cidade).replace("/sp", "").strip()
     if len(c) < 4:
         return None
-    for reg, km in log.REGIOES.items():
+    for reg, km in list(log.REGIOES.items()) + list(DIST_INTERIOR.items()):
         r = norm(reg)
         if r == c or (len(r) >= 4 and (r in c or c in r)):
             return km
     return None
+
+
+# km aproximado de Salto informado pelo roteirizador (OSRM) na pesquisa de 30/11/2026
+DIST_INTERIOR = {
+    "Limeira": 91, "São José dos Campos": 192, "Ribeirão Preto": 258,
+    "Itápolis": 288, "Marília": 386,
+}
 
 
 DDD_SP = {"11", "12", "13", "14", "15", "16", "17", "18", "19"}
@@ -141,9 +151,12 @@ def main() -> int:
             it["folga"] = None if lit is None else round(it["vol_est"] - lit)
 
     com_km = [i for i in itens if i["folga"] is not None]
-    ordenado = sorted(com_km, key=lambda x: (-x["folga"], x["km"] or 9999))
+    perto = [i for i in com_km if (i["km"] or 0) < 100]
+    longe = sorted([i for i in com_km if (i["km"] or 0) >= 100], key=lambda x: x["km"] or 9999)
+    ordenado = sorted(perto, key=lambda x: (-x["folga"], x["km"] or 9999))
     sem_km = [i for i in itens if i["folga"] is None]
     positivos = [i for i in ordenado if i["folga"] > 0]
+    apertados = [i for i in ordenado if i["folga"] <= 0]
 
     topo = ordenado[: a.top]
     linhas = [
@@ -171,6 +184,20 @@ def main() -> int:
         linhas.append(f"| {i} | {it['razao'][:38]} | {it['cidade'][:14]} | {it['km']} | {it['telefone']} "
                       f"| {it['vol_est']} L | {it['breakeven']} L | **+{it['folga']}** | {pedir} |")
 
+    if longe:
+        linhas += ["", f"## {len(longe)} alvos de LONGA DISTÂNCIA (100 km ou mais) — só com carga cheia", "",
+                   "A 100 km o mínimo para empatar é 173 L; a 200 km, 325 L. Não faça viagem dedicada por "
+                   "menos que isso: use carga cheia (caminhão completo) ou parceiro de rota.", ""]
+        for it in longe[:15]:
+            linhas.append(f"- {it['razao'][:40]} — {it['cidade']} — {it['telefone']} — "
+                          f"{it['km']} km (est. {it['vol_est']} L × mín. {it['breakeven']} L)")
+    if apertados:
+        linhas += ["", f"## {len(apertados)} alvos apertados (estimativa não cobre a viagem sozinha)", "",
+                   "Não feche viagem dedicada: use como **parada de rota** ou negocie como **retirada cobrada** "
+                   "(R$ 1,50/L para material com menos de 20% de óleo).", ""]
+        for it in apertados[:12]:
+            linhas.append(f"- {it['razao'][:40]} — {it['cidade']} — {it['telefone']} "
+                          f"(est. {it['vol_est']} L × mín. {it['breakeven']} L)")
     if sem_km:
         linhas += ["", f"## {len(sem_km)} alvos sem distância na tabela (confirmar cidade antes de ligar)", ""]
         for it in sem_km[:15]:
