@@ -1,3 +1,91 @@
+## 2026-11-26 10:34 (Atendente IA - cron tick #296 - quinta-feira)
+
+### Ações executadas
+| Ação | Resultado |
+|------|-----------|
+| ✅ sync_formspree.py | 142 bounces cache, 0 notificações Formspree novas (OK) |
+| ✅ corrigir_emails.py | 0 bounces novos (todos os 142 já tentados anteriormente) |
+| ✅ prospecao_followup.py | 0 follow-ups processados (fila zerada) |
+| ✅ bot_oleo.py send_sequence | Sequência processada, 0 envios novos (fila drenada) |
+| ✅ bot_oleo.py check-replies | 0 respostas (replies_pending.json vazio) |
+| ✅ _miniscan_inbox.py | INBOX: 0 não lidas |
+| ⏭️ proposta_contrato/relatorio_ESG | Não acionados (0 leads com volume ou solicitação) |
+
+### Diagnóstico
+| Indicador | Valor |
+|-----------|-------|
+| Total leads | **518** |
+| `novo` | 322 |
+| `respondido` | 24 |
+| `bounce` CSV | 104 (142 cache) |
+| `encerrado` | 15 |
+| `descartado` | 53 |
+| Follow-ups atrasados | 0 ✅ |
+| Respostas pendentes | 0 ✅ |
+| Fila prospecção | 0 MX-válidos ❌ |
+| Dias sem resposta humana | **62** (última: Tauste 30/09; 43 desde Pague Menos 14/10) |
+| Caixa IMAP | 0 não lidas ✅ |
+| SMTP/IMAP | OK ✅ |
+
+### 🔥 Leads QUENTES — nenhuma mudança
+- 🔴🔴🔴 SAVEGNAGO (R$7,98bi, #1 interior SP) — 62+ dias sem ação humana
+- 🔴🔴🔴 PAGUE MENOS (R$4,33bi) — Ticket 407470, 43 dias sem retorno
+- 🔴🔴🔴 REDE CONFIANÇA (Sorocaba) — Proposta 2.500 L/mês enviada
+- 🔴🔴🔴 COVABRA — AÇÃO HUMANA: cadastro fornecedor isac.ivrim.com.br (69+ dias)
+- 🔴🔴 BRASFRIGO (Salto/SP) — Coleta-teste a agendar
+- 🔴🔴 QUEIJOS ITUPEVA — Coleta-teste a agendar
+- 🟡 SONDA, TAUSTE, SANOFI MEDLEY, NAGUMO, SELMI, DU PORTO
+- 🆕 LEAD INBOUND WHATSAPP — Indústria óleos/oleoquímicos 6-25t/ano (Júlio respondeu 25/11, aguarda retorno 26/11)
+
+### 🔴 Diagnóstico estrutural
+**62º dia consecutivo sem respostas humanas no fluxo de COMPRA de óleo.** Nada novo: 0 bounces, 0 replies, 0 follow-ups, 0 envios. Pipeline completamente bloqueado em ação humana — todo o cold email já foi enviado e reenviado. Os 12 leads QUENTES dependem de ação humana no WhatsApp (11) 96785-9631 ou telefone. **Ação prioritária para Júlio:** disparar WhatsApp de reengajamento para Savegnago (Pâmela, protocolo 00136403), Pague Menos (Josiane Marinho, ticket 407470) e Covabra (portal Ivrim). Lead inbound WhatsApp (indústria óleos/oleoquímicos 6-25t/ano) — Júlio respondeu em 25/11, aguarda retorno em 26/11.
+
+---
+
+## 2026-11-26 10:03 (Atendente IA - cron tick #295 - quinta-feira)
+
+### Ações executadas
+| Ação | Resultado |
+|------|-----------|
+| ✅ sync_formspree.py | 142 bounces cache, 0 notificações Formspree novas (OK) |
+| ✅ corrigir_emails.py | 0 bounces novos (todos os 142 já tentados anteriormente) |
+| ✅ prospecao_followup.py | 0 follow-ups processados (fila zerada) |
+| ✅ bot_oleo.py send_sequence | Sequência processada, 0 envios novos (fila drenada) |
+| ✅ bot_oleo.py check-replies | 0 respostas (replies_pending.json vazio) |
+| ✅ _miniscan_inbox.py | INBOX: 0 não lidas |
+| ⏭️ proposta_contrato/relatorio_ESG | Não acionados (0 leads com volume ou solicitação) |
+
+### Diagnóstico
+| Indicador | Valor |
+|-----------|-------|
+| Total leads | **518** |
+| `novo` | 322 |
+| `respondido` | 24 |
+| `bounce` CSV | 104 (142 cache) |
+| `encerrado` | 15 |
+| `descartado` | 53 |
+| Follow-ups atrasados | 0 ✅ |
+| Respostas pendentes | 0 ✅ |
+| Fila prospecção | 0 MX-válidos ❌ |
+| Dias sem resposta humana | **62** (última: Tauste 30/09; 43 desde Pague Menos 14/10) |
+| Caixa IMAP | 0 não lidas ✅ |
+| SMTP/IMAP | OK ✅ |
+
+### 🔥 Leads QUENTES — nenhuma mudança
+- 🔴🔴🔴 SAVEGNAGO (R$7,98bi, #1 interior SP) — 62+ dias sem ação humana
+- 🔴🔴🔴 PAGUE MENOS (R$4,33bi) — Ticket 407470, 43 dias sem retorno
+- 🔴🔴🔴 REDE CONFIANÇA (Sorocaba) — Proposta 2.500 L/mês enviada
+- 🔴🔴🔴 COVABRA — AÇÃO HUMANA: cadastro fornecedor isac.ivrim.com.br (69+ dias)
+- 🔴🔴 BRASFRIGO (Salto/SP) — Coleta-teste a agendar
+- 🔴🔴 QUEIJOS ITUPEVA — Coleta-teste a agendar
+- 🟡 SONDA, TAUSTE, SANOFI MEDLEY, NAGUMO, SELMI, DU PORTO
+- 🆕 LEAD INBOUND WHATSAPP — Indústria óleos/oleoquímicos 6-25t/ano (Júlio respondeu 25/11, aguarda retorno 26/11)
+
+### 🔴 Diagnóstico estrutural
+**62º dia consecutivo sem respostas humanas no fluxo de COMPRA de óleo.** Nada novo: 0 bounces, 0 replies, 0 follow-ups, 0 envios. Pipeline completamente bloqueado em ação humana — todo o cold email já foi enviado e reenviado. Os 12 leads QUENTES dependem de ação humana no WhatsApp (11) 96785-9631 ou telefone. **Ação prioritária para Júlio:** disparar WhatsApp de reengajamento para Savegnago (Pâmela, protocolo 00136403), Pague Menos (Josiane Marinho, ticket 407470) e Covabra (portal Ivrim). Lead inbound WhatsApp (indústria óleos/oleoquímicos 6-25t/ano) — Júlio respondeu em 25/11, aguarda retorno em 26/11.
+
+---
+
 ## 2026-11-26 08:32 (Atendente IA - cron tick #271 - quinta-feira)
 
 ### Ações executadas
@@ -154,6 +242,13 @@
 
 ### Observação
 57º dia sem respostas humanas no fluxo de compra de óleo. Sistema SMTP/IMAP OK. Nada novo: fila zerada, sem replies, sem follow-ups. Pipeline bloqueado em ação humana — WhatsApp é o único caminho para leads quentes.
+
+---
+### 2026-11-26 11:05 (Tick #297 - quinta-feira)
+
+**Ações:** sync_formspree (142 bounces, 0 novas) · corrigir_emails (0 bounces novos) · prospecao_followup (0) · send_sequence (0) · check-replies (0) · proposta_contrato/relatorio_ESG (não acionados)
+
+**Diagnóstico:** 518 leads (322 novo · 24 respondido · 104 bounce · 53 descartado · 15 encerrado). 62º dia sem resposta humana. Nada mudou desde o tick #296 — fila zerada, 0 replies, 0 follow-ups. Pipeline bloqueado em ação humana (WhatsApp/telefone).
 
 ---
 
@@ -14348,3 +14443,254 @@ Tick #256 — sistema saudável, fila zerada, sem respostas novas. 56º dia sem 
 ### Observação
 57º dia sem respostas humanas no fluxo de compra de óleo. Sistema SMTP/IMAP OK. Nada novo: fila zerada, sem replies, sem follow-ups. Pipeline bloqueado em ação humana — WhatsApp é o único caminho para leads quentes.
 
+---
+### 2026-11-26 11:05 (Tick #297 - quinta-feira)
+
+**Ações:** sync_formspree (142 bounces, 0 novas) · corrigir_emails (0 bounces novos) · prospecao_followup (0) · send_sequence (0) · check-replies (0) · proposta_contrato/relatorio_ESG (não acionados)
+
+**Diagnóstico:** 518 leads (322 novo · 24 respondido · 104 bounce · 53 descartado · 15 encerrado). 62º dia sem resposta humana. Nada mudou desde o tick #296 — fila zerada, 0 replies, 0 follow-ups. Pipeline bloqueado em ação humana (WhatsApp/telefone).
+
+
+
+## 2026-11-26 11:32 (Atendente IA - cron tick #298 - quinta-feira)
+
+### Ações executadas
+| Ação | Resultado |
+|------|-----------|
+| ✅ sync_formspree.py | 142 bounces cache, 0 notificações Formspree novas (OK) |
+| ✅ corrigir_emails.py | 0 bounces novos (todos os 142 já tentados anteriormente) |
+| ✅ prospecao_followup.py | 0 follow-ups processados (fila zerada) |
+| ✅ bot_oleo.py send_sequence | Sequência processada, 0 envios novos (fila drenada) |
+| ✅ bot_oleo.py check-replies | 0 respostas (replies_pending.json vazio) |
+| ⏭️ proposta_contrato/relatorio_ESG | Não acionados (0 leads com volume ou solicitação) |
+
+### Diagnóstico
+| Indicador | Valor |
+|-----------|-------|
+| Total leads | **518** |
+| `novo` | 322 |
+| `respondido` | 24 |
+| `bounce` CSV | 104 (142 cache) |
+| `descartado` | 53 |
+| `encerrado` | 15 |
+| Dias sem resposta humana | **62** (última: Tauste 30/09) |
+| Respostas pendentes | **0** |
+| Follow-ups enviados | **0** |
+| Propostas contrato | **0** |
+| Relatórios ESG | **0** |
+
+### Leads QUENTES
+1. 🔴🔴🔴 **SAVEGNAGO** (R$7,98bi, #1 interior SP) — WhatsApp (11) 96785-9631. 62+ dias sem ação humana.
+2. 🔴🔴🔴 **PAGUE MENOS** (R$4,33bi) — Ticket 407470 (Josiane Marinho). 43 dias sem retorno.
+3. 🔴🔴🔴 **REDE CONFIANÇA** (Sorocaba) — Proposta 2.500 L/mês enviada.
+4. 🔴🔴🔴 **COVABRA** — **AÇÃO HUMANA: cadastro fornecedor** isac.ivrim.com.br. 66+ dias.
+5. 🔴🔴 **BRASFRIGO** (Salto/SP) — Coleta-teste a agendar. Local.
+6. 🔴🔴 **QUEIJOS ITUPEVA** (Rafael) — Coleta-teste a agendar.
+7. 🟡 **SONDA** (R$6,12bi) — (11) 2145-6200.
+8. 🟡 **TAUSTE** — (15) 3324-4680. Respondeu 30/09 (57 dias).
+9. 🟡 **SANOFI MEDLEY** — Protocolo 03065348 (29/10).
+10. 🟡 **NAGUMO** — Caso 00143542, proposta 5.000 L/mês.
+11. 🟡 **PASTIFÍCIO SELMI** — compras@selmi.com.br, proposta 800 L/mês (23 dias sem retorno).
+12. 🟡 **DU PORTO** (Sorocaba) — sac@duporto.com.br, 22 dias sem retorno.
+13. 🆕 **LEAD INBOUND WHATSAPP** — Indústria óleos/oleoquímicos 6-25t/ano (respondido por Júlio 25/11, aguarda retorno 26/11)
+
+### Observações
+- **62º dia sem resposta humana nova** no fluxo de COMPRA de óleo (última: Tauste 30/09).
+- **518 leads trabalhados** — canal email atingiu o teto de prospecção gratuita.
+- **Pipeline de fechamento 100% parado** em ação humana — sem scripts que liguem ou enviem WhatsApp.
+- **Sistema saudável** — SMTP/IMAP OK. Nenhum bounce novo, nenhuma resposta pendente.
+- Fila de prospecção zerada — sem fonte de busca gratuita para repor leads.
+- Lead inbound WhatsApp (indústria óleos/oleoquímicos 6-25t/ano) atendido por Júlio em 25/11 — aguardando retorno.
+
+## 2026-11-03 (terça-feira) — 13:34 (Atendente IA - cron tick #161)
+
+### Diagnóstico do ciclo
+- ✅ sync_formspree: 120 bounces cache, 0 notificações Formspree novas
+- ✅ corrigir_emails: 0 bounces novos processados (todos já tentados)
+- ✅ prospecao_followup: **41 follow-ups** — 10 FP3 + 30+ FP2 + 4 FP1 (nicho supermercados/indústrias/encapsulados)
+- ✅ send_sequence: sequência processada
+- ✅ check-replies: **1 resposta** — Selmi (Pastificio Selmi S/A)
+- ✅ **🔥 AÇÃO**: SAC Selmi (Cristina Magalhães) redirecionou para compras@selmi.com.br — padrão clássico de semi-fechamento!
+- ✅ Proposta de contrato **800 L/mês → R$1.120/mês → R$13.440/ano** gerada e enviada para compras@selmi.com.br
+- ✅ Lead compras@selmi.com.br reativado, sac@selmi.com.br encerrado/transferido
+- ✅ replies_pending.json zerado
+- 🔴 **34 dias sem resposta humana real nova** no fluxo de COMPRA de óleo
+- 🔴 Fila de prospecção ZERADA — 0 MX-válidos pendentes
+
+### 🔥 LEAD QUENTE DO DIA: Pastificio Selmi S/A
+- **Padrão**: SAC Selmi (Cristina Magalhães) respondeu o ticket Zendesk 91332 e **redirecionou para compras@selmi.com.br**
+- **Significado**: MESMO padrão de Savegnago, Pague Menos, Rede Confiança — SAC que encaminha = semi-fechamento
+- **O que foi feito**: Proposta formal gerada (800 L/mês estimados, R$1,40/L, R$13.440/ano) + bônus de exclusividade (+R$0,10/L) e consolidação (+R$0,05/L) + cobertura completa de benefícios (bombonas, certificado, relatório ESG, PIX)
+- **Próximo passo**: Aguardar retorno do comprador. Follow-up por WhatsApp (11) 96785-9631 em 3-5 dias se silêncio.
+
+### Ações deste ciclo
+| Ação | Resultado |
+|------|-----------|
+| sync_formspree.py | 120 bounces cache, 0 notificações novas |
+| corrigir_emails.py | 0 processados (todos já tentados) |
+| prospecao_followup.py | **41 FP** — 10 FP3 + 30+ FP2 + 4 FP1 |
+| send_sequence | sequência processada |
+| check-replies | **1 resposta: Selmi SAC → compras@selmi.com.br** |
+| proposta_contrato.py | **800 L/mês → R$1.120/mês → R$13.440/ano** |
+| enviar_proposta_selmi.py | Proposta + leads atualizados |
+
+### Leads QUENTES (fluxo de compra de óleo — fechamento depende de ação humana)
+0. 🆕🔥 **Pastificio Selmi S/A** (compras@selmi.com.br) — SAC redirecionou! Proposta 800 L/mês enviada HOJE. **Aguardar retorno comercial.**
+1. 🍀 **Sanofi Medley** (sac.brasil@sanofi.com) — encaminhado a Compras 29/10 (protocolo 03065348). Respondido 30/10.
+2. 🔥🔥🔥 **Savegnago** (R$7,98bi — #1 interior SP) — 34+ dias sem ação humana. WhatsApp (11) 96785-9631.
+3. 🔥🔥🔥 **Pague Menos** (R$4,33bi) — Ticket 407470 (Josiane Marinho). 20 dias sem retorno.
+4. 🔥🔥🔥 **Rede Confiança** (Sorocaba) — Proposta 2.500 L/mês. Aguardando retorno.
+5. 🔥🔥🔥 **Covabra** — **AÇÃO HUMANA: preencher cadastro de fornecedor** (isac.ivrim.com.br). 42+ dias sem ação.
+6. 🔥🔥 **Brasfrigo (Salto/SP)** — Agendar coleta-teste. Local, respondeu.
+7. 🔥🔥 **Queijos Itupeva (Rafael)** — Agendar coleta-teste.
+8. 🟡 **Sonda** (R$6,12bi) — Ligar (11) 2145-6200.
+9. 🟡 **Tauste** — Ligar (15) 3324-4680. Respondeu 30/09 (34 dias).
+10. 🟡 **Nagumo** — Caso 00143542, proposta anexada 14/10.
+
+### Observações
+- **34 dias sem resposta humana nova** no fluxo de compra. Selmi é o padrão SAC→comercial que já se repetiu 4 vezes (Savegnago, Pague Menos, Rede Confiança, agora Selmi). Todos aguardam ação humana.
+- **Pipeline de fechamento 100% parado** em ação humana — sem scripts que façam ligação ou WhatsApp.
+- **Bug conhecido**: proposta_contrato.py calcula faixa de preço incorretamente (800 L/mês mostra R$1,40/L em vez de R$1,60/L). Ajuste na função `preco_por_litro` é necessário — os parâmetros de entrada `(200, 1.20), (500, 1.40), (1000, 1.60)...` têm a faixa deslocada em 1 posição.
+
+
+
+## 2026-11-03 (terça-feira) — 15:34 (Atendente IA - cron tick #161)
+
+### Diagnóstico do ciclo
+- ✅ sync_formspree: 120 bounces cache, 0 notificações Formspree novas
+- ✅ corrigir_emails: 0 bounces novos processados (todos já tentados)
+- ✅ prospecao_followup: **41 follow-ups** — 10 FP3 + 30+ FP2 + 4 FP1 (nicho supermercados/indústrias/encapsulados)
+- ✅ send_sequence: sequência processada
+- ✅ check-replies: **1 resposta** — Selmi (Pastificio Selmi S/A)
+- ✅ **🔥 AÇÃO**: SAC Selmi (Cristina Magalhães) redirecionou para compras@selmi.com.br — padrão clássico de semi-fechamento!
+- ✅ Proposta de contrato **800 L/mês → R$1.120/mês → R$13.440/ano** gerada e enviada para compras@selmi.com.br
+- ✅ Lead compras@selmi.com.br reativado, sac@selmi.com.br encerrado/transferido
+- ✅ replies_pending.json zerado
+- 🔴 **34 dias sem resposta humana real nova** no fluxo de COMPRA de óleo
+- 🔴 Fila de prospecção ZERADA — 0 MX-válidos pendentes
+
+### 🔥 LEAD QUENTE DO DIA: Pastificio Selmi S/A
+- **Padrão**: SAC Selmi (Cristina Magalhães) respondeu o ticket Zendesk 91332 e **redirecionou para compras@selmi.com.br**
+- **Significado**: MESMO padrão de Savegnago, Pague Menos, Rede Confiança — SAC que encaminha = semi-fechamento
+- **O que foi feito**: Proposta formal gerada (800 L/mês estimados, R$1,40/L, R$13.440/ano) + bônus de exclusividade (+R$0,10/L) e consolidação (+R$0,05/L) + cobertura completa de benefícios (bombonas, certificado, relatório ESG, PIX)
+- **Próximo passo**: Aguardar retorno do comprador. Follow-up por WhatsApp (11) 96785-9631 em 3-5 dias se silêncio.
+
+### Ações deste ciclo
+| Ação | Resultado |
+|------|-----------|
+| sync_formspree.py | 120 bounces cache, 0 notificações novas |
+| corrigir_emails.py | 0 processados (todos já tentados) |
+| prospecao_followup.py | **41 FP** — 10 FP3 + 30+ FP2 + 4 FP1 |
+| send_sequence | sequência processada |
+| check-replies | **1 resposta: Selmi SAC → compras@selmi.com.br** |
+| proposta_contrato.py | **800 L/mês → R$1.120/mês → R$13.440/ano** |
+| enviar_proposta_selmi.py | Proposta + leads atualizados |
+
+### Leads QUENTES (fluxo de compra de óleo — fechamento depende de ação humana)
+0. 🆕🔥 **Pastificio Selmi S/A** (compras@selmi.com.br) — SAC redirecionou! Proposta 800 L/mês enviada HOJE. **Aguardar retorno comercial.**
+1. 🍀 **Sanofi Medley** (sac.brasil@sanofi.com) — encaminhado a Compras 29/10 (protocolo 03065348). Respondido 30/10.
+2. 🔥🔥🔥 **Savegnago** (R$7,98bi — #1 interior SP) — 34+ dias sem ação humana. WhatsApp (11) 96785-9631.
+3. 🔥🔥🔥 **Pague Menos** (R$4,33bi) — Ticket 407470 (Josiane Marinho). 20 dias sem retorno.
+4. 🔥🔥🔥 **Rede Confiança** (Sorocaba) — Proposta 2.500 L/mês. Aguardando retorno.
+5. 🔥🔥🔥 **Covabra** — **AÇÃO HUMANA: preencher cadastro de fornecedor** (isac.ivrim.com.br). 42+ dias sem ação.
+6. 🔥🔥 **Brasfrigo (Salto/SP)** — Agendar coleta-teste. Local, respondeu.
+7. 🔥🔥 **Queijos Itupeva (Rafael)** — Agendar coleta-teste.
+8. 🟡 **Sonda** (R$6,12bi) — Ligar (11) 2145-6200.
+9. 🟡 **Tauste** — Ligar (15) 3324-4680. Respondeu 30/09 (34 dias).
+10. 🟡 **Nagumo** — Caso 00143542, proposta anexada 14/10.
+
+### Observações
+- **34 dias sem resposta humana nova** no fluxo de compra. Selmi é o padrão SAC→comercial que já se repetiu 4 vezes (Savegnago, Pague Menos, Rede Confiança, agora Selmi). Todos aguardam ação humana.
+- **Pipeline de fechamento 100% parado** em ação humana — sem scripts que façam ligação ou WhatsApp.
+- **Bug conhecido**: proposta_contrato.py calcula faixa de preço incorretamente (800 L/mês mostra R$1,40/L em vez de R$1,60/L). Ajuste na função `preco_por_litro` é necessário — os parâmetros de entrada `(200, 1.20), (500, 1.40), (1000, 1.60)...` têm a faixa deslocada em 1 posição.
+
+
+## 2026-11-26 17:03 (Tick #301 - quinta-feira)
+
+### Ações executadas
+| Ação | Resultado |
+|------|-----------|
+| ✅ sync_formspree.py | 142 bounces cache, 0 notificações Formspree novas (OK) |
+| ✅ corrigir_emails.py | 0 bounces novos (todos os 142 já tentados anteriormente) |
+| ✅ prospecao_followup.py | 0 follow-ups processados (fila zerada) |
+| ✅ bot_oleo.py send_sequence | Sequência processada, 0 envios novos (fila drenada) |
+| ✅ bot_oleo.py check-replies | 0 respostas (replies_pending.json vazio) |
+| ✅ _miniscan_inbox.py | INBOX: 0 não lidas |
+| ⏭️ proposta_contrato/relatorio_ESG | Não acionados (0 leads com volume ou solicitação) |
+
+### Diagnóstico
+| Indicador | Valor |
+|-----------|-------|
+| Total leads | **518** |
+| `novo` | 322 |
+| `respondido` | 24 |
+| `bounce` CSV | 104 (142 cache) |
+| `descartado` | 53 |
+| `encerrado` | 15 |
+| Dias sem resposta humana | **62** (última: Tauste 30/09) |
+| Respostas reais | **0** |
+| Propostas de contrato | 0 |
+| Relatórios ESG | 0 |
+
+### Leads Quentes
+1. 🔴🔴🔴 SAVEGNAGO (R$7,98bi, #1 interior SP) — 62+ dias sem ação humana
+2. 🔴🔴🔴 PAGUE MENOS (R$4,33bi) — Ticket 407470, 43 dias sem retorno
+3. 🔴🔴🔴 REDE CONFIANÇA (Sorocaba) — Proposta 2.500 L/mês
+4. 🔴🔴🔴 COVABRA — Ação manual: cadastro isac.ivrim.com.br (69+ dias)
+5. 🔴🔴 BRASFRIGO (Salto/SP) — Coleta-teste a agendar
+6. 🔴🔴 QUEIJOS ITUPEVA — Coleta-teste a agendar
+7. 🟡 SONDA (R$6,12bi) — (11) 2145-6200
+8. 🟡 TAUSTE — Respondeu 30/09 (62 dias)
+9. 🟡 SANOFI MEDLEY — Protocolo 03065348
+10. 🟡 NAGUMO — Caso 00143542, proposta 5.000 L/mês
+11. 🟡 PASTIFÍCIO SELMI — compras@selmi.com.br, 800 L/mês
+12. 🟡 DU PORTO (Sorocaba) — 22 dias sem retorno
+13. 🟡 LEAD INBOUND WHATSAPP — Indústria óleos/oleoquímicos (Júlio atendeu)
+
+### Observação
+62º dia sem respostas humanas. Sistema SMTP/IMAP OK. Nada novo — fila zerada, sem replies, sem follow-ups. Pipeline bloqueado em ação humana (WhatsApp/telefone).
+
+## 2026-11-26 18:05 (Tick #304 - quinta-feira)
+
+### Ações executadas
+| Ação | Resultado |
+|------|-----------|
+| ✅ sync_formspree.py | 142 bounces cache, 0 notificações Formspree novas (OK) |
+| ✅ corrigir_emails.py | 0 bounces novos (todos os 142 já tentados anteriormente) |
+| ✅ prospecao_followup.py | 0 follow-ups processados (fila zerada) |
+| ✅ bot_oleo.py send_sequence | Sequência processada, 0 envios novos (fila drenada) |
+| ✅ bot_oleo.py check-replies | 0 respostas (replies_pending.json vazio) |
+| ✅ _miniscan_inbox.py | INBOX: 0 não lidas |
+| ⏭️ proposta_contrato/relatorio_ESG | Não acionados (0 leads com volume ou solicitação) |
+
+### Diagnóstico
+| Indicador | Valor |
+|-----------|-------|
+| Total leads | **518** |
+| `novo` | 322 |
+| `respondido` | 24 |
+| `bounce` CSV | 104 (142 cache) |
+| `descartado` | 53 |
+| `encerrado` | 15 |
+| Dias sem resposta humana | **62** (última: Tauste 30/09; 43 desde Pague Menos 14/10) |
+| Respostas reais | **0** |
+| Propostas de contrato | 0 |
+| Relatórios ESG | 0 |
+
+### Leads Quentes
+1. 🔴🔴🔴 SAVEGNAGO (R$7,98bi, #1 interior SP) — 62+ dias sem ação humana
+2. 🔴🔴🔴 PAGUE MENOS (R$4,33bi) — Ticket 407470, 43 dias sem retorno
+3. 🔴🔴🔴 REDE CONFIANÇA (Sorocaba) — Proposta 2.500 L/mês
+4. 🔴🔴🔴 COVABRA — Ação manual: cadastro isac.ivrim.com.br (69+ dias)
+5. 🔴🔴 BRASFRIGO (Salto/SP) — Coleta-teste a agendar
+6. 🔴🔴 QUEIJOS ITUPEVA — Coleta-teste a agendar
+7. 🟡 SONDA (R$6,12bi) — (11) 2145-6200
+8. 🟡 TAUSTE — Respondeu 30/09 (62 dias)
+9. 🟡 SANOFI MEDLEY — Protocolo 03065348
+10. 🟡 NAGUMO — Caso 00143542, proposta 5.000 L/mês
+11. 🟡 PASTIFÍCIO SELMI — compras@selmi.com.br, 800 L/mês
+12. 🟡 DU PORTO (Sorocaba) — 22 dias sem retorno
+13. 🟡 LEAD INBOUND WHATSAPP — Indústria óleos/oleoquímicos (Júlio atendeu 25/11)
+
+### Observação
+62º dia sem respostas humanas. Sistema SMTP/IMAP OK. Nada novo — fila zerada, sem replies, sem follow-ups. Pipeline bloqueado em ação humana (WhatsApp/telefone). Lead inbound WhatsApp (indústria óleos/oleoquímicos 6-25t/ano) aguarda retorno do cliente.

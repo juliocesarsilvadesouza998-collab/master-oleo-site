@@ -52,6 +52,28 @@ lead rumo a uma negociação**, sem ser invasivo nem insistente.
   clientes) — vende legalidade/rastreabilidade/certificado, bônus é
   consequência. Clientes que ouvem valor antes de entender a solução travam a
   negociação ("já sabem que não vão vender").
+
+## MATERIAL DE INDÚSTRIA — fora de especificação, resíduo de refino, oleoquímicos (30/11/2026)
+
+O e-mail frio para `contato@`/`sac@` de rede grande rendeu **0,9% de resposta humana em 467 envios**.
+O foco virou **indústria**, que gera 500 a 2.270 L/mês (6 a 25 t/ano) — o mesmo que dezenas de restaurantes.
+
+- **Nunca dar valor por litro para indústria antes da análise.** O material dela é negociado **por tonelada**
+  e depende do laudo. Se perguntarem preço: "depende do laudo — óleo fora de especificação, resíduo de refino
+  e oleoquímico são linhas diferentes. Me manda 1 litro de cada que eu te trago o número por tonelada."
+- **Amostra:** 1 litro por linha de material, frasco limpo e identificado (data, linha, lote). Nós levamos os
+  frascos, ou eles enviam por transportadora **com frete nosso**. Sem laudo (índice de acidez, umidade,
+  insolúveis, densidade e ponto de fulgor quando houver suspeita de solvente) **não existe proposta**.
+- **Mistura é o maior risco financeiro:** resíduo de refino (borra/sabão) e oleoquímico **não entram na mesma
+  carga** do UCO. Se o cliente juntar tudo num tanque, a conversa muda de "quanto vale" para "o que dá para separar".
+- **Documento é o argumento de fechamento:** MTR + certificado de destinação + descaracterização (cortesia
+  nossa) + relatório ESG quando pedirem (`python relatorio_esg.py --empresa ... --litros ... --periodo ...`).
+- **Contrato grande:** `proposta_contrato.py` (tabela escalonada por volume). Referência de mercado: UCO
+  tratado ~R$ 5.000/t na usina — nossa margem está em coleta + tratamento + rastreabilidade.
+- **Teto de compra:** **R$ 3,00/L apenas em Itu e Indaiatuba** (decisão de 30/11/2026). Fora dessas duas
+  cidades, segue a tabela do projeto.
+- Lead industrial que chega por WhatsApp/telefone: registrar em `bot/leads_inbound.json`
+  (ver id `inbound-001`, Concepta Ingredients) e seguir `comercial/abordagem-industrial.md`.
 - VALORES DE MERCADO — VENCIDOS (use como referência, sem fixar preço; os
   valores são MENORES que óleo de cozinha): resíduos vencidos pagam entre
   **R$ 0,50 e R$ 1,50 por kg** conforme o material e a DIFICULDADE DE

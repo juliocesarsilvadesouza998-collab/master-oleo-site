@@ -1,0 +1,1605 @@
+[
+ {
+  "razao_social": "Casa Alianca - Padaria Gourmet",
+  "segmento": "Padaria e confeitaria",
+  "cidade": "Salto/SP",
+  "email": "contato@padariaalianca.com.br",
+  "status": "novo"
+ },
+ {
+  "razao_social": "Kerry do Brasil LTDA",
+  "segmento": "Industria de ingredientes",
+  "cidade": "Campinas/SP",
+  "email": "dpo.kerry@lbca.com.br",
+  "status": "novo"
+ },
+ {
+  "razao_social": "Bagley do Brasil Alimentos LTDA",
+  "segmento": "Industria de alimentos (snacks)",
+  "cidade": "Campinas/SP",
+  "email": "aquiarcor@arcor.com",
+  "status": "novo"
+ },
+ {
+  "razao_social": "Alimentare Nutricao e Servicos LTDA",
+  "segmento": "Refeicoes coletivas (1 mi refeicoes/mes)",
+  "cidade": "Campinas/SP",
+  "email": "contato@redealimentare.com.br",
+  "status": "novo"
+ },
+ {
+  "razao_social": "Higa Produtos Alimenticios LTDA",
+  "segmento": "Atacado e varejo de alimentos",
+  "cidade": "Campinas/SP",
+  "email": "contato@higa.com.br",
+  "status": "novo"
+ },
+ {
+  "razao_social": "Kelco Industrial Produtos Animais LTDA",
+  "segmento": "Industria de alimentos pet",
+  "cidade": "Indaiatuba/SP",
+  "email": "comercial@kelcopetcare.com.br",
+  "status": "novo"
+ },
+ {
+  "razao_social": "Crista Industria e Comercio LTDA",
+  "segmento": "Industria de margarina e gorduras vegetais",
+  "cidade": "Indaiatuba/SP",
+  "email": "faleconosco@cristamargarina.com.br",
+  "status": "novo"
+ },
+ {
+  "razao_social": "Shinoda Alimentos LTDA",
+  "segmento": "Industria de ovos e alimentos",
+  "cidade": "Sorocaba/SP",
+  "email": "comercial.granja@shinoda.com.br",
+  "status": "novo"
+ },
+ {
+  "razao_social": "Food Brands Industria de Produtos Alimenticios S/A",
+  "segmento": "Industria de condimentos e alimentos",
+  "cidade": "Jundiai/SP",
+  "email": "sac@kisabor.ind.br",
+  "status": "novo"
+ },
+ {
+  "razao_social": "Castelo Alimentos S/A",
+  "segmento": "industria de alimentos (molhos, vinagres, conservas) - usa oleos vegetais em producao - NICHO PRIORITARIO (industria alimenticia)",
+  "cidade": "Jundiai/SP",
+  "email": "sacc@casteloalimentos.com.br",
+  "status": "novo"
+ },
+ {
+  "razao_social": "CRS Brands Industria e Comercio S/A",
+  "segmento": "Industria de bebidas e alimentos",
+  "cidade": "Jundiai/SP",
+  "email": "contato@crsbrands.com.br",
+  "status": "novo"
+ },
+ {
+  "razao_social": "Chr Hansen Industria e Comercio LTDA",
+  "segmento": "Industria de culturas e ingredientes",
+  "cidade": "Valinhos/SP",
+  "email": "braco@chr-hansen.com",
+  "status": "novo"
+ },
+ {
+  "razao_social": "Pronutrition do Brasil Industria de Suplementos",
+  "segmento": "Industria de suplementos alimentares",
+  "cidade": "Valinhos/SP",
+  "email": "compras@pronutrition.com.br",
+  "status": "novo"
+ },
+ {
+  "razao_social": "Atacado Diniz LTDA",
+  "segmento": "Atacado e distribuicao de alimentos",
+  "cidade": "Louveira/SP",
+  "email": "sac@atacadodiniz.com.br",
+  "status": "novo"
+ },
+ {
+  "razao_social": "SupraFoods Comercio de Alimentos LTDA",
+  "segmento": "indústria de alimentos (ingredientes proteicos)",
+  "cidade": "Americana",
+  "email": "comercial@suprafoods.com.br",
+  "status": "bounce"
+ },
+ {
+  "razao_social": "Natari Comercio de Alimentos LTDA",
+  "segmento": "Atacado de hortifrutis e alimentos",
+  "cidade": "Monte Mor/SP",
+  "email": "natari@alhonatari.com.br",
+  "status": "novo"
+ },
+ {
+  "razao_social": "Unigra Brasil Industria e Comercio de Produtos Alimenticios LTDA",
+  "segmento": "Industria de oleos, gorduras e margarinas",
+  "cidade": "Sorocaba/SP",
+  "email": "sac.br@mastermartini.com",
+  "status": "novo"
+ },
+ {
+  "razao_social": "AAK do Brasil Industria e Comercio de Oleos Vegetais LTDA",
+  "segmento": "Industria de oleos e gorduras especiais",
+  "cidade": "Jundiai/SP",
+  "email": "marketing.sola@aak.com",
+  "status": "novo"
+ },
+ {
+  "razao_social": "Bakels Brasil Ingredientes para Panificacao LTDA",
+  "segmento": "Industria de ingredientes para panificacao",
+  "cidade": "Vinhedo/SP",
+  "email": "brazil@bakels.com.br",
+  "status": "novo"
+ },
+ {
+  "razao_social": "Kemin Industria e Comercio LTDA",
+  "segmento": "Industria de ingredientes alimenticios",
+  "cidade": "Valinhos/SP",
+  "email": "marketing.foodlatam@kemin.com",
+  "status": "bounce"
+ },
+ {
+  "razao_social": "Marquespan Industria de Alimentos LTDA",
+  "segmento": "Industria de panificacao (paes congelados)",
+  "cidade": "Tatui/SP",
+  "email": "sac@marquespan.com.br",
+  "status": "bounce"
+ },
+ {
+  "razao_social": "Flamboia Alimentos LTDA",
+  "segmento": "Industria de alimentos",
+  "cidade": "Cabreuva/SP",
+  "email": "comercial@flamboia.com.br",
+  "status": "novo"
+ },
+ {
+  "razao_social": "Agrana Fruit Brasil Industria e Comercio LTDA",
+  "segmento": "Industria de frutas e ingredientes",
+  "cidade": "Cabreuva/SP",
+  "email": "atendimento@agrana.com",
+  "status": "novo"
+ },
+ {
+  "razao_social": "Bem Casado Industria de Alimentos e Bebidas LTDA",
+  "segmento": "Industria de arroz e alimentos",
+  "cidade": "Nova Odessa/SP",
+  "email": "sac@arrozbemcasado.com.br",
+  "status": "novo"
+ },
+ {
+  "razao_social": "Umity Indústria de Alimentos Ltda",
+  "segmento": "indústria de alimentos (pet food)",
+  "cidade": "Americana",
+  "email": "contato@umity.com.br",
+  "status": "novo"
+ },
+ {
+  "razao_social": "New Max Industrial Ltda (Grupo Solina)",
+  "segmento": "indústria de alimentos (ingredientes)",
+  "cidade": "Americana",
+  "email": "contato@newmaxindustrial.com.br",
+  "status": "novo"
+ },
+ {
+  "razao_social": "Bom Peixe Indústria e Comércio de Pescados",
+  "segmento": "indústria de alimentos (pescados e frutos do mar)",
+  "cidade": "Piracicaba",
+  "email": "contato@bompeixe.com.br",
+  "status": "bounce"
+ },
+ {
+  "razao_social": "Penina Alimentos Ltda",
+  "segmento": "indústria de alimentos (temperos e especiarias)",
+  "cidade": "Boituva",
+  "email": "contato@penina.com.br",
+  "status": "bounce"
+ },
+ {
+  "razao_social": "L'Apétisse Indústria de Alimentos Ltda",
+  "segmento": "indústria de alimentos (antepastos)",
+  "cidade": "Boituva",
+  "email": "contato@lapetisse.com.br",
+  "status": "novo"
+ },
+ {
+  "razao_social": "Only Fruit Indústria de Alimentos Ltda",
+  "segmento": "indústria de alimentos (frutas)",
+  "cidade": "Nova Odessa",
+  "email": "contato@onlyfruit.com.br",
+  "status": "novo"
+ },
+ {
+  "razao_social": "Nha Benta Indústria de Alimentos Ltda",
+  "segmento": "indústria de alimentos (panificação e café)",
+  "cidade": "Sorocaba/SP",
+  "email": "mario@nhabenta.com.br",
+  "status": "novo"
+ },
+ {
+  "razao_social": "Sorocaps Industria Farmaceutica LTDA",
+  "segmento": "Industria farmaceutica (encapsulados)",
+  "cidade": "Sorocaba/SP",
+  "email": "comercial@sorocaps.com.br",
+  "status": "novo"
+ },
+ {
+  "razao_social": "Sixty Pharma",
+  "segmento": "Industria farmaceutica",
+  "cidade": "Itu/SP",
+  "email": "contato@sixtypharma.com.br",
+  "status": "novo"
+ },
+ {
+  "razao_social": "Nutrisenior",
+  "segmento": "Produtos nutricionais",
+  "cidade": "Campinas/SP",
+  "email": "vendas@nutrisenior.com.br",
+  "status": "novo"
+ },
+ {
+  "razao_social": "Cellera Farma Industria Farmaceutica",
+  "segmento": "Industria farmaceutica (medicamentos e suplementos)",
+  "cidade": "Indaiatuba/SP",
+  "email": "sac@cellerafarma.com.br",
+  "status": "novo"
+ },
+ {
+  "razao_social": "Farmoterapica",
+  "segmento": "Industria farmaceutica (solucoes estereis e nutricao parenteral)",
+  "cidade": "Indaiatuba/SP",
+  "email": "atendimento@farmoterapica.com.br",
+  "status": "novo"
+ },
+ {
+  "razao_social": "Hile Industria de Alimentos (fabrica de suplementos)",
+  "segmento": "Industria de suplementos e nutraceuticos (encapsulados, capsulas, gomas)",
+  "cidade": "Jundiai/SP",
+  "email": "contato@hile.com.br",
+  "status": "novo"
+ },
+ {
+  "razao_social": "Pimenta Verde Alimentos Ltda (Rede Frango Assado)",
+  "segmento": "rede de restaurantes rotisserie (fritura alto volume)",
+  "cidade": "Louveira/SP (sede, Rod. Anhanguera km 72)",
+  "email": "sac@redefrangoassado.com.br",
+  "status": "respondido"
+ },
+ {
+  "razao_social": "Gomah Comercio e Industria de Sementes Ltda",
+  "segmento": "industria de alimentos (sementes naturais)",
+  "cidade": "Sorocaba/SP",
+  "email": "comercial@gomah.com.br",
+  "status": "novo"
+ },
+ {
+  "razao_social": "Supermercados Sao Roque LTDA",
+  "segmento": "Supermercados (rede, grande gerador de oleo de fritura)",
+  "cidade": "Salto/SP (2 lojas; rede 26 lojas: Salto, Sorocaba, Tatuí, Boituva, Ibiúna, Aluminio, Avare)",
+  "email": "sac@smsr.com.br",
+  "status": "novo"
+ },
+ {
+  "razao_social": "Mega Ingredientes Alimenticios Ltda",
+  "segmento": "industria de ingredientes alimenticios (emulsificantes, confeitaria, sorvetes) - usa gorduras e oleos vegetais",
+  "cidade": "Indaiatuba/SP",
+  "email": "contato@megasabor.com.br",
+  "status": "novo"
+ },
+ {
+  "razao_social": "Generoso Alimentos (Grupo DJL)",
+  "segmento": "industria de alimentos (biscoitos, cafe, massas; food service) - oleo de fritura em volume",
+  "cidade": "Sorocaba/SP",
+  "email": "contato@generosoalimentos.com.br",
+  "status": "bounce"
+ },
+ {
+  "razao_social": "BRF S.A. (planta Itu/SP)",
+  "segmento": "Indústria de alimentos (processados)",
+  "cidade": "Itu/SP",
+  "email": "sac@brf.com.br",
+  "status": "bounce"
+ },
+ {
+  "razao_social": "Grow Quimica e Farmaceutica LTDA",
+  "segmento": "industria farmaceutica e encapsulados (Indaiatuba)",
+  "cidade": "Indaiatuba/SP",
+  "email": "compliance@growqf.com.br",
+  "status": "novo"
+ },
+ {
+  "razao_social": "Produtos Marcy - Alimentos (Campinas)",
+  "segmento": "industria de alimentos (molhos, farinaceos, especiarias, graos) - 200+ produtos, 2000 estabelecimentos RMC; MX valido 12/09",
+  "cidade": "Campinas/SP",
+  "email": "contato@produtosmarcy.com.br",
+  "status": "novo"
+ },
+ {
+  "razao_social": "Gerresheimer Sistemas Plasticos Medicinais Sao Paulo Ltda",
+  "segmento": "industria de sistemas plasticos medicinais e farmaceutica (drug delivery) - NICHO PRIORITARIO (encapsulados/farmaceuticas)",
+  "cidade": "Indaiatuba/SP",
+  "email": "info-indaiatuba@gerresheimer.com",
+  "status": "novo"
+ },
+ {
+  "razao_social": "Vitafor Nutrientes (industria de suplementos)",
+  "segmento": "industria de suplementos e nutraceuticos (encapsulados, oleos) - NICHO PRIORITARIO",
+  "cidade": "SP (fabrica DDD 15 - regiao Sorocaba)",
+  "email": "sac@vitafor.com.br",
+  "status": "novo"
+ },
+ {
+  "razao_social": "Alma Quente Molhos Artesanais",
+  "segmento": "industria de molhos artesanais (molhos, condimentos) - usa oleos vegetais; email publico no Facebook oficial",
+  "cidade": "Indaiatuba/SP",
+  "email": "contato@almaquente.com.br",
+  "status": "novo"
+ },
+ {
+  "razao_social": "EmbaVi Industria e Comercio Ltda",
+  "segmento": "industria de alimentos (molhos, vinagres e oleos vegetais) - usa oleos vegetais; Valinhos a ~30km de Salto; MX Outlook valido 14/09",
+  "cidade": "Valinhos/SP",
+  "email": "financeiro@embavi.com.br",
+  "status": "novo"
+ },
+ {
+  "razao_social": "TBS Santos Industria e Comercio de Alimentos Ltda (The Best Salgados)",
+  "segmento": "industria de salgados congelados (fritura em volume) - oleo de fritura; Indaiatuba a ~20km de Salto; MX valido 14/09",
+  "cidade": "Indaiatuba/SP",
+  "email": "atendimento@thebestsalgados.com.br",
+  "status": "bounce"
+ },
+ {
+  "razao_social": "Homemade Alimentos Ltda",
+  "segmento": "industria de alimentos (geleias artesanais e food service) - Itupeva a ~30km de Salto; MX Locaweb valido 14/09",
+  "cidade": "Itupeva/SP",
+  "email": "homemade@homemade.com.br",
+  "status": "novo"
+ },
+ {
+  "razao_social": "Meqso Distribuidora de Alimentos Ltda",
+  "segmento": "distribuidora de alimentos - estoque de oleo vegetal vencido",
+  "cidade": "Jundiai/SP",
+  "email": "contato@meqso.com.br",
+  "status": "bounce"
+ },
+ {
+  "razao_social": "Avec Comercio e Distribuicao de Alimentos Ltda",
+  "segmento": "Distribuidora de alimentos food service - estoque de oleo vegetal vencido",
+  "cidade": "Campinas/SP",
+  "email": "avec@aveccampinas.com.br",
+  "status": "novo"
+ },
+ {
+  "razao_social": "Estrela Distribuidora de Alimentos",
+  "segmento": "Distribuidora de alimentos - estoque de oleo vegetal vencido",
+  "cidade": "Campinas/SP",
+  "email": "contato@estrelacampinas.com.br",
+  "status": "novo"
+ },
+ {
+  "razao_social": "TRZ Food Atacadista de Proteinas",
+  "segmento": "Atacadista / CD de proteinas e alimentos",
+  "cidade": "Campinas/SP",
+  "email": "contato@trzfood.com.br",
+  "status": "novo"
+ },
+ {
+  "razao_social": "Nutrivigor Refeicoes Coletivas Ltda",
+  "segmento": "Refeicoes coletivas / cozinhas industriais (PAT)",
+  "cidade": "Campinas/SP",
+  "email": "contato@nutrivigor.com.br",
+  "status": "novo"
+ },
+ {
+  "razao_social": "Dori Alimentos S.A.",
+  "segmento": "Industria de biscoitos, balas e confeitos",
+  "cidade": "Elias Fausto/SP",
+  "email": "sac@dori.com.br",
+  "status": "novo"
+ },
+ {
+  "razao_social": "Hospital Regional de Sorocaba Dr. Adib Domingos Jatene (SPDM)",
+  "segmento": "Hospital publico de grande porte - cozinha hospitalar (nutricao pacientes + refeitorio), canal OUVIDORIA (responde gente, licao Oba/Arcor invertida); fit ESG + auditoria de residuos",
+  "cidade": "Sorocaba/SP",
+  "email": "ouvidoria@hrs.spdm.org.br",
+  "status": "novo"
+ },
+ {
+  "razao_social": "Capivariana Alimentos Ltda",
+  "segmento": "industria de alimentos (graos, arroz, feijao, farinhas) - 50 anos, 2-8t de graos/dia; Capivari a ~30km de Salto; MX valido 18/09",
+  "cidade": "Capivari/SP",
+  "email": "atendimento@capivariana.com.br",
+  "status": "novo"
+ },
+ {
+  "razao_social": "Sauvet Industria Farmaceutica e Veterinaria Ltda",
+  "segmento": "industria farmaceutica e veterinaria - NICHO PRIORITARIO (encapsulados/farmaceuticas); MX Claramail valido 19/09",
+  "cidade": "Campinas/SP",
+  "email": "contato@sauvet.com.br",
+  "status": "novo"
+ },
+ {
+  "razao_social": "Traviu Alimentos (food service e cozinhas industriais)",
+  "segmento": "Distribuicao de alimentos para food service - estoque de oleo vegetal vencido",
+  "cidade": "Campinas/SP",
+  "email": "contato@traviualimentos.com.br",
+  "status": "novo"
+ },
+ {
+  "razao_social": "Alibra Ingredientes Alimenticios (gorduras em po e emulsificantes)",
+  "segmento": "Industria de gorduras e emulsificantes alimenticios - NICHO PRIORITARIO (oleos e gorduras)",
+  "cidade": "Campinas/SP",
+  "email": "sac@alibra.com.br",
+  "status": "novo"
+ },
+ {
+  "razao_social": "Alibra Comercio e Industria",
+  "segmento": "Industria de gorduras e emulsificantes alimenticios - NICHO PRIORITARIO (oleos e gorduras)",
+  "cidade": "Campinas/SP",
+  "email": "contato@alibra.com.br",
+  "status": "bounce"
+ },
+ {
+  "razao_social": "PepsiCo do Brasil (Elma Chips, Quaker, Gatorade)",
+  "segmento": "Industria de alimentos - salgadinhos, batata frita (fritura industrial em VOLUME MUITO ALTO) - NICHO PRIORITARIO",
+  "cidade": "SP (fabricas em Campinas, Jundiai e outras)",
+  "email": "faleconosco@pepsico.com",
+  "status": "bounce"
+ },
+ {
+  "razao_social": "Moinho Paulista Industria de Farinhas",
+  "segmento": "Industria de moagem e farinhas - oleo e gordura vegetal vencidos",
+  "cidade": "Jundiai/SP",
+  "email": "contato@moinhopaulista.com.br",
+  "status": "bounce"
+ },
+ {
+  "razao_social": "Piraque Industria de Biscoitos",
+  "segmento": "Industria de biscoitos e massas - oleo de fritura em volume",
+  "cidade": "Jundiai/SP",
+  "email": "contato@piraque.com.br",
+  "status": "bounce"
+ },
+ {
+  "razao_social": "MegaG Alimentos (distribuidora de alimentos Jundiai)",
+  "segmento": "Distribuidora de alimentos - estoque de oleo vegetal vencido",
+  "cidade": "Jundiai/SP",
+  "email": "contato@megag.com.br",
+  "status": "novo"
+ },
+ {
+  "razao_social": "M. Dias Branco S/A (Piraque, Adria, Vitarella, Finna)",
+  "segmento": "Industria de biscoitos e massas (fritura industrial em volume MUITO ALTO) - NICHO PRIORITARIO",
+  "cidade": "SP (fabrica em Jundiai - maior fabricante de biscoitos do Brasil)",
+  "email": "sac@mdiasbranco.com.br",
+  "status": "novo"
+ },
+ {
+  "razao_social": "Kazuo Alimentos (fabrica de maionese e molhos - Americana/SP)",
+  "segmento": "industria de maioneses, molhos e conservas (vencidos >40% gordura) - NICHO PRIORITARIO",
+  "cidade": "Americana/SP",
+  "email": "sac@kazuo.com.br",
+  "status": "novo"
+ },
+ {
+  "razao_social": "Brasfrigo S/A (frigorifico - Salto/SP)",
+  "segmento": "Frigorifico (gordura animal e oleo de fritura - volume alto) - NICHO PRIORITARIO; localizacao em SALTO (mesma cidade da Master Oleo)",
+  "cidade": "Salto/SP",
+  "email": "sac@brasfrigo.com.br",
+  "status": "respondido"
+ },
+ {
+  "razao_social": "Dubom Indústria de Alimentos Ltda",
+  "segmento": "indústria de alimentos (molhos e conservas)",
+  "cidade": "Hortolândia",
+  "email": "contato@sabordubom.com.br",
+  "status": "novo"
+ },
+ {
+  "razao_social": "Adimix Indústria e Comércio de Aditivos para Panificação Ltda",
+  "segmento": "indústria de aditivos para panificação (pré-misturas, gorduras)",
+  "cidade": "Jundiaí/SP",
+  "email": "sac@adimix.com.br",
+  "status": "novo"
+ },
+ {
+  "razao_social": "Walsywa Indústria e Comércio de Produtos Alimentícios Ltda",
+  "segmento": "indústria de biscoitos e panificação",
+  "cidade": "Jundiaí/SP",
+  "email": "vendas@walsywa.com.br",
+  "status": "novo"
+ },
+ {
+  "razao_social": "Sensient Technologies Ingredientes do Brasil Ltda",
+  "segmento": "indústria de ingredientes alimentícios (corantes e aromas)",
+  "cidade": "Jundiaí/SP",
+  "email": "atendimento@sensient.com",
+  "status": "novo"
+ },
+ {
+  "razao_social": "MasterSense Ingredientes Alimentícios Ltda",
+  "segmento": "indústria de ingredientes e inovação alimentícia",
+  "cidade": "Jundiaí/SP",
+  "email": "vendas@mastersense.com",
+  "status": "novo"
+ },
+ {
+  "razao_social": "Conrail Industria e Comercio de Produtos Alimenticios Ltda",
+  "segmento": "industria de maioneses, catchups e mostardas (food service) - NICHO PRIORITARIO (vencidos >40% gordura)",
+  "cidade": "Campo Limpo Paulista/SP",
+  "email": "sac@mareia.com.br",
+  "status": "novo"
+ },
+ {
+  "razao_social": "Grupo Lanchero Alimentos (Lanchero, D'mais, Bona)",
+  "segmento": "industria de maioneses, catchups, mostardas e molhos (food service) - NICHO PRIORITARIO (vencidos >40% gordura)",
+  "cidade": "Marilia/SP",
+  "email": "sac@lanchero.com.br",
+  "status": "novo"
+ },
+ {
+  "razao_social": "Piraquê (fábrica Jundiaí)",
+  "segmento": "Indústria de biscoitos",
+  "cidade": "Jundiaí/SP",
+  "email": "sac@piraque.com.br",
+  "status": "novo"
+ },
+ {
+  "razao_social": "Fugini Alimentos LTDA",
+  "segmento": "industria de maionese, molhos e conservas",
+  "cidade": "Monte Alto/SP",
+  "email": "suportevendas1@fugini.com.br",
+  "status": "novo"
+ },
+ {
+  "razao_social": "Eurofarma Laboratorios S.A.",
+  "segmento": "industria farmaceutica (gigante nacional) - NICHO PRIORITARIO (encapsulados/farmaceuticas)",
+  "cidade": "Itapevi/SP",
+  "email": "euroatende@eurofarma.com",
+  "status": "novo"
+ },
+ {
+  "razao_social": "Mars Brasil (chocolates e petcare)",
+  "segmento": "industria alimenticia gigante (chocolates e petcare) - oleo de fritura e gorduras em volume",
+  "cidade": "SP (operacao nacional)",
+  "email": "sac.brasil@mars.com.br",
+  "status": "novo"
+ },
+ {
+  "razao_social": "Romariz Alimentos Ltda",
+  "segmento": "Industria de maionese e molhos",
+  "cidade": "Sao Paulo/SP",
+  "email": "faleconosco@romariz.com.br",
+  "status": "novo"
+ },
+ {
+  "razao_social": "Mondiale Alimentos Ltda",
+  "segmento": "industria de alimentos (massas, molhos, conservas, antepastos) - usa oleos vegetais em conservas e molhos; Sao Roque a ~20km de Salto; MX Locaweb valido 19/09",
+  "cidade": "Sao Roque/SP",
+  "email": "sac@mondialealimentos.com.br",
+  "status": "novo"
+ },
+ {
+  "razao_social": "Camil Alimentos S/A (arroz, feijao, graos)",
+  "segmento": "Industria de alimentos (graos) - biodiesel demanda alta; oleo de fritura em volume",
+  "cidade": "Sao Paulo/SP (fabrica em Itaqui/RS e SP)",
+  "email": "sac@camil.com.br",
+  "status": "novo"
+ },
+ {
+  "razao_social": "Camil Alimentos S/A",
+  "segmento": "Industria de alimentos (graos) - oleo de fritura industrial e vencidos",
+  "cidade": "Sao Paulo/SP",
+  "email": "comercial@camil.com.br",
+  "status": "bounce"
+ },
+ {
+  "razao_social": "Cacau Show Industria e Comercio (maior rede de chocolates finos do Brasil)",
+  "segmento": "Industria de chocolates (manteiga de cacau, gorduras vegetais em volume) - NICHO PRIORITARIO (vencidos >40% gordura)",
+  "cidade": "SP (fabrica em Itapevi/SP, 2000+ lojas)",
+  "email": "atendimento@cacaushow.com.br",
+  "status": "novo"
+ },
+ {
+  "razao_social": "Kopenhagen (Grupo CRM - chocolates premium)",
+  "segmento": "Industria de chocolates e confeitaria - gorduras vegetais, manteiga de cacau, oleo de fritura",
+  "cidade": "Sao Paulo/SP (fabrica em SP)",
+  "email": "sac@kopenhagen.com.br",
+  "status": "novo"
+ },
+ {
+  "razao_social": "Bunge Alimentos S/A (oleos vegetais, margarinas e gorduras)",
+  "segmento": "Industria de oleos vegetais, margarinas e gorduras - NICHO PRIORITARIO (oleos e gorduras)",
+  "cidade": "SP (fabrica em Gaspar e escritorio SP)",
+  "email": "sac@bunge.com",
+  "status": "novo"
+ },
+ {
+  "razao_social": "Biolab Farmacêutica Ltda.",
+  "segmento": "Indústria farmacêutica (encapsulados) - NICHO PRIORITÁRIO (óleo vegetal limpeza máquinas)",
+  "cidade": "São Paulo/SP (fábricas em Taboão da Serra, Jandira, Bragança Paulista)",
+  "email": "faleconosco@biolabfarma.com.br",
+  "status": "novo"
+ },
+ {
+  "razao_social": "Siol Alimentos Ltda",
+  "segmento": "Industria de oleos, maioneses e gordura vegetal (Google MX)",
+  "cidade": "Jundiai/SP",
+  "email": "sac@siol.com.br",
+  "status": "bounce"
+ },
+ {
+  "razao_social": "Metha Distribuidora de Produtos Ltda",
+  "segmento": "Refeicoes coletivas (360k refeicoes/mes - Hostinger MX)",
+  "cidade": "Sorocaba/SP",
+  "email": "comercial@methaalimentosoficial.com",
+  "status": "novo"
+ },
+ {
+  "razao_social": "BRF S.A. Unidade Sorocaba",
+  "segmento": "Industria de alimentos frigorifico (Outlook MX)",
+  "cidade": "Sorocaba/SP",
+  "email": "faleconosco@brf-br.com",
+  "status": "bounce"
+ },
+ {
+  "razao_social": "Balan Ingredientes Ltda",
+  "segmento": "distribuidora de materias-primas alimenticias (oleos, gorduras e ingredientes) - MX Locaweb valido 24/09",
+  "cidade": "Jundiai/SP",
+  "email": "comercial@balaningredientes.com.br",
+  "status": "novo"
+ },
+ {
+  "razao_social": "Maguacamp Distribuidora (Sorocaba/Campinas)",
+  "segmento": "distribuidora de alimentos e bebidas (estoque de oleo vegetal vencido) - MX Kinghost valido 24/09",
+  "cidade": "Sorocaba/Campinas-SP",
+  "email": "comercial@maguacamp.com.br",
+  "status": "novo"
+ },
+ {
+  "razao_social": "Green Ingredientes Especiais Ltda",
+  "segmento": "distribuidora de ingredientes especiais para industria alimenticia (oleos e gorduras) - MX valido 24/09",
+  "cidade": "Jundiai/SP",
+  "email": "marcelo@greeningredients.com.br",
+  "status": "novo"
+ },
+ {
+  "razao_social": "Atlantica Foods Group (Jundiai/SP)",
+  "segmento": "fornecedora global de ingredientes e materias-primas alimenticias (oleos, gorduras) - MX Outlook valido 24/09",
+  "cidade": "Jundiai/SP",
+  "email": "atlanticafoods@atlanticafoods.com",
+  "status": "novo"
+ },
+ {
+  "razao_social": "Level Alimentos Ltda (Indaiatuba/SP)",
+  "segmento": "industria de alimentos em po (tecnologia dryblend) - usa oleos e gorduras vegetais; Indaiatuba/SP; MX sslbr valido 24/09",
+  "cidade": "Indaiatuba/SP",
+  "email": "contato@levelalimentos.com.br",
+  "status": "novo"
+ },
+ {
+  "razao_social": "Romica Brasil Comercio de Alimentos Ltda",
+  "segmento": "Industria de alimentos (cremes culinarios, chantilly, gorduras vegetais) - NICHO PRIORITARIO",
+  "cidade": "Louveira/SP",
+  "email": "sac@cremejundiai.com.br",
+  "status": "novo"
+ },
+ {
+  "razao_social": "Dominos Pizza (Unidade Itu)",
+  "segmento": "Pizzaria (gordura vegetal e fritura)",
+  "cidade": "Itu/SP",
+  "email": "contato@dominos.com.br",
+  "status": "novo"
+ },
+ {
+  "razao_social": "Pizza Hut Brasil (Unidade Itu)",
+  "segmento": "Pizzaria (gordura e fritura)",
+  "cidade": "Itu/SP",
+  "email": "sac@pizzahut.com.br",
+  "status": "bounce"
+ },
+ {
+  "razao_social": "Tostally",
+  "segmento": "Industria de snacks/fritas (fritura industrial continua - oleo usado em volume)",
+  "cidade": "",
+  "email": "contato@tostally.com.br",
+  "status": "bounce"
+ },
+ {
+  "razao_social": "Tostally",
+  "segmento": "Industria de snacks/fritas (fritura industrial continua - oleo usado em volume)",
+  "cidade": "",
+  "email": "comercial@tostally.com.br",
+  "status": "bounce"
+ },
+ {
+  "razao_social": "Cargill Agricola S.A.",
+  "segmento": "industria de oleos vegetais e gorduras - NICHO PRIORITARIO (oleos e gorduras)",
+  "cidade": "SP (operacao nacional - oleos, gorduras, ingredientes)",
+  "email": "sac@sac-cargill.com.br",
+  "status": "novo"
+ },
+ {
+  "razao_social": "Predilecta Alimentos Ltda",
+  "segmento": "industria de maioneses, condimentos, molhos e conservas - NICHO PRIORITARIO (vencidos >40% gordura)",
+  "cidade": "Matao/SP",
+  "email": "falecom@sacresponde.com.br",
+  "status": "novo"
+ },
+ {
+  "razao_social": "Aleatory Alimentos Ltda",
+  "segmento": "Industria de alimentos (cozinha industrial, oleo fritura) - MX Kinghost valido 29/09",
+  "cidade": "Campinas/SP",
+  "email": "contato@aleatory.com.br",
+  "status": "novo"
+ },
+ {
+  "razao_social": "Cacique Alimentos (tradicional em SP)",
+  "segmento": "Industria alimenticia (refeitorio, oleo fritura) - MX Google valido 29/09",
+  "cidade": "Campinas/SP",
+  "email": "sac@cacique.com.br",
+  "status": "bounce"
+ },
+ {
+  "razao_social": "Oil Company Comercio de Oleos Vegetais Ltda",
+  "segmento": "comercializacao de oleos vegetais e gorduras (oleos de soja, canola, girassol, palma, gordura vegetal) - pode ter estoque de oleos vencidos; MX Outlook valido 30/09",
+  "cidade": "Sao Paulo/SP (escritorio; atuacao nacional)",
+  "email": "oilcompany@oilcompany.com.br",
+  "status": "novo"
+ },
+ {
+  "razao_social": "Bauducco Industria de Alimentos Ltda (Jundiai)",
+  "segmento": "Industria de panificacao e confeitaria (usa gorduras vegetais e margarinas em alta escala) - NICHO PRIORITARIO (vencidos >40% gordura) - MX Outlook valido 01/10",
+  "cidade": "Jundiai/SP (fabrica em Jundiai - panettones, pão de mel, biscoitos)",
+  "email": "sac@bauducco.com.br",
+  "status": "bounce"
+ },
+ {
+  "razao_social": "Bimbo Brasil (Plus Ultra, El Milagro)",
+  "segmento": "Industria de panificacao (paes, bolos, tortas congeladas - usa oleos, gorduras e margarinas vegetais em escala industrial) - NICHO PRIORITARIO (vencidos >40% gordura) - MX skymail valido 01/10",
+  "cidade": "SP (fabrica em Jundiai/Votorantim - paes, bolos, tortas congeladas)",
+  "email": "faleconosco@gb.com.br",
+  "status": "bounce"
+ },
+ {
+  "razao_social": "Atlhetica Nutrition (suplementos alimentares - Campinas/SP)",
+  "segmento": "industria de suplementos e nutraceuticos (encapsulados, whey, vitaminas) - NICHO PRIORITARIO (encapsulados/farmaceuticas); email no rodape do site oficial; MX Kinghost valido 12/10",
+  "cidade": "Campinas/SP",
+  "email": "atlhetica@atlhetica.com.br",
+  "status": "novo"
+ },
+ {
+  "razao_social": "Fullcaps Encapsulamento e Envase Ltda",
+  "segmento": "industria de encapsulados e nutraceuticos (manufatura por contrato, capsulas gelatinosas e vegetais) - NICHO PRIORITARIO (encapsulados/farmaceuticas, oleo vegetal limpeza maquinas)",
+  "cidade": "Sorocaba/SP",
+  "email": "comercial@fullcaps.com.br",
+  "status": "bounce"
+ },
+ {
+  "razao_social": "WBM Alimentos Ltda",
+  "segmento": "industria alimenticia (terceirizacao, ingredientes, envase de oleos e aromas) - usa oleos vegetais",
+  "cidade": "Jundiai/SP",
+  "email": "contato@wbmalimentos.com.br",
+  "status": "novo"
+ },
+ {
+  "razao_social": "BRGMN Comercio de Alimentos Ltda (Jundia Foods)",
+  "segmento": "distribuidora de alimentos (maioneses, molhos, congelados) - possivel geracao de vencidos",
+  "cidade": "Barueri/SP",
+  "email": "sac@jundiafoods.com.br",
+  "status": "novo"
+ },
+ {
+  "razao_social": "Ello Ingredientes Alimenticios Ltda (Salto/SP - mesma cidade)",
+  "segmento": "industria de ingredientes alimenticios (gorduras, emulsificantes, estabilizantes - usa oleos vegetais e gorduras em producao) - NICHO PRIORITARIO (industria alimenticia); MX Outlook valido 14/10",
+  "cidade": "Salto/SP",
+  "email": "marketing@elloingredientes.com.br",
+  "status": "novo"
+ },
+ {
+  "razao_social": "Sun Foods Brasil Industria e Comercio Ltda",
+  "segmento": "industria de especialidades alimenticias (ingredientes, congelados, conservas - usa gorduras vegetais) - NICHO PRIORITARIO (industria alimenticia); MX Locaweb valido 14/10",
+  "cidade": "Itu/SP",
+  "email": "vendas@sunfoods.com.br",
+  "status": "novo"
+ },
+ {
+  "razao_social": "Alere Alimentacao e Servicos Ltda (3000+ colaboradores)",
+  "segmento": "refeicoes coletivas e restaurantes corporativos (oleo de fritura alto volume em todas as cozinhas) - NICHO PRIORITARIO (oleo de fritura usado); MX Emailemnuvem valido 14/10",
+  "cidade": "Sorocaba/SP",
+  "email": "gerente.relacionamento@alerealimentacao.com.br",
+  "status": "novo"
+ },
+ {
+  "razao_social": "Rede Campeao (4 postos na Rodovia Bandeirantes - Campinas/SP)",
+  "segmento": "rede de restaurantes em postos de combustivel (oleo de fritura alto volume - fritura continua em todas as lojas) - NICHO PRIORITARIO (oleo de fritura usado); MX Locaweb valido 14/10",
+  "cidade": "Campinas/SP",
+  "email": "redecampeao@redecampeao.com.br",
+  "status": "novo"
+ },
+ {
+  "razao_social": "Risotto Mix Gastronomia Fast Food Franquias (Campinas/SP)",
+  "segmento": "rede de franquias de restaurantes (oleo de fritura usado em todas as lojas) - NICHO PRIORITARIO (oleo de fritura usado); MX self-hosted valido 14/10",
+  "cidade": "Campinas/SP",
+  "email": "sac@risottomix.com.br",
+  "status": "novo"
+ },
+ {
+  "razao_social": "Fantastico Alimentos Ltda (Jacarei/SP)",
+  "segmento": "industria de alimentos (molhos, conservas, condimentos - usa oleos vegetais em producao, estoque de vencidos) - NICHO PRIORITARIO (industria alimenticia); MX Outlook valido 14/10",
+  "cidade": "Jacarei/SP",
+  "email": "faleconosco@fantasticoalimentos.com.br",
+  "status": "novo"
+ },
+ {
+  "razao_social": "Ameripan Distribuidora de Produtos para Panificacao Ltda",
+  "segmento": "distribuidora de produtos para panificacao, confeitaria e sorveteria (margarinas, gorduras vegetais e oleos - vencidos >40% gordura) - NICHO PRIORITARIO; MX mail.ameripan.com.br valido 14/10",
+  "cidade": "Americana/Indaiatuba/Campinas-SP",
+  "email": "atendimento@ameripan.com.br",
+  "status": "novo"
+ },
+ {
+  "razao_social": "Mirassol Refeições Ltda (Indaiatuba/SP - opera em Salto, Indaiatuba, Cabreúva, Itu)",
+  "segmento": "refeicoes coletivas e cozinhas industriais (60k refeicoes/mes, fritura diaria em volume) - NICHO PRIORITARIO (oleo de fritura usado); MX Google valido 14/10",
+  "cidade": "Indaiatuba/SP",
+  "email": "mirassol@mirassolrefeicoes.com.br",
+  "status": "novo"
+ },
+ {
+  "razao_social": "Supermercados Nagumo (Mixter Atacado e Varejo - rede regional SP)",
+  "segmento": "supermercados (rede regional, padaria/rotisserie/acougue, fritura alto volume) - NICHO PRIORITARIO (oleo de fritura usado); MX Outlook valido 14/10",
+  "cidade": "Guarulhos/SP (lojas na RM SP e interior)",
+  "email": "relacionamento@nagumo.com.br",
+  "status": "respondido"
+ },
+ {
+  "razao_social": "Bioactive Suplementos Alimentares Ltda",
+  "segmento": "industria de suplementos e encapsulados - NICHO PRIORITARIO (encapsulados/farmaceuticas, oleo vegetal limpeza maquinas); MX Outlook valido 15/10",
+  "cidade": "Indaiatuba/SP",
+  "email": "sac@bioactive.com.br",
+  "status": "novo"
+ },
+ {
+  "razao_social": "Menegon Alimentos Ltda",
+  "segmento": "industria de alimentos (pellets para salgadinhos e lasanhas - oleo de fritura em volume); MX SpamExperts valido 15/10",
+  "cidade": "Maua/SP",
+  "email": "contato@menegonalimentos.com.br",
+  "status": "novo"
+ },
+ {
+  "razao_social": "Athos Farma Industria Farmaceutica Ltda",
+  "segmento": "industria farmaceutica (medicamentos alopaticos) - NICHO PRIORITARIO (encapsulados/farmaceuticas); MX self-hosted valido 15/10",
+  "cidade": "Indaiatuba/SP",
+  "email": "comercial@athosfarma.ind.br",
+  "status": "bounce"
+ },
+ {
+  "razao_social": "R-Food Refeicoes Ltda (refeicoes coletivas Sorocaba/SP)",
+  "segmento": "refeicoes coletivas e cozinhas industriais (oleo de fritura alto volume em todas as cozinhas) - NICHO PRIORITARIO",
+  "cidade": "Sorocaba/SP",
+  "email": "contato@rfoodrefeicoes.com.br",
+  "status": "novo"
+ },
+ {
+  "razao_social": "Gluten Free Alimentos Ltda (Jundiai/SP)",
+  "segmento": "industria de alimentos (terceirizacao de producao - glúten free, oleos vegetais e gorduras) - NICHO PRIORITARIO",
+  "cidade": "Jundiai/SP",
+  "email": "comercial@gfree.com.br",
+  "status": "novo"
+ },
+ {
+  "razao_social": "Caicara Alimentos Ltda (industria de cafe - Jundiai/SP)",
+  "segmento": "industria de alimentos (cafe, torrefacao, 1000t/mes - oleo e gordura vegetal de maquinas) - NICHO PRIORITARIO (industria alimenticia)",
+  "cidade": "Jundiai/SP",
+  "email": "comercial@caicaraalimentos.com.br",
+  "status": "bounce"
+ },
+ {
+  "razao_social": "FastNFit Restaurante e Lanchonete Ltda (Salto/SP)",
+  "segmento": "restaurante e cozinha industrial (marmitas congeladas, fritura diaria em cozinha industrial) - NICHO PRIORITARIO (mesma cidade da Master Oleo)",
+  "cidade": "Salto/SP",
+  "email": "sac@fastnfit.com.br",
+  "status": "bounce"
+ },
+ {
+  "razao_social": "Bremil Industria de Produtos Alimenticios Ltda",
+  "segmento": "industria de alimentos (proteinas de soja e ingredientes carneos - oleos e gorduras vegetais em producao) - NICHO PRIORITARIO (industria alimenticia)",
+  "cidade": "Indaiatuba/SP",
+  "email": "comercial@bremil.com.br",
+  "status": "novo"
+ },
+ {
+  "razao_social": "Bom Recheio Alimentos (Jundiai/SP)",
+  "segmento": "industria de alimentos (margarinas e gorduras vegetais) - NICHO PRIORITARIO (oleos e gorduras)",
+  "cidade": "Jundiai/SP",
+  "email": "comercial@bomrecheio.com.br",
+  "status": "bounce"
+ },
+ {
+  "razao_social": "AVEC Jundiai Distribuidora de Produtos Alimenticios Ltda (33 cidades, 115km raio)",
+  "segmento": "DISTRIBUIDORA de alimentos e limpeza - EMAIL DE FORNECEDORES (canal direto comercial) - PRIORIDADE ALTA",
+  "cidade": "Jundiai/SP",
+  "email": "contato.fornecedor@avecjundiai.com.br",
+  "status": "novo"
+ },
+ {
+  "razao_social": "Sandeleh Alimentos Ltda (industria de conservas, 250 funcionarios, 5k clientes)",
+  "segmento": "INDUSTRIA de conservas, azeites e vinagres - email de VENDAS/COMERCIAL - oleos e gorduras na producao",
+  "cidade": "Sorocaba/SP",
+  "email": "vendas@sandeleh.com.br",
+  "status": "novo"
+ },
+ {
+  "razao_social": "Sweetmix Industria Comercio Importacao e Exportacao Ltda (ingredientes - Sorocaba/SP)",
+  "segmento": "INDUSTRIA de edulcorantes e ingredientes alimenticios - contato direto COMERCIAL - oleos e gorduras em producao",
+  "cidade": "Sorocaba/SP",
+  "email": "carolina.toledo@sweetmix.com.br",
+  "status": "novo"
+ },
+ {
+  "razao_social": "Supermercado Martins Carnes LTDA",
+  "segmento": "supermercado/acougue (carne, fritura, oleo usado em volume) - NICHO PRIORITARIO (oleo de fritura); Google MX valido 17/10; mesma cidade da Master Oleo",
+  "cidade": "Salto/SP",
+  "email": "martins@martinscarnes.com",
+  "status": "novo"
+ },
+ {
+  "razao_social": "Alimentos Dallas Industria e Comercio Ltda",
+  "segmento": "industria de massas e alimentos (massas alimenticias, oleo de producao e limpeza) - NICHO PRIORITARIO; Locaweb MX valido 17/10",
+  "cidade": "Cabreuva/SP",
+  "email": "sac@alimentosdallas.com.br",
+  "status": "bounce"
+ },
+ {
+  "razao_social": "Blanver do Brasil Industria Farmaceutica Ltda (unidade IFA Indaiatuba)",
+  "segmento": "industria farmaceutica (IFA - Insumo Farmaceutico Ativo e medicamentos) - NICHO PRIORITARIO (encapsulados/farmaceuticas, oleo vegetal limpeza maquinas); MX Outlook valido 19/10",
+  "cidade": "Indaiatuba/SP",
+  "email": "sac@blanver.com.br",
+  "status": "novo"
+ },
+ {
+  "razao_social": "Saripan Alimentos LTDA (congelados de panificacao)",
+  "segmento": "Industria de panificacao congelada (margarinas e gorduras)",
+  "cidade": "Jundiai/SP",
+  "email": "vendas@saripan.com.br",
+  "status": "novo"
+ },
+ {
+  "razao_social": "Padan Alimentos (panificacao industrial)",
+  "segmento": "Industria de panificacao (margarinas e gorduras vegetais)",
+  "cidade": "Jundiai/SP",
+  "email": "vendas@padanalimentos.com.br",
+  "status": "bounce"
+ },
+ {
+  "razao_social": "Bocata Panificio (padaria industrial 50 anos)",
+  "segmento": "Industria de panificacao (frituras e gorduras)",
+  "cidade": "Jundiai/SP",
+  "email": "contato@bocata.com.br",
+  "status": "novo"
+ },
+ {
+  "razao_social": "Atacado OJT Comercio de Alimentos",
+  "segmento": "Atacado de alimentos - estoque de oleo vegetal vencido",
+  "cidade": "Indaiatuba/SP",
+  "email": "contato@atacadoojt.com.br",
+  "status": "novo"
+ },
+ {
+  "razao_social": "Fargimed Industria de Medicamentos Ltda",
+  "segmento": "industria farmaceutica (medicamentos alopaticos) - NICHO PRIORITARIO (encapsulados/farmaceuticas, oleo vegetal limpeza maquinas); MX Locaweb valido 22/10",
+  "cidade": "Indaiatuba/SP",
+  "email": "fargimed@fargimed.com.br",
+  "status": "bounce"
+ },
+ {
+  "razao_social": "Quatrelati Alimentos Ltda (Grupo Tres Marias)",
+  "segmento": "industria de manteiga e derivados lacteos - NICHO PRIORITARIO (vencidos >40% gordura); MX Umbler valido 22/10",
+  "cidade": "Itapeva/SP (escritorio Sao Paulo/SP)",
+  "email": "comercial@quatrelati.com.br",
+  "status": "bounce"
+ },
+ {
+  "razao_social": "Bella Alimentos Ltda",
+  "segmento": "industria de alimentos (paes congelados, salgados, confeitaria) - usa oleos e gorduras; MX mail.bellalimentos valido 22/10",
+  "cidade": "Jundiai/SP",
+  "email": "sac@bellalimentos.com.br",
+  "status": "bounce"
+ },
+ {
+  "razao_social": "Nutrassim Alimentos Ltda",
+  "segmento": "industria de alimentos (suplementos e ingredientes) - NICHO PRIORITARIO (encapsulados/farmaceuticas); MX Google valido 22/10",
+  "cidade": "Indaiatuba/SP",
+  "email": "contato@nutrassim.com.br",
+  "status": "novo"
+ },
+ {
+  "razao_social": "Dellys Alimentos Ltda",
+  "segmento": "industria de alimentos (massas, biscoitos, paes) - usa oleos e gorduras em producao; MX Outlook valido 22/10",
+  "cidade": "Sorocaba/SP",
+  "email": "contato@dellys.com.br",
+  "status": "novo"
+ },
+ {
+  "razao_social": "Santo Oleo Industria de Alimentos Ltda",
+  "segmento": "industria de oleos e gorduras especiais - NICHO PRIORITARIO (oleos e gorduras); MX valido 22/10",
+  "cidade": "Jundiai/SP",
+  "email": "sac@santooleo.com.br",
+  "status": "novo"
+ },
+ {
+  "razao_social": "Maximo Alimentos Ltda",
+  "segmento": "industria de alimentos (temperos, molhos, condimentos) - usa oleos vegetais em producao; MX valido 22/10",
+  "cidade": "Campinas/SP",
+  "email": "sac@maximoalimentos.com.br",
+  "status": "bounce"
+ },
+ {
+  "razao_social": "Nutriex Industria de Nutraceuticos e Alimentos Ltda",
+  "segmento": "Industria de suplementos e nutraceuticos (encapsulados, capsulas, gomas) - NICHO PRIORITARIO (oleo vegetal limpeza maquinas); MX Outlook valido 23/10",
+  "cidade": "Itatiba/SP",
+  "email": "contato@nutriex.com.br",
+  "status": "novo"
+ },
+ {
+  "razao_social": "Volca Alimentos Ltda (Volcà Foods)",
+  "segmento": "Industria de alimentos (oleos, gorduras, temperos) - MX verificado 24/10",
+  "cidade": "Sorocaba/SP",
+  "email": "contato@volcafoods.com.br",
+  "status": "novo"
+ },
+ {
+  "razao_social": "FRS Industria e Comercio de Oleos e Gorduras Ltda",
+  "segmento": "Industria de oleos e gorduras vegetais (B2B) - NICHO PRIORITARIO - MX verificado 24/10",
+  "cidade": "Barueri/SP",
+  "email": "vendas@frsalimentos.com.br",
+  "status": "novo"
+ },
+ {
+  "razao_social": "Agrofoods Industria e Comercio de Produtos Alimenticios",
+  "segmento": "industria de margarinas, gorduras vegetais e oleos (esmagamento de graos) - NICHO PRIORITARIO (vencidos >40% gordura); MX Outlook verificado 24/10",
+  "cidade": "Orlandia/SP (fabrica; escritorio Sao Paulo/SP)",
+  "email": "sac@agrofoods.ind.br",
+  "status": "novo"
+ },
+ {
+  "razao_social": "Sorocaps Industria Farmaceutica Ltda",
+  "segmento": "Industria farmaceutica (capsulas gelatinosas)",
+  "cidade": "Sorocaba/SP",
+  "email": "sorocaps@sorocaps.com.br",
+  "status": "novo"
+ },
+ {
+  "razao_social": "Nutrielen Solucoes em Terceirizacao",
+  "segmento": "Terceirizacao de encapsulados e nutraceuticos",
+  "cidade": "Sao Paulo/SP",
+  "email": "nutrielen@nutrielen.com.br",
+  "status": "novo"
+ },
+ {
+  "razao_social": "Liofoods Alimentos Ltda",
+  "segmento": "Industria de alimentos liofilizados",
+  "cidade": "Itupeva/SP",
+  "email": "sac@liofoods.com.br",
+  "status": "novo"
+ },
+ {
+  "razao_social": "Eurogerm Brasil Produtos Alimenticios Ltda",
+  "segmento": "Industria de ingredientes alimenticios",
+  "cidade": "Itupeva/SP",
+  "email": "contato@eurogerm-brasil.com",
+  "status": "bounce"
+ },
+ {
+  "razao_social": "Poly Blends Ingredientes Alimenticios Ltda",
+  "segmento": "Industria de ingredientes alimenticios (blends)",
+  "cidade": "Itupeva/SP",
+  "email": "contato@polyblends.com.br",
+  "status": "novo"
+ },
+ {
+  "razao_social": "Solo Snacks Industria e Comercio de Alimentos Ltda",
+  "segmento": "Industria de salgadinhos e snacks (fritura alto volume)",
+  "cidade": "Itupeva/SP",
+  "email": "contato@solosnacks.com.br",
+  "status": "bounce"
+ },
+ {
+  "razao_social": "Organutech Industria de Alimentos Ltda",
+  "segmento": "Industria de alimentos organicos e saudaveis",
+  "cidade": "Itupeva/SP",
+  "email": "contato@organupar.com.br",
+  "status": "novo"
+ },
+ {
+  "razao_social": "Portobello Industria e Comercio de Alimentos Ltda",
+  "segmento": "Industria de alimentos",
+  "cidade": "Itupeva/SP",
+  "email": "contato@portobellofoods.com.br",
+  "status": "bounce"
+ },
+ {
+  "razao_social": "Dacoli Alimentos (Fecularia Coli Ltda)",
+  "segmento": "industria de alimentos (fecularia, amidos, derivados) - estoque de oleos e gorduras",
+  "cidade": "Porto Feliz/SP",
+  "email": "comercial@dacolialimentos.com.br",
+  "status": "novo"
+ },
+ {
+  "razao_social": "Induscamp Industria Campineira Ltda",
+  "segmento": "Industria de acidos graxos, oleos vegetais hidrogenados e estearina - NICHO PRIORITARIO",
+  "cidade": "Campinas/SP",
+  "email": "contato@induscamp.com.br",
+  "status": "bounce"
+ },
+ {
+  "razao_social": "Padaria Real (201-500 funcionarios, Sorocaba)",
+  "segmento": "Padaria e confeitaria industrial (fritura alto volume, salgados, massas)",
+  "cidade": "Sorocaba/SP",
+  "email": "contato@padariareal.com.br",
+  "status": "bounce"
+ },
+ {
+  "razao_social": "SB Foods Industria de Alimentos Ltda",
+  "segmento": "Industria de alimentos (oleos, gorduras, condimentos) - NICHO PRIORITARIO",
+  "cidade": "Sorocaba/SP",
+  "email": "contato@sbfoods.com.br",
+  "status": "novo"
+ },
+ {
+  "razao_social": "Conecta Industria e Comercio Ltda",
+  "segmento": "Comercializacao de oleos, gorduras e produtos oleo-quimicos p/ industrias alimenticias - NICHO PRIORITARIO",
+  "cidade": "Sao Paulo/SP",
+  "email": "vendas@conectaind.com.br",
+  "status": "novo"
+ },
+ {
+  "razao_social": "Chemyunion Ltda",
+  "segmento": "Industria de oleos essenciais e cosmeticos - oleos vegetais especiais",
+  "cidade": "Sorocaba/SP",
+  "email": "contato@chemyunion.com",
+  "status": "novo"
+ },
+ {
+  "razao_social": "Castelo Alimentos S/A",
+  "segmento": "Industria de maionese, molhos e condimentos - margarinas/gorduras vegetais NICHO PRIORITARIO",
+  "cidade": "Jundiai/SP",
+  "email": "lojavirtual@casteloalimentos.com.br",
+  "status": "novo"
+ },
+ {
+  "razao_social": "EPNB Produtos Nutraceuticos do Brasil LTDA",
+  "segmento": "Industria de nutraceuticos e encapsulados (softgel, comprimidos) - oleo vegetal em maquinas NICHO ENCAPSULADOS",
+  "cidade": "Sao Paulo/SP",
+  "email": "contato@epnbrasil.com.br",
+  "status": "novo"
+ },
+ {
+  "razao_social": "Armazem da Maria - Mercearia Gourmet",
+  "segmento": "Mercearias gourmet (rede) - frituras, rotisserie e oleos vencidos",
+  "cidade": "Campinas/SP",
+  "email": "falecom@armazemdamaria.com.br",
+  "status": "bounce"
+ },
+ {
+  "razao_social": "Reino Alimentos",
+  "segmento": "Industria de maionese e molhos - NICHO PRIORITARIO",
+  "cidade": "Sao Paulo/SP",
+  "email": "contato@reinoalimentos.com.br",
+  "status": "novo"
+ },
+ {
+  "razao_social": "Goldy Alimentos",
+  "segmento": "Industria de gordura vegetal e alimentos - NICHO PRIORITARIO",
+  "cidade": "Sao Paulo/SP",
+  "email": "goldy@goldy.com.br",
+  "status": "novo"
+ },
+ {
+  "razao_social": "Megalabs Brasil",
+  "segmento": "Industria farmaceutica e nutraceuticos - NICHO ENCAPSULADOS",
+  "cidade": "Jundiai/SP",
+  "email": "sac@megalabsbrasil.com.br",
+  "status": "novo"
+ },
+ {
+  "razao_social": "ICT Farmaceutica",
+  "segmento": "Industria farmaceutica - oleo vegetal em limpeza de maquinas NICHO ENCAPSULADOS",
+  "cidade": "Votorantim/SP",
+  "email": "suporte@ictfarmaceutica.com.br",
+  "status": "respondido"
+ },
+ {
+  "razao_social": "Ashland Brasil",
+  "segmento": "Industria de ingredientes e aditivos alimentares/farmaceuticos - NICHO ENCAPSULADOS",
+  "cidade": "Jundiai/SP",
+  "email": "Contato.nutrition@ashland.com",
+  "status": "novo"
+ },
+ {
+  "razao_social": "Sanofi Medley",
+  "segmento": "Industria farmaceutica (gigante) - oleo vegetal em limpeza de maquinas NICHO ENCAPSULADOS",
+  "cidade": "Hortolandia/SP",
+  "email": "sac.brasil@sanofi.com",
+  "status": "respondido"
+ },
+ {
+  "razao_social": "Unialimentar Comercio e Servicos de Alimentos Ltda",
+  "segmento": "Comercio de alimentos (refeicoes coletivas, fritura continua) - MX verificado 24/10 (email corrigido 28/10 via site oficial)",
+  "cidade": "Campinas/SP",
+  "email": "unialimentar@gmail.com",
+  "status": "novo"
+ },
+ {
+  "razao_social": "Supermercado Stabile Ltda",
+  "segmento": "Supermercado local (padaria/rotisserie/acougue - fritura continua, oleo vencido de prateleira)",
+  "cidade": "Tiete/SP",
+  "email": "supermercadostabile@gmail.com",
+  "status": "novo"
+ },
+ {
+  "razao_social": "Mercado Atual Ltda",
+  "segmento": "Supermercado local (padaria/rotisserie - fritura continua, oleo vencido de prateleira)",
+  "cidade": "Itu/SP",
+  "email": "atualsupermercado@gmail.com",
+  "status": "novo"
+ },
+ {
+  "razao_social": "Uniao Supermercados (14 lojas, 30+ anos)",
+  "segmento": "Supermercados (rede 14+ lojas - padaria/rotisserie/acougue, fritura continua, oleo vencido)",
+  "cidade": "Itu/SP",
+  "email": "sac@uniaosupermercados.com",
+  "status": "novo"
+ },
+ {
+  "razao_social": "Festpan Alimentos LTDA",
+  "segmento": "Comercio de margarinas e produtos de panificacao",
+  "cidade": "Maua/SP",
+  "email": "ecommerce@festpan.com.br",
+  "status": "bounce"
+ },
+ {
+  "razao_social": "Real Distribuidora",
+  "segmento": "Distribuidora de alimentos",
+  "cidade": "SP",
+  "email": "paulo@realdist.com.br",
+  "status": "novo"
+ },
+ {
+  "razao_social": "Frigorifico Cowpig",
+  "segmento": "Frigorifico (gordura animal)",
+  "cidade": "SP",
+  "email": "atendimento@cowpig.com.br",
+  "status": "novo"
+ },
+ {
+  "razao_social": "Lider Alimentos",
+  "segmento": "Industria alimenticia (gorduras)",
+  "cidade": "SP",
+  "email": "marketing.gold@lideralimentos.com.br",
+  "status": "novo"
+ },
+ {
+  "razao_social": "Confeitaria Dama",
+  "segmento": "Confeitaria industrial (manteiga, cremes)",
+  "cidade": "SP",
+  "email": "marketing@confeitariadama.com.br",
+  "status": "novo"
+ },
+ {
+  "razao_social": "FS Alimentos",
+  "segmento": "Industria alimenticia",
+  "cidade": "SP",
+  "email": "contato@fsalimentos.com.br",
+  "status": "novo"
+ },
+ {
+  "razao_social": "Goldy Alimentos",
+  "segmento": "Alimentos (gordura vegetal)",
+  "cidade": "SP",
+  "email": "administrativo@goldy.com.br",
+  "status": "novo"
+ },
+ {
+  "razao_social": "Infinity Pharma",
+  "segmento": "Industria farmaceutica (oleo vegetal limpeza maquinas)",
+  "cidade": "SP",
+  "email": "farmaceutica@infinitypharma.com.br",
+  "status": "novo"
+ },
+ {
+  "razao_social": "Veridi Nutrition",
+  "segmento": "Nutraceuticos e encapsulados",
+  "cidade": "SP",
+  "email": "contato@veridinutrition.com.br",
+  "status": "novo"
+ },
+ {
+  "razao_social": "Blis Farma",
+  "segmento": "Industria farmaceutica",
+  "cidade": "SP",
+  "email": "comercial@blisfarma.com.br",
+  "status": "novo"
+ },
+ {
+  "razao_social": "Farmaviva",
+  "segmento": "Farmacia e manipulados",
+  "cidade": "SP",
+  "email": "contato@farmaviva.com.br",
+  "status": "novo"
+ },
+ {
+  "razao_social": "IndCaps",
+  "segmento": "Fabricante de capsulas oleosas (softgel)",
+  "cidade": "SP",
+  "email": "edilson.silva@indcaps.com.br",
+  "status": "novo"
+ },
+ {
+  "razao_social": "Frigorifico Verdi",
+  "segmento": "Frigorifico (gordura animal)",
+  "cidade": "SP",
+  "email": "atendimento@frigorificoverdi.com.br",
+  "status": "bounce"
+ },
+ {
+  "razao_social": "Frigorifico do Sul",
+  "segmento": "Frigorifico (gordura animal)",
+  "cidade": "SP",
+  "email": "comercial@frigorificodosul.com.br",
+  "status": "novo"
+ },
+ {
+  "razao_social": "Frigorifico 3R",
+  "segmento": "Frigorifico (gordura animal)",
+  "cidade": "SP",
+  "email": "contato@frigorifico3r.com.br",
+  "status": "novo"
+ },
+ {
+  "razao_social": "Maxxi Ovos",
+  "segmento": "Granja de ovos (frituras e gorduras)",
+  "cidade": "SP",
+  "email": "contato@maxxiovos.com.br",
+  "status": "novo"
+ },
+ {
+  "razao_social": "Juvis Alimentos LTDA",
+  "segmento": "Distribuidora de alimentos",
+  "cidade": "Sorocaba/SP",
+  "email": "comercial@juvis.com.br",
+  "status": "novo"
+ },
+ {
+  "razao_social": "Essência Portuguesa Ind Com de Óleos Vegetais Ltda",
+  "segmento": "Industria de oleos vegetais e azeites (oleos compostos) - NICHO PRIORITARIO",
+  "cidade": "Sorocaba/SP",
+  "email": "comercial@essenciaportuguesa.com.br",
+  "status": "novo"
+ },
+ {
+  "razao_social": "Du Porto Industria Alimenticia Ltda",
+  "segmento": "Industria de coberturas para sorveteria e confeitaria (usa gorduras vegetais) - NICHO PRIORITARIO",
+  "cidade": "Sorocaba/SP",
+  "email": "sac@duporto.com.br",
+  "status": "respondido"
+ },
+ {
+  "razao_social": "Yesfoods Industria de Alimentos Ltda",
+  "segmento": "Industria de alimentos (saudaveis, food service)",
+  "cidade": "Sao Paulo/SP",
+  "email": "sac@yesfoods.com.br",
+  "status": "novo"
+ },
+ {
+  "razao_social": "Primer Labs Industria de Encapsulados Ltda (Sorocaba/SP)",
+  "segmento": "Terceirizacao de encapsulados e nutraceuticos (capsulas gelatinosas; oleo vegetal em maquinas) - NICHO PRIORITARIO (encapsulados/farmaceuticas); email oficial do site; MX valido 03/11",
+  "cidade": "Sorocaba/SP",
+  "email": "contato@primerlabs.com.br",
+  "status": "novo"
+ },
+ {
+  "razao_social": "Naturinni Alimentos Ltda (maioneses veganas)",
+  "segmento": "Industria de maionese vegana e molhos (vencidos >40% gordura) - NICHO PRIORITARIO (maionese/gorduras); email oficial do site; MX Zoho valido 03/11",
+  "cidade": "Florianopolis/SC (DDD 48)",
+  "email": "contato@naturinni.com.br",
+  "status": "novo"
+ },
+ {
+  "razao_social": "Hemmer Alimentos Ltda",
+  "segmento": "Industria alimenticia (conservas, condimentos; linha de maionese e molhos) - NICHO PRIORITARIO (gorduras/alimentos); email oficial; MX valido 03/11",
+  "cidade": "Blumenau/SC",
+  "email": "atendimento@hemmer.com.br",
+  "status": "novo"
+ },
+ {
+  "razao_social": "Imcopa Importacao, Exportacao e Industria de Oleos S.A.",
+  "segmento": "Industria de oleo de soja e ingredientes (oleos vegetais, fritura industrial) - NICHO PRIORITARIO (oleos/gorduras); email oficial do site; MX Outlook valido 03/11",
+  "cidade": "Araucaria/PR",
+  "email": "sac@imcopa.com.br",
+  "status": "novo"
+ },
+ {
+  "razao_social": "Jaguacy Brasil Avocado Oil (oleo de abacate)",
+  "segmento": "Industria de oleo de abacate (oleos vegetais; limpeza de maquinas) - NICHO PRIORITARIO (oleos/gorduras); email oficial do site; MX valido 03/11",
+  "cidade": "Interior de SP (DDD 14)",
+  "email": "comercial@jaguacy.com.br",
+  "status": "novo"
+ },
+ {
+  "razao_social": "Select Amendoim Industria e Comercio Ltda",
+  "segmento": "Industria de amendoim (torra/fritura - oleo de fritura em volume) - NICHO 3 (fritura); email oficial do site; MX valido 03/11",
+  "cidade": "Tupassi/PR",
+  "email": "contato@selectamendoim.com.br",
+  "status": "novo"
+ },
+ {
+  "razao_social": "Paulispan Industria de Panificacao Ltda",
+  "segmento": "industria de panificacao congelada (paes, salgados, pudins - usa margarinas e gorduras vegetais em escala industrial) - NICHO PRIORITARIO (gorduras/panificacao)",
+  "cidade": "Itapetininga/SP",
+  "email": "contato@paulispan.com.br",
+  "status": "novo"
+ },
+ {
+  "razao_social": "EMS S/A (Hortolândia/SP) - maior laboratório farmacêutico do Brasil",
+  "segmento": "industria farmaceutica (maior do Brasil, fabrica de medicamentos - NICHO PRIORITARIO (encapsulados/farmaceuticas, oleo vegetal limpeza maquinas)",
+  "cidade": "Hortolândia/SP",
+  "email": "sac@ems.com.br",
+  "status": "novo"
+ },
+ {
+  "razao_social": "Farmoquímica S/A",
+  "segmento": "industria farmaceutica (medicamentos, genéricos) - NICHO PRIORITARIO (encapsulados/farmaceuticas, oleo vegetal limpeza maquinas); CORRIGIDO: farmoquimica.com.br bounce -> fqmgrupo.com.br (MX Office365 valido)",
+  "cidade": "Campinas/SP",
+  "email": "sac@fqmgrupo.com.br",
+  "status": "novo"
+ },
+ {
+  "razao_social": "Copacol - Cooperativa Agroindustrial Consolata",
+  "segmento": "cooperativa agroindustrial (frango, suinos, peixes - fritura industrial, oleo de cozinha usado em escala, gordura animal) - NICHO PRIORITARIO; MX constel valido 06/11",
+  "cidade": "Cafelandia/PR (atuacao nacional)",
+  "email": "sac@copacol.com.br",
+  "status": "novo"
+ },
+ {
+  "razao_social": "EcoTaua Industria e Comercio de Oleo de Palma Ltda (Taua Food)",
+  "segmento": "industria de oleo de palma e gordura vegetal - NICHO PRIORITARIO (oleos e gorduras vegetais)",
+  "cidade": "Santo Antonio do Taua/PA (escritorio SP)",
+  "email": "sac@ecotaua.com.br",
+  "status": "novo"
+ },
+ {
+  "razao_social": "Santi Industria e Comercio Ltda (Nutrisanti, Trisanti, Novita)",
+  "segmento": "industria de alimentos (margarinas, gorduras vegetais, oleos) - NICHO PRIORITARIO (gorduras/oleos); MX Titan valido 10/11",
+  "cidade": "Sao Paulo/SP",
+  "email": "sac@nutrisanti.com.br",
+  "status": "novo"
+ },
+ {
+  "razao_social": "Diffucap-Chemobras Quimica Farmaceutica Ltda",
+  "segmento": "industria farmaceutica (encapsulados, capsulas gelatinosas, medicamentos solidos orais) - NICHO PRIORITARIO (encapsulados/farmaceuticas, oleo vegetal limpeza maquinas); MX Outlook valido 10/11",
+  "cidade": "Rio de Janeiro/RJ",
+  "email": "sac@diffucap.com.br",
+  "status": "novo"
+ },
+ {
+  "razao_social": "ALCOMEX International Business Ltda",
+  "segmento": "trading de oleos, gorduras e margarinas - potenciais vencidos >40% gordura; MX Lexxa valido 10/11",
+  "cidade": "Campinas/SP",
+  "email": "info@allcomexbr.com.br",
+  "status": "novo"
+ },
+ {
+  "razao_social": "YBI Brazil Comercio de Oleos Vegetais Ltda",
+  "segmento": "Industria de oleos vegetais especiais, manteigas vegetais e ingredientes botanicos para cosmeticos, farmaceutica e alimentos - NICHO PRIORITARIO (oleos e gorduras vegetais)",
+  "cidade": "Vinhedo/SP",
+  "email": "contato@ybibrazil.com",
+  "status": "novo"
+ },
+ {
+  "razao_social": "Campestre Oleos Vegetais Ltda",
+  "segmento": "Industria de oleos vegetais refinados e gorduras vegetais - NICHO PRIORITARIO (oleos e gorduras)",
+  "cidade": "Sao Bernardo do Campo/SP",
+  "email": "comercial@campestre.com.br",
+  "status": "novo"
+ },
+ {
+  "razao_social": "Vida Alimentos Ltda",
+  "segmento": "",
+  "cidade": "",
+  "email": "vidaalimentos@vidaalimentos.com.br",
+  "status": "novo"
+ },
+ {
+  "razao_social": "Sitol Sociedade Industrial Tecnica de Oleos Ltda",
+  "segmento": "",
+  "cidade": "",
+  "email": "st.sitol@hotmail.com",
+  "status": "novo"
+ },
+ {
+  "razao_social": "Sandeleh Alimentos Ltda",
+  "segmento": "",
+  "cidade": "",
+  "email": "comercial@sandeleh.com.br",
+  "status": "novo"
+ },
+ {
+  "razao_social": "Oleon Brasil S.A. (A. Azevedo Industria e Comercio de Oleos Ltda)",
+  "segmento": "",
+  "cidade": "",
+  "email": "atendimento@azevedooleos.com.br",
+  "status": "novo"
+ },
+ {
+  "razao_social": "3GX Comercio de Alimentos EIRELI",
+  "segmento": "",
+  "cidade": "",
+  "email": "contato@3gfoods.com.br",
+  "status": "novo"
+ },
+ {
+  "razao_social": "Cia do Salgado Food Service",
+  "segmento": "",
+  "cidade": "",
+  "email": "comercial@ciadosalgadofoodservice.com.br",
+  "status": "novo"
+ },
+ {
+  "razao_social": "Bio Óleo (Jundiaí/SP)",
+  "segmento": "",
+  "cidade": "",
+  "email": "contato@biooleo.com.br",
+  "status": "novo"
+ },
+ {
+  "razao_social": "Binatural (biodiesel)",
+  "segmento": "",
+  "cidade": "",
+  "email": "contato@binatural.com.br",
+  "status": "novo"
+ },
+ {
+  "razao_social": "Agromais Brasil (representação óleos)",
+  "segmento": "",
+  "cidade": "",
+  "email": "comercial@agromaisbrasil.com.br",
+  "status": "novo"
+ },
+ {
+  "razao_social": "Ralston Alimentos (compras)",
+  "segmento": "",
+  "cidade": "",
+  "email": "Compras@ralston.com.br",
+  "status": "novo"
+ },
+ {
+  "razao_social": "Carrefour Brasil (fornecedor óleo)",
+  "segmento": "",
+  "cidade": "",
+  "email": "atendimento.fornecedor@carrefour.com",
+  "status": "bounce"
+ },
+ {
+  "razao_social": "Arrifana Industria e Importadora de Alimentos Ltda",
+  "segmento": "",
+  "cidade": "",
+  "email": "faleconosco@arrifana.com.br",
+  "status": "bounce"
+ },
+ {
+  "razao_social": "Zanchetta Alimentos LTDA",
+  "segmento": "",
+  "cidade": "",
+  "email": "info@zanchettaalimentos.com",
+  "status": "novo"
+ },
+ {
+  "razao_social": "Val Alimentos",
+  "segmento": "",
+  "cidade": "",
+  "email": "valalimentos@valalimentos.com.br",
+  "status": "novo"
+ }
+]

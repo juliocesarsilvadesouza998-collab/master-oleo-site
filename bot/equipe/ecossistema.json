@@ -1,11 +1,11 @@
 {
- "atualizado_em": "2026-11-26 08:32 (Atendente IA - cron tick #271 - quinta-feira)",
+ "atualizado_em": "2026-11-26 18:05 (Tick #304 - quinta-feira)",
  "_ultimo_check": "2026-11-26 08:32 (Atendente IA - cron tick #271 - quinta-feira)",
  "leads": {
-  "total": 512,
+  "total": 518,
   "por_status": {
-   "novo": 318,
-   "bounce": 102,
+   "novo": 322,
+   "bounce": 104,
    "respondido": 24,
    "encerrado": 15,
    "descartado": 53
@@ -704,7 +704,7 @@
   ]
  },
  "ciclo_2026_11_03_atendente_cron_161": {
-  "timestamp": "2026-11-24 13:33 (Atendente IA - cron tick - terça-feira)",
+  "timestamp": "2026-11-26 15:34 (Atendente IA - cron tick - terça-feira)",
   "acoes": [
    "✅ sync_formspree.py — 120 bounces cache, 0 notificações novas",
    "✅ corrigir_emails.py — 0 bounces processados (todos já tentados anteriormente)",

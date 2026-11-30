@@ -1,19 +1,33 @@
 {
-  "atualizado_em": "2026-11-25T13:20:00-03:00",
+  "atualizado_em": "2026-11-27T15:45:00-03:00",
   "leads": [
     {
       "id": "inbound-001",
       "origem": "whatsapp-inbound",
       "telefone": "+55 11 99495-2623",
-      "empresa": "(nao informada — pedir razao social e CNPJ)",
+      "empresa": "Concepta Ingredients (Concepta Ingredientes Ltda)",
+      "identificacao": {
+        "cnpj": "58.991.468/0001-75",
+        "cnae_principal": "C-1042-2/00 - Fabricacao de oleos vegetais refinados",
+        "endereco_planta": "Al. Flavia, 196 - Dois Corregos - Valinhos/SP - CEP 13278-180",
+        "telefone_planta": "+55 19 3115-1315",
+        "site": "https://conceptaingredients.com/",
+        "emails_publicos": ["vendas@conceptaingredients.com"],
+        "contexto": "Planta nova (operacao desde 2024). Em 2026 passou a operar de forma independente do Grupo Sabara. Portfolio: oleos vegetais (gergelim, babacu, licuri), mono e diglicerideos (Mono 90) e proteinas por upcycling. Declaram 'zero waste' e upcycling como parte do processo produtivo.",
+        "pessoas_chave": [
+          "Andre Tomazelli Sabara - diretor de ESG, marketing e supply chain do Grupo Sabara e diretor comercial da Concepta",
+          "Thais Hiramoto - especialista de sustentabilidade (referencia antiga, conferir)"
+        ],
+        "formulario_do_site": "tem campo 'Gostaria de falar com: Vendas / Gestao de Pessoas / Compras / Marketing / ESG' - usar ESG ou Compras"
+      },
       "perfil": "Industria que produz e comercializa oleos vegetais e oleoquimicos",
       "material_declarado": [
         "produtos fora de especificacao e/ou vencidos",
-        "oleoquimicos",
+        "oleoquimicos (mono e diglicerideos - linha Mono 90)",
         "residuos da producao/refino de oleo"
       ],
-      "volume_declarado": "6 a 25 toneladas/ano",
-      "status": "avaliacao solicitada pelo cliente",
+      "volume_declarado": "6 a 25 toneladas/ano (~540 a 2.270 litros/mes)",
+      "status": "aguardando retorno do cliente (sem resposta desde 25/11)",
       "primeira_resposta_em": "2026-11-25",
       "resposta_enviada_por": "Julio (WhatsApp, texto aprovado)",
       "o_que_pedimos": [
@@ -22,10 +36,17 @@
         "endereco da planta (cidade/UF)",
         "ficha/laudo do material (acidez, agua, impurezas)"
       ],
-      "proximo_passo": "visita tecnica para ver o material e retirar amostra (~1 L por linha)",
+      "proximo_passo": "follow-up com a empresa identificada; oferecer (a) visita tecnica com retirada de amostra ou (b) amostra por transportadora com frete nosso",
       "janelas_oferecidas": ["quarta 26/11 10h", "quinta 27/11 15h"],
-      "lembrete": "cobrar resposta em 26/11 de manha se nao retornarem",
-      "observacoes": "Nao falar valor antes da analise. Se misturarem oleoquimico com oleo alimentar, pode inviabilizar o lote."
+      "canais": {
+        "whatsapp": "+55 11 99495-2623",
+        "telefone_planta": "+55 19 3115-1315 (pedir suprimentos/compras ou ESG/meio ambiente, nao vendas)",
+        "email": "vendas@conceptaingredients.com (segundo canal, assunto sobre destinacao de residuo/zero waste)"
+      },
+      "gancho_comercial": "Declaram 'zero waste' e upcycling como parte do processo - coleta com MTR + certificado alimenta o proprio discurso de ESG. Empresa recem-independente do Grupo Sabara (2026) e planta nova (2024): fase de revisar contratos de destinacao.",
+      "logistica": "Valinhos x Salto: ~47 km de rota rodoviaria (~45 a 50 min). Coleta por viagem e viavel, mas compensa sair em lote (IBC/tambor paletizado).",
+      "lembrete": "follow-up em 27/11; se nao responder, ligar para a planta em 30/11 (segunda) pedindo qualidade/meio ambiente ou suprimentos",
+      "observacoes": "Nao falar valor antes da analise. Se misturarem oleoquimico com oleo alimentar, pode inviabilizar o lote. Glicerina, se houver, e linha separada (nao entra no UCO)."
     }
   ]
 }

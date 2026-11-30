@@ -2763,73 +2763,104 @@
     "potencial": "A"
   },
   {
-      "nome": "Arrifana Alimentos",
-      "empresa": "Arrifana Industria e Importadora de Alimentos Ltda",
-      "email": "faleconosco@arrifana.com.br",
-      "cidade": "Sao Paulo/SP",
-      "segmento": "industria de maioneses, molhos e condimentos (food service) - NICHO PRIORITARIO (vencidos >40% gordura)"
-    },
-    {
-      "nome": "Bevitali Concept",
-      "empresa": "Bevitali Concept LTDA",
-      "email": "contato@bevitali.com.br",
-      "cidade": "Sorocaba/SP",
-      "segmento": "industria de margarina e gorduras vegetais - NICHO PRIORITARIO (oleos e gorduras)"
-    },
-    {
-      "nome": "Bom Sabor",
-      "empresa": "Bom Sabor SA",
-      "email": "comercial@bomsabor.com.br",
-      "cidade": "Taboao da Serra/SP",
-      "segmento": "industria de maionese e molhos - NICHO PRIORITARIO (vencidos >40% gordura)"
-    },
-    {
-      "nome": "HRP Industria",
-      "empresa": "HRP Industria e Comercio de Pecas e Equipamentos",
-      "email": "comercial@hrpindustria.com",
-      "cidade": "Indaiatuba/SP",
-      "segmento": "industria de equipamentos farmaceuticos (encapsulados softgel) - NICHO PRIORITARIO (encapsulados/farmaceuticas)"
-          },
-          {
-            "nome": "Hotel KK Itu",
-            "empresa": "Hotel KK (Itu/SP)",
-            "email": "comercial@hotelkk.com.br",
-            "cidade": "Itu/SP",
-            "segmento": "Hotel com restaurante - cozinha internacional, fritura diaria - NICHO PRIORITARIO"
-          },
-          {
-            "nome": "Hotel Tucumán Itu",
-            "empresa": "Hotel Tucumán Centro de Convencoes e Resort (Itu/SP)",
-            "email": "reservas@tucumanhotel.com.br",
-            "cidade": "Itu/SP",
-            "segmento": "Resort com restaurante - cozinha industrial alto volume - NICHO PRIORITARIO (oleo de fritura)"
-          },
-          {
-            "nome": "Itu Plaza Hotel",
-            "empresa": "Itu Plaza Hotel (Itu/SP)",
-            "email": "reservas@ituplazahotel.com.br",
-            "cidade": "Itu/SP",
-            "segmento": "Hotel com 2 restaurantes - cozinha industrial, fritura alto volume - NICHO PRIORITARIO"
-          },
-          {
-            "nome": "Hotel Santa Rita Itu",
-            "empresa": "Hotel Santa Rita (Itu/SP)",
-            "email": "reservas@hotelsantarita.com.br",
-            "cidade": "Itu/SP",
-            "segmento": "Hotel com restaurante - cozinha, fritura - NICHO PRIORITARIO"
-                      },
-                      {
-                        "nome": "Matsuko Industria",
-                        "empresa": "Matsuko Industria (Sorocaba/SP)",
-                        "email": "contato@matsuko.com.br",
-                        "cidade": "Sorocaba/SP",
-                        "segmento": "Industria alimenticia - processamento de alimentos"
-                      },
-                      {
-                        "nome": "Mercadao Central Itupeva",
-                        "empresa": "Mercadao Central Itupeva",
-                        "email": "financeiro@mercadaocentral.com.br",
-                        "cidade": "Itupeva/SP",
-                        "segmento": "Supermercado"
-                      }
-                    ]
+    "nome": "Arrifana Alimentos",
+    "empresa": "Arrifana Industria e Importadora de Alimentos Ltda",
+    "email": "faleconosco@arrifana.com.br",
+    "cidade": "Sao Paulo/SP",
+    "segmento": "industria de maioneses, molhos e condimentos (food service) - NICHO PRIORITARIO (vencidos >40% gordura)"
+  },
+  {
+    "nome": "Bevitali Concept",
+    "empresa": "Bevitali Concept LTDA",
+    "email": "contato@bevitali.com.br",
+    "cidade": "Sorocaba/SP",
+    "segmento": "industria de margarina e gorduras vegetais - NICHO PRIORITARIO (oleos e gorduras)"
+  },
+  {
+    "nome": "Bom Sabor",
+    "empresa": "Bom Sabor SA",
+    "email": "comercial@bomsabor.com.br",
+    "cidade": "Taboao da Serra/SP",
+    "segmento": "industria de maionese e molhos - NICHO PRIORITARIO (vencidos >40% gordura)"
+  },
+  {
+    "nome": "HRP Industria",
+    "empresa": "HRP Industria e Comercio de Pecas e Equipamentos",
+    "email": "comercial@hrpindustria.com",
+    "cidade": "Indaiatuba/SP",
+    "segmento": "industria de equipamentos farmaceuticos (encapsulados softgel) - NICHO PRIORITARIO (encapsulados/farmaceuticas)"
+  },
+  {
+    "nome": "Hotel KK Itu",
+    "empresa": "Hotel KK (Itu/SP)",
+    "email": "comercial@hotelkk.com.br",
+    "cidade": "Itu/SP",
+    "segmento": "Hotel com restaurante - cozinha internacional, fritura diaria - NICHO PRIORITARIO"
+  },
+  {
+    "nome": "Hotel Tucumán Itu",
+    "empresa": "Hotel Tucumán Centro de Convencoes e Resort (Itu/SP)",
+    "email": "reservas@tucumanhotel.com.br",
+    "cidade": "Itu/SP",
+    "segmento": "Resort com restaurante - cozinha industrial alto volume - NICHO PRIORITARIO (oleo de fritura)"
+  },
+  {
+    "nome": "Itu Plaza Hotel",
+    "empresa": "Itu Plaza Hotel (Itu/SP)",
+    "email": "reservas@ituplazahotel.com.br",
+    "cidade": "Itu/SP",
+    "segmento": "Hotel com 2 restaurantes - cozinha industrial, fritura alto volume - NICHO PRIORITARIO"
+  },
+  {
+    "nome": "Hotel Santa Rita Itu",
+    "empresa": "Hotel Santa Rita (Itu/SP)",
+    "email": "reservas@hotelsantarita.com.br",
+    "cidade": "Itu/SP",
+    "segmento": "Hotel com restaurante - cozinha, fritura - NICHO PRIORITARIO"
+  },
+  {
+    "nome": "Matsuko Industria",
+    "empresa": "Matsuko Industria (Sorocaba/SP)",
+    "email": "contato@matsuko.com.br",
+    "cidade": "Sorocaba/SP",
+    "segmento": "Industria alimenticia - processamento de alimentos"
+  },
+  {
+    "nome": "Mercadao Central Itupeva",
+    "empresa": "Mercadao Central Itupeva",
+    "email": "financeiro@mercadaocentral.com.br",
+    "cidade": "Itupeva/SP",
+    "segmento": "Supermercado"
+  },
+  {
+    "nome": "Manorama Latin America",
+    "empresa": "Manorama Latin America Ltda",
+    "email": "aldo.oliveira@dcompany.com.br",
+    "cidade": "Campinas/SP",
+    "segmento": "Industria de oleos vegetais, margarina e gorduras vegetais (NICHO PRIORITARIO)"
+  },
+  {
+    "nome": "Zanchetta Alimentos",
+    "empresa": "Zanchetta Alimentos LTDA",
+    "email": "info@zanchettaalimentos.com",
+    "cidade": "Boituva/SP",
+    "segmento": "frigorifico/food poultry (gordura animal, fritura alto volume) - Boituva a ~30km de Salto - NICHO PRIORITARIO",
+    "fonte": "prospector_20261130"
+  },
+  {
+    "nome": "Dekel Agroindustria",
+    "empresa": "Dekel AgroIndustria",
+    "email": "comercial@dekel.ind.br",
+    "cidade": "Itapolis/SP",
+    "segmento": "industria de oleos e gorduras vegetais (160mil t/ano) - NICHO PRIORITARIO (oleos e gorduras)",
+    "fonte": "prospector_20261130"
+  },
+  {
+    "nome": "Val Alimentos",
+    "empresa": "Val Alimentos",
+    "email": "valalimentos@valalimentos.com.br",
+    "cidade": "Vista Alegre do Alto/SP",
+    "segmento": "industria de maionese, molhos, conservas e geleias - NICHO PRIORITARIO (vencidos >40% gordura)",
+    "fonte": "prospector_20261130"
+  }
+]
