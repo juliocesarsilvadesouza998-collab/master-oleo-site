@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-01T09:00:00-03:00",
+  "atualizado_em": "2026-12-01T17:33:00-03:00",
   "leads": {
     "total": 521,
         "por_status": {
@@ -7,7 +7,7 @@
           "descartado": 53,
           "encerrado": 20,
                 "novo": 324,
-                "respondido": 24
+                "respondido": 20
     },
     "por_fonte": {
       "desmoldante": 1,
@@ -219,26 +219,37 @@
   "bounces_cache": 142,
     "prospeccao_lote_enviados": 467,
     "fila_prospeccao": {
-      "total": 496,
-      "pendentes": 1,
-      "contatados": 425,
-      "bounces": 96,
-      "ultima_atualizacao": "2026-11-30T23:00:00-03:00"
-    },
-  "site_stats_updated": "521 empresas | 90+ dias | manutencao",
-  "followups_professional_wrapper": true,
-  "melhorias_30_nov": [
+          "total": 496,
+          "pendentes": 1,
+          "contatados": 425,
+          "bounces": 96,
+          "ultima_atualizacao": "2026-12-01T17:33:00-03:00"
+        },
+        "fila_prospeccao_extra": {
+          "total": 403,
+          "contatados": 0,
+          "pendentes": 403,
+          "prioridade_industrial": 175,
+          "ultima_atualizacao": "2026-12-01T17:33:00-03:00"
+        },
+      "site_stats_updated": "521 empresas | 90+ dias | manutencao",
+      "followups_professional_wrapper": true,
+      "melhorias_01_dez": [
       "ecossistema.json: diagnóstico semanal + metas da semana 30/11-06/12 focadas em DESBLOQUEIO HUMANO",
       "insights.md: relatório completo do Estrategista com dados reais e aprendizado crítico",
       "Pesquisa mercado: US$9,7bi global, OGR obrigatório jan/2028 CONFIRMADO",
-      "Aprendizado: cold email atingiu teto — ação humana é o único gargalo"
-    ],
+      "Aprendizado: cold email atingiu teto — ação humana é o único gargalo",
+            "prospecao_followup.py: 11 follow-ups atrasados processados (FP2/FP3)",
+            "Descoberta: 403 leads industriais na fila_extra NUNCA contatados (inclui AAK, Unigra, Granol, Agropalma)",
+            "folha_ligacao_industriais.md: call sheet dos top 40 industriais prioritários para telefone",
+            "Aprendizado: o watchdog não monitora filas JSON — leads parados invisíveis"
+          ],
     "sequencia_ativa": true,
-    "ultima_execucao": "2026-12-01T09:00:00-03:00",
+    "ultima_execucao": "2026-12-01T17:33:00-03:00",
     "diagnostico_semanal": {
           "data": "2026-12-01",
           "resumo": "521 leads totais — 24 respondidos (4,6%) — ZERO contratos. 79+ dias sem resposta humana nova. Canal email exaurido — fila zerada. Sistema em manutencao.",
-            "aprendizado_chave": "Email automation funcionou (3,8% resposta), mas NENHUM contrato fechado. Os 20 leads respondidos (Savegnago R$7,98bi, Pague Menos R$4,33bi, Covabra, Rede Confianca, Brasfrigo, outros) aguardam acao humana via WhatsApp/telefone ha 78+ dias. Sistema automatizado fez tudo que podia. Unica alavanca: acao humana."
+            "aprendizado_chave": "Email automation funcionou (3,8% resposta), mas NENHUM contrato fechado. Os 20 leads respondidos (Savegnago R$7,98bi, Pague Menos R$4,33bi, Covabra, Rede Confianca, Brasfrigo, outros) aguardam acao humana via WhatsApp/telefone ha 78+ dias. Sistema automatizado fez tudo que podia. Unica alavanca: acao humana.\n403 leads industriais NUNCA contatados estao na fila extra (175 alta prioridade: AAK, Unigra, Granol, Agropalma, etc). Melhoria continua gerou folha de ligacao para estes."
     },
     "metas_semana": {
       "periodo": "30/11 a 06/12/2026",
