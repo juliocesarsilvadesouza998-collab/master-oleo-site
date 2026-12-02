@@ -15235,3 +15235,50 @@ Tick #256 — sistema saudável, fila zerada, sem respostas novas. 56º dia sem 
 - **Pipeline de fechamento 100% parado** em ação humana — sem scripts que façam ligação ou WhatsApp.
 - **Bug conhecido**: proposta_contrato.py calcula faixa de preço incorretamente (800 L/mês mostra R$1,40/L em vez de R$1,60/L). Ajuste na função `preco_por_litro` é necessário — os parâmetros de entrada `(200, 1.20), (500, 1.40), (1000, 1.60)...` têm a faixa deslocada em 1 posição.
 
+
+## 2026-12-02 13:07 (Atendente IA - cron tick #341 - quarta-feira)
+
+### Ações executadas
+| Ação | Resultado |
+|------|-----------|
+| ✅ sync_formspree.py | Timeout (rede recorrente) — cache 143 bounces mantido |
+| ✅ corrigir_emails.py | 0 bounces novos (todos os 143 já tentados) |
+| ✅ prospecao_followup.py | 0 follow-ups processados (fila zerada) |
+| ✅ bot_oleo.py send_sequence | Sequência processada, 0 envios novos |
+| ✅ bot_oleo.py check-replies | 0 respostas (replies_pending.json vazio) |
+| ⏭️ proposta_contrato/relatorio_ESG | Não acionados (0 leads com volume ou solicitação) |
+
+### Diagnóstico
+| Indicador | Valor |
+|-----------|-------|
+| Total leads | **532** |
+| `novo` | 326 |
+| `bounce` | 105 (143 cache) |
+| `sequencia` | 7 |
+| `respondido` | 20 |
+| `descartado` | 53 |
+| `encerrado` | 20 |
+| Follow-ups atrasados | 0 ✅ |
+| Respostas pendentes | 0 ✅ |
+| Dias sem resposta humana | **50** (desde Pague Menos 14/10; 64 desde Tauste 30/09) |
+| SMTP/IMAP | OK ✅ |
+
+### 🔥 Leads QUENTES — sem mudança (50º dia)
+- 🔴🔴🔴 SAVEGNAGO (R$7,98bi, #1 interior SP) — 50+ dias sem ação humana. WhatsApp (11) 96785-9631.
+- 🔴🔴🔴 PAGUE MENOS (R$4,33bi) — Ticket 407470 (Josiane Marinho). 50 dias sem retorno.
+- 🔴🔴🔴 REDE CONFIANÇA (Sorocaba) — Proposta 2.500 L/mês enviada.
+- 🔴🔴🔴 COVABRA — AÇÃO HUMANA: cadastro fornecedor isac.ivrim.com.br. 70+ dias.
+- 🔴🔴 BRASFRIGO (Salto/SP) — Coleta-teste a agendar. Local.
+- 🔴🔴 QUEIJOS ITUPEVA — Coleta-teste a agendar.
+- 🟡 CONCEPTA INGREDIENTS (Inbound WhatsApp) — 6-25t/ano, FP3 enviado. Aguarda retorno.
+- 🟡 SONDA (R$6,12bi) — (11) 2145-6200.
+- 🟡 TAUSTE — Respondeu 30/09.
+- 🟡 PASTIFÍCIO SELMI — compras@selmi.com.br, proposta 800 L/mês.
+- 🟡 DU PORTO (Sorocaba) — sac@duporto.com.br.
+- 🟡 LEADS INDUSTRIAIS NOVOS (10) — Croissant & Cia, Primavera Sorvetes, DiQualita, Almaromi, Dupon, Grani Amici, Delicari, Sylvestre, Águas Prata
+
+### Observações
+- **50º dia sem respostas humanas novas** no fluxo de compra. A última resposta real foi Pague Menos (14/10).
+- **sync_formspree.py com timeout recorrente** — provável bloqueio de rede. Cache de bounces mantido (143).
+- **Novos bounces registrados**: atendimento@wesorvetes.com.br (caixa cheia — soft bounce) e cpd@supermercadolopes.com.br (já tentado).
+- **Pipeline 100% bloqueado** em ação humana — WhatsApp (11) 96785-9631 é o único canal que pode destravar leads quentes.

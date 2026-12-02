@@ -1,7 +1,7 @@
 {
-  "atualizado_em": "2026-12-02T08:34:00-03:00",
-  "leads": {
-    "total": 521,
+  "atualizado_em": "2026-12-02T14:00:00-03:00",
+    "leads": {
+      "total": 532,
         "por_status": {
           "bounce": 104,
           "descartado": 53,
@@ -248,7 +248,7 @@
       "Foco da semana: R$ 0 contratos depois de 63+ dias parado — ação humana ou morre."
     ],
     "sequencia_ativa": true,
-        "ultima_execucao": "2026-12-02T08:34:00-03:00",
+        "ultima_execucao": "2026-12-02T12:00:00-03:00",
     "diagnostico_semanal": {
           "data": "2026-12-01",
           "resumo": "521 leads totais — 24 respondidos (4,6%) — ZERO contratos. 79+ dias sem resposta humana nova. Canal email exaurido — fila zerada. Sistema em manutencao.",

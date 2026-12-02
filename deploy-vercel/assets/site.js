@@ -44,6 +44,28 @@ for(const form of document.querySelectorAll('[data-lead-form]')){
   }finally{clearTimeout(timeout);button.disabled=false;button.textContent=original;form.removeAttribute('aria-busy');}
  });
 }
+// Homepage: quick volume estimator with WhatsApp CTA
+const qs = document.querySelector('[data-quick-slider]');
+if (qs) {
+  const slider = qs.querySelector('[data-slider]');
+  const output = qs.querySelector('[data-slider-output]');
+  const anual = qs.querySelector('[data-slider-anual]');
+  const waLink = qs.querySelector('[data-slider-wa]');
+  const updateSlider = () => {
+    const l = Number(slider.value);
+    const p = 1.70; // preço médio referência
+    const mes = l * p;
+    const ano = mes * 12;
+    output.textContent = 'R$ ' + mes.toFixed(0).replace(/\B(?=(\d{3})+(?!\d))/g, '.') + '/mês';
+    anual.textContent = 'R$ ' + ano.toFixed(0).replace(/\B(?=(\d{3})+(?!\d))/g, '.') + '/ano';
+    document.querySelector('[data-slider-l]').textContent = l + ' L/mês';
+    const msg = encodeURIComponent('Olá! Gostaria de saber quanto vocês pagam por ' + l + ' litros de óleo de cozinha usado por mês.');
+    waLink.href = 'https://wa.me/5511967859631?text=' + msg;
+  };
+  slider.addEventListener('input', updateSlider);
+  updateSlider();
+}
+
 // Preserve access from older bookmarked sections without retaining a long home page.
 if(document.body.dataset.page==='index.html'){
  const legacy={contato:'contato.html',calculadora:'calculadora.html',quem:'industrias.html',industrias:'industrias.html',blog:'blog/',faq:'servicos.html',prova:'servicos.html','prova-social':'servicos.html','nicho-maquinas':'oleo-vegetal-industrial.html'};

@@ -1,11 +1,12 @@
 {
- "atualizado_em": "2026-12-02 09:04 (Atendente IA - cron tick #339 - quarta-feira)",
- "_ultimo_check": "2026-12-02 08:00 (Atendente IA - cron tick - quarta-feira)",
+ "atualizado_em": "2026-12-02 14:03 (Atendente IA - cron tick #342 - quarta-feira)",
+ "_ultimo_check": "2026-12-02 14:00 (Melhorador Contínuo - cron quarta-feira)",
  "leads": {
-  "total": 521,
+  "total": 532,
   "por_status": {
-   "novo": 324,
-   "bounce": 104,
+   "novo": 326,
+   "bounce": 105,
+   "sequencia": 7,
    "respondido": 20,
    "encerrado": 20,
    "descartado": 53
