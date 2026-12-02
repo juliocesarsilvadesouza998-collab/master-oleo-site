@@ -98,7 +98,7 @@ O foco virou **indústria**, que gera 500 a 2.270 L/mês (6 a 25 t/ano) — o me
   2031** (Mordor Intelligence). A JBS coletou 36 milhões de litros em 8 anos
   (+154% em 2024) para biodiesel. O óleo usado virou "ouro líquido" —
   commodity energética.
-- NOVO CONCORRENTE — CAPTOLEO/ABRASEL (descoberto 23/11/2026): a CaptOleo (captoleo.eco.br, tel. (11) 3783-8612) é parceira oficial da Abrasel SP e paga R$ 3,00/L em SP capital. Isso CONFIRMA que o mercado está aquecido — operadores formais já pagam acima da faixa histórica de R$ 2,50/L. Ajuste no discurso: não diga mais "ofertas acima de R$ 2,50/L são de irregulares". Novo argumento: "a média do mercado formal está em R$ 2,00-2,50/L, mas operações em SP capital chegam a R$ 3,00/L em parcerias como a CaptOleo/Abrasel. Oferecemos preço justo + operação regular com certificado, atendimento local no interior (Salto/Campinas/Sorocaba) — onde a CaptOleo não alcança." Use a CaptOleo como prova de VALORIZAÇÃO do mercado, não como ameaça.
+- NOVO CONCORRENTE — CAPTOLEO/ABRASEL (atualizado 02/12/2026): a CaptOleo (captoleo.eco.br, tel. (11) 3783-8612, WhatsApp (11) 94218-6857) é parceira oficial da Abrasel SP e paga R$ 3,00/L. **IMPORTANTE: a CaptOleo NÃO atua só em SP capital — a Abrasel SP lista presença na "Regional Metropolitana de Campinas"**, que inclui nossa região. Ela tem plataforma SaaS própria (app.captoleo.eco.br), emite CDF via CETESB, e também atende condomínios. É um concorrente MAIS SÉRIO do que parecia. Nosso diferencial real: (1) PIX na hora sem burocracia — a CaptOleo tem app e portal, a Master Óleo paga na coleta; (2) atendimento personalizado local (Júlio atende direto, sem central); (3) coleta-teste sem compromisso em 24h; (4) relatório ESG mensal com a marca do cliente. Discurso ajustado: "A CaptOleo atende via Abrasel em Campinas também, mas com agendamento por app e CDF na CETESB. Na Master Óleo você fala direto comigo, agendamos a coleta no WhatsApp e pago no PIX na hora. Sem app, sem burocracia." Use a CaptOleo como referência de VALORIZAÇÃO do mercado ("até a Abrasel fechou com coletor a R$3,00/L — o mercado está esquentando") e como motivação para fechar rápido.
 - LEI DO COMBUSTÍVEL DO FUTURO (argumento de urgência — verificado na Lei
   14.993/2024, planalto.gov.br): a lei criou o mercado obrigatório de SAF
   (combustível sustentável de aviação, produzido a partir de óleo usado) com
@@ -265,13 +265,15 @@ CONCORRÊNCIA NA REGIÃO (pesquisa Estrategista 21/09):
   paga **R$ 3,00/L** pelo óleo de fritura coletado. Atua em São Paulo capital
   e região metropolitana. Fonte: sp.abrasel.com.br/parceiros/captoleo. Este
   valor confirma o aquecimento do mercado. Ao abordar restaurantes associados
-  à Abrasel, mencionar que a CaptÓleo atende SP capital; para o interior,
-  a Master Óleo oferece agilidade local, PIX na coleta e certificado.
-  Não usar mais o argumento genérico "ofertas acima de R$2,50/L são de
-  coletores irregulares" — qualificar: "a média do mercado formal está em
-  R$2,00-2,50/L, mas operações em SP capital chegam a R$3,00/L em parceiros
-  como a CaptÓleo/Abrasel. Oferecemos preço justo + operação regular com
-  certificado."
+  à Abrasel. **ATENÇÃO: a CaptOleo NÃO atua só em SP capital — a Abrasel SP
+  lista presença na "Regional Metropolitana de Campinas"** (inclui nossa região).
+  Ela tem plataforma SaaS (app.captoleo.eco.br), emite CDF via CETESB.
+  Diferenciais reais da Master Óleo: (1) PIX na hora sem app, (2) atendimento
+  direto com Júlio sem central, (3) coleta-teste em 24h, (4) relatório ESG
+  personalizado. Não usar mais o argumento genérico "ofertas acima de R$2,50/L
+  são de coletores irregulares" — qualificar: "a média do mercado formal está
+  em R$2,00-2,50/L, mas a CaptOleo (parceira Abrasel) já paga R$3,00/L em
+  Campinas também. Oferecemos PIX na hora e atendimento direto."
 - Concorrentes em Sorocaba oferecem troca por produtos de limpeza (modelo Óleo
   Verde). Nosso diferencial: pagamento em DINHEIRO/PIX, à vista, sem amarrar
   o cliente a catálogo de produtos.
