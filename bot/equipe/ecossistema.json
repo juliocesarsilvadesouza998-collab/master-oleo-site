@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-02 08:00 (Atendente IA - cron tick #338 - quarta-feira)",
+ "atualizado_em": "2026-12-02 09:04 (Atendente IA - cron tick #339 - quarta-feira)",
  "_ultimo_check": "2026-12-02 08:00 (Atendente IA - cron tick - quarta-feira)",
  "leads": {
   "total": 521,
@@ -554,5 +554,42 @@
    "propostas_contrato_geradas": "1 (Selmi — Pastificio Selmi S/A, 800 L/mês)",
    "relatorios_esg_gerados": 0
   }
+ },
+ "ciclo_2026_12_02_0904_cron_atendente_339": {
+  "timestamp": "2026-12-02 09:04 (Atendente IA - cron tick #339 - quarta-feira)",
+  "acoes": [
+   "✅ sync_formspree.py — 142 bounces cache, 0 notificações Formspree novas (OK)",
+   "✅ corrigir_emails.py — 0 bounces novos (todos os 142 já tentados; nenhum bounce novo)",
+   "✅ prospecao_followup.py — 4 FP2 follow-ups (Itu Plaza Hotel, Matsuko, Mercadão Central Itupeva, Manorama Latin America)",
+   "✅ bot_oleo.py send_sequence — 8 boas-vindas (Croissant & Cia, Wesorvetes, Sorvetes Primavera, Diqualita, Almaromi, Biscuits Du Pont, Grani Amici, Delicari)",
+   "✅ bot_oleo.py check-replies — 1 resposta (Grani Amici — SAC auto-responder, descartada como não humana). replies_pending.json zerado.",
+   "⏭️ proposta_contrato/relatorio_ESG — Não acionados (0 leads com volume ou solicitação)"
+  ],
+  "diagnostico": {
+   "total_leads_csv": 521,
+   "status_csv": "novo 316 | bounce 104 | respondido 28 | encerrado 20 | descartado 53",
+   "bounce_cache_json": 142,
+   "dias_sem_resposta_humana_fluxo_oleo": "69 (última: Tauste 30/09; 49 desde Pague Menos 14/10)",
+   "fila_prospeccao": "0 pendentes MX-válido (fila zerada)",
+   "propostas_contrato_geradas": 0,
+   "relatorios_esg_gerados": 0,
+   "novas_respostas_humanas": 0,
+   "observacao": "69º dia sem respostas humanas. Sistema SMTP/IMAP OK. 521 leads (316 ativos), 142 bounces cache. 8 boas-vindas novas (movidos de novo para respondido). 4 FP2 follow-ups. 1 reply auto (Grani Amici SAC — descartada). Nada de novo em respostas humanas. Pipeline bloqueado em ação humana — WhatsApp (11) 96785-9631 é o único avanço possível."
+  },
+  "leads_quentes": [
+   "🔴🔴🔴 SAVEGNAGO (R$7,98bi, #1 interior SP) — 69+ dias sem ação humana. WhatsApp (11) 96785-9631.",
+   "🔴🔴🔴 PAGUE MENOS (R$4,33bi) — Ticket 407470 (Josiane Marinho). 49 dias sem retorno.",
+   "🔴🔴🔴 REDE CONFIANÇA (Sorocaba) — Proposta 2.500 L/mês enviada.",
+   "🔴🔴🔴 COVABRA — AÇÃO HUMANA: cadastro fornecedor isac.ivrim.com.br. 70+ dias.",
+   "🔴🔴 BRASFRIGO (Salto/SP) — Coleta-teste a agendar. Local.",
+   "🔴🔴 QUEIJOS ITUPEVA (Rafael) — Coleta-teste a agendar.",
+   "🟡 CONCEPTA INGREDIENTS (Inbound WhatsApp) — 6-25t/ano. Aguardando retorno de Júlio.",
+   "🟡 SONDA (R$6,12bi) — (11) 2145-6200.",
+   "🟡 TAUSTE — (15) 3324-4680. Respondeu 30/09.",
+   "🟡 SANOFI MEDLEY — Protocolo 03065348 (29/10).",
+   "🟡 NAGUMO — Caso 00143542, proposta 5.000 L/mês.",
+   "🟡 PASTIFÍCIO SELMI — compras@selmi.com.br, proposta 800 L/mês.",
+   "🟡 DU PORTO (Sorocaba/SP) — sac@duporto.com.br (28 dias)."
+  ]
  }
 }

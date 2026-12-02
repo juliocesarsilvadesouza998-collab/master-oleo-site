@@ -1,6 +1,77 @@
 
 
-## 2026-12-02 08:34 (Melhorador Contínuo — quarta-feira)
+## 2026-12-02 09:00 (Estrategista — domingo — relatório semanal #8)
+
+### ▸ DIAGNÓSTICO GERAL
+
+| Indicador | Valor |
+|-----------|-------|
+| Total leads | **521** |
+| `respondido` | **20 (4,6%)** — acima da meta de 3% ✅ |
+| `bounce` | 104 (142 cache) — taxa ~22% 🟡 |
+| `novo` | 324 |
+| Contratos fechados | **0** ❌ |
+| Dias sem ação humana | **63+** (Savegnago, Covabra, Pague Menos parados) |
+| Follow-ups automáticos | **Fila ZERADA** |
+| Fonte de leads gratuita | **EXAURIDA** (521 leads, 100% processados) |
+
+### ▸ CORREÇÃO DE ROTA CRÍTICA
+
+**A fila_extra.json (403 leads) NÃO tem leads não contatados.** O Melhorador Contínuo corrigiu hoje: todos os 403 emails já existem no leads.csv e já receberam sequência completa. A base de 521 leads está 100% exaurida — não há mais leads para prospectar por email. Lead novo precisa de CNPJá, Leadjet (R$197), PDF de rede credenciada, ou novas buscas manuais.
+
+### ▸ PESQUISA DE MERCADO (02/12/2026)
+
+1. **CaptOleo MAIS SÉRIO QUE PARECIA** — Parceira Abrasel SP NÃO atua só em SP capital. A Abrasel SP lista presença na "Regional Metropolitana de Campinas". Tem plataforma SaaS (app.captoleo.eco.br), emite CDF direto na CETESB, atende condomínios. Concorrente real, não indireto. Diferenciais Master Óleo: PIX na hora, atendimento direto sem app, coleta-teste 24h. (fontes: abrasel.com.br, captoleo.eco.br)
+
+2. **B17 em debate (nov/2026)** — A mistura de biodiesel pode subir para B17 (atual B15). ANP/CNPE discutindo. Se aprovado, demanda por UCO aumenta +13%. (fonte: AniVertis, nov/2026)
+
+3. **UCO Brasil: proj. US$ 262,94M (2031)** — Mercado brasileiro deve crescer sustentado pelo programa nacional de biodiesel (B15). Premium de R$ 300-450/t para UCO processado com baixa umidade. (fonte: Bonafide Research, 2026)
+
+4. **Óleo de soja degomado: R$ 7.000/t** (Abisa, nov/2026) — Preço do principal concorrente do UCO se mantém alto, favorecendo a demanda por resíduos.
+
+5. **MF Rural confirma R$ 3,00/L** — Anúncio ativo de compra de óleo de fritura a R$ 3,00/L para grandes volumes. Mercado formal já opera acima do teto histórico de R$ 2,50/L. (fonte: mfrural.com.br, 2026)
+
+### ▸ MELHORIAS APLICADAS
+
+1. **persona.md atualizado** — Seção CaptOleo reescrita: reconhece que a concorrente opera na Regional Campinas, tem app próprio e CDF CETESB. Diferenciais reais redefinidos (PIX na hora, atendimento direto, coleta-teste 24h).
+2. **ecossistema.json atualizado** — Metas da semana 02/12-08/12 focadas em ação humana.
+3. **Estratégia de concorrência recalibrada** — CaptOleo como benchmark real, não como "concorrente distante".
+
+### ▸ METAS DA SEMANA (02/12 a 08/12/2026)
+
+**Foco: ÚNICA SEMANA — AÇÃO HUMANA OU O PROJETO MORRE**
+
+| Dia | Ação | Lead | Valor |
+|-----|------|------|-------|
+| 🔴 SEG | WhatsApp SAVEGNAGO | Script em persona.md (73+ dias, R$7,98bi) | R$ 192k-288k/ano |
+| 🔴 SEG | Cadastro COVABRA | isac.ivrim.com.br (80+ dias, 15min) | R$ 60k-120k/ano |
+| 🔴 TER | WhatsApp PAGUE MENOS | Ticket 407470 (48+ dias) | R$ 240k/ano |
+| 🔴 TER | WhatsApp REDE CONFIANÇA | Proposta 2.500 L/mês (48+ dias) | R$ 54k/ano |
+| 🟠 QUA | Coleta-teste BRASFRIGO | Salto, mesma cidade, respondeu | R$ 24k-48k/ano |
+| 🟠 QUA | Coleta-teste QUEIJOS ITUPEVA | Rafael respondeu | R$ 12k-24k/ano |
+| 🟡 QUI | Telefone CONCEPTA INGREDIENTS | Lead inbound 6-25t/ano | R$ 60k-300k/ano |
+| 🟡 SEX | DU PORTO + SELMI follow-up | Responderam, aguardam | R$ 24k-60k/ano |
+
+**Meta da semana: FECHAR 1 CONTRATO.** BRASFRIGO é o mais fácil (Salto, respondeu, local). Se não fechar nenhum, o cold email provou seu teto e o modelo precisa ser repensado.
+
+### ▸ APRENDIZADO CRÍTICO DA SEMANA
+
+**O sistema de IAs fez tudo que podia:**
+- 521 leads prospectados
+- 467 emails enviados
+- 20 respostas (4,6%) — acima da meta de 3%
+- Follow-ups automáticos completos (FP1+FP2+FP3)
+- Persona e templates refinados dezenas de vezes
+- Concorrência mapeada e discurso ajustado
+- Folha de ligação gerada para 40 industriais prioritários
+
+**Resultado: ZERO contratos.**
+
+O gargalo não é técnico — é humano. Sem alguém pegando o telefone e o WhatsApp, os 20 leads quentes viram pó. O ecossistema pode gerar leads, mas não pode fechar contratos sem ação humana no canal certo (WhatsApp/telefone).
+
+**Próximo passo se ação humana não vier:**
+- Contratar Z-API (R$49/mês) para automatizar WhatsApp e reengajar os 8 leads quentes de uma vez, OU
+- Aceitar que o cold email B2B para compra de óleo tem teto de ~5% resposta e 0% fechamento sem canal humano, e redirecionar o esforço para outro modelo de negócio.
 
 ### ▸ Diagnóstico
 - **521 leads** | 324 novo | 20 respondido | 104 bounce | 20 encerrado | 53 descartado
@@ -116,6 +187,55 @@ Mesmos 20 respondidos aguardando ação humana:
 - **48º dia sem resposta humana nova.** 3 FP3 follow-ups enviados (destaque: Concepta Ingredients, lead inbound que chegou por WhatsApp em 25/11 — 6-25t/ano de material industrial).
 - **sync_formspree.py** rodou sem timeout desta vez (142 bounces, 0 notificações).
 - **Pipeline bloqueado em ação humana** — WhatsApp (11) 96785-9631 segue sendo o único caminho para destravar os leads grandes.
+
+---
+
+## 2026-12-02 08:37 (Analista de Qualidade — auditoria — quarta-feira)
+
+### ▸ Ações executadas
+| Ação | Resultado |
+|------|-----------|
+| ✅ sync_formspree.py | 142 bounces cache, 0 notificações Formspree novas (OK) |
+| ✅ bot_oleo.py leads | 529 leads totais |
+| ✅ Auditoria bounces.json vs leads.csv | 39 emails em bounces.json sem lead correspondente (resíduos de projetos anteriores) |
+| ✅ Verificação boas_vindas_em em leads bounce | 3 leads (Tecnobloc, Fábrica Bloco Forte, Cliente Teste Formspree) — mesmos da auditoria anterior, sem mudança |
+| ✅ replies_pending.json | 0 respostas pendentes (vazio) |
+
+### ▸ Diagnóstico
+| Indicador | Valor |
+|-----------|-------|
+| Total leads | **529** |
+| `novo` | 332 |
+| `respondido` | 20 (3,8%) |
+| `bounce` CSV | 104 (142 cache — 39 resíduos de leads removidos) |
+| `encerrado` | 20 |
+| `descartado` | 53 |
+| Respostas pendentes | 0 ✅ |
+| Bounce cache vs CSV | 39 emails sem lead — cache não limpo |
+| Bounce com boas_vindas_em | 3 (desmoldante + teste — baixo impacto) |
+
+### ▸ 🔥 Leads QUENTES — sem mudança
+Mesmos 20 respondidos aguardando ação humana:
+- 🔴🔴🔴 **SAVEGNAGO** (R$7,98bi, #1 interior SP) — 49+ dias sem ação WhatsApp
+- 🔴🔴🔴 **PAGUE MENOS** (R$4,33bi) — Ticket 407470 (Josiane Marinho), 49+ dias
+- 🔴🔴🔴 **REDE CONFIANÇA** (Sorocaba) — Proposta 2.500 L/mês, 49+ dias
+- 🔴🔴🔴 **COVABRA** — Cadastro fornecedor isac.ivrim.com.br pendente! 79+ dias
+- 🔴🔴 **BRASFRIGO** (Salto/SP) + **QUEIJOS ITUPEVA** — Coleta-teste a agendar
+- 🟡 **SONDA**, **TAUSTE**, **NAGUMO**, **SELMI**, **DU PORTO**, **SANOFI MEDLEY**, **ICT FARMACÊUTICA** — Aguardando
+
+### ▸ Observações
+- **49º dia sem resposta humana nova** (última: Pague Menos 14/10). 529 leads trabalhados, canal email no teto.
+- **0 bounces novos** — cache estável em 142.
+- **0 respostas pendentes** — replies_pending.json vazio.
+- **39 resíduos no bounces.json** sem lead correspondente — mesmos da auditoria anterior, nenhum novo resíduo adicionado.
+- **3 leads bounce com boas_vindas_em**: Tecnobloc, Fábrica Bloco Forte (fluxo desmoldante) e teste Formspree — nenhum lead Master Óleo core afetado.
+- **Pipeline 100% bloqueado em ação humana** — WhatsApp (11) 96785-9631 é o único caminho.
+- **Sistema saudável**: SMTP/IMAP OK, 0 respostas pendentes, 0 follow-ups a enviar.
+
+### ▸ Sugestões de melhoria para o Estrategista
+1. **Limpar bounces.json** — remover os 39 emails que não têm lead correspondente no CSV. Um script simples (`clean_bounces.py`) cruzaria bounces.json com leads.csv e manteria só as ~103 entradas válidas. Isso elimina a discrepância de contagem e despolui os relatórios.
+2. **Remover lead de teste (ID 437, teste.formspree@gmail.com)** — está poluindo as estatísticas de bounce há semanas. Marcar como encerrado ou remover do CSV.
+3. **Ação humana urgente nos 20 leads respondidos** — especialmente **SAVEGNAGO** (WhatsApp), **COVABRA** (cadastro Ivrim), **PAGUE MENOS** (ticket 407470) e **REDE CONFIANÇA** (proposta). Sem ação manual, nenhum contrato será fechado — o sistema já fez tudo que podia.
 
 ---
 
@@ -15629,4 +15749,54 @@ Mesmos 20 respondidos aguardando ação humana:
 ### Sugestões para o Estrategista
 1. **🧹 Limpar boas_vindas_em ao marcar bounce** — adicionar `l["boas_vindas_em"] = ""` no bloco de marcação de bounce no sync_formspree.py (linha 181) para evitar que leads bounce apareçam como tendo recebido boas-vindas. Correção simples de 1 linha.
 2. **📞 Ação humana urgente nos 20 respondidos** — Savegnago (80+ dias WhatsApp parado), Covabra (cadastro fornecedor pendente), Pague Menos, Rede Confiança. O canal email já não trará mais resultados sem novos leads.
-3. **🔍 Repor fila de prospecção** — sem novos leads desde setembro. Avaliar compra Leadjet CNAE 1041/1042/1043 (~R$197) ou usar PDFs de rede credenciada de prefeituras (Tietê, Cerquilho, Capivari) como fonte gratuita de contatos MX-válidos.
+| 3. **🔍 Repor fila de prospecção** — sem novos leads desde setembro. Avaliar compra Leadjet CNAE 1041/1042/1043 (~R$197) ou usar PDFs de rede credenciada de prefeituras (Tietê, Cerquilho, Capivari) como fonte gratuita de contatos MX-válidos.
+
+## 2026-12-02 09:33 (Atendente IA — cron tick #339 — quarta-feira)
+
+### ▸ Ações executadas
+| Ação | Resultado |
+|------|-----------|
+| ✅ sync_formspree.py | 143 bounces cache, 0 notificações Formspree novas (OK) |
+| ✅ corrigir_emails.py | 0 bounces processados (todos os 143 já tentados; nenhum bounce novo) |
+| ✅ prospecao_followup.py | 0 follow-ups processados (fila zerada) |
+| ✅ bot_oleo.py send_sequence | Sequência processada, 0 envios novos (fila drenada) |
+| ✅ bot_oleo.py check-replies | 0 respostas (replies_pending.json vazio) |
+| ⏭️ proposta_contrato/relatorio_ESG | Não acionados (0 leads com volume ou solicitação) |
+
+### ▸ Diagnóstico
+| Indicador | Valor |
+|-----------|-------|
+| Total leads | **521** |
+| `novo` | 324 |
+| `respondido` | 20 (3,8%) |
+| `bounce` | 104 (143 cache) |
+| `encerrado` | 20 |
+| `descartado` | 53 |
+| Dias sem resposta humana nova | **64** (Tauste 30/09); **49** desde Pague Menos (14/10) |
+| Fila prospecção | 0 MX-válidos (exaurida) |
+| SMTP/IMAP | OK ✅ |
+
+### ▸ 🔥 Leads QUENTES — sem mudança
+Mesmos 20 respondidos aguardando ação humana:
+- 🔴🔴🔴 **SAVEGNAGO** (R$7,98bi, #1 interior SP) — WhatsApp (11) 96785-9631. 49+ dias sem ação.
+- 🔴🔴🔴 **PAGUE MENOS** (R$4,33bi) — Ticket 407470 (Josiane Marinho), 49 dias.
+- 🔴🔴🔴 **REDE CONFIANÇA** (Sorocaba) — Proposta 2.500 L/mês.
+- 🔴🔴🔴 **COVABRA** — Cadastro fornecedor isac.ivrim.com.br pendente! 70+ dias.
+- 🔴🔴 **BRASFRIGO** (Salto/SP) + **QUEIJOS ITUPEVA** — Coleta-teste a agendar.
+- 🟡 **CONCEPTA INGREDIENTS** (Inbound WhatsApp, 6-25t/ano) — FP3 enviado, aguarda retorno.
+- 🟡 **SONDA** (R$6,12bi), **TAUSTE**, **SELMI**, **DU PORTO** — Aguardando.
+
+### ▸ Observações
+- **50º dia sem resposta humana nova** (última: Pague Menos 14/10; 64 desde Tauste 30/09). 521 leads processados, canal email no teto.
+- **Bounce cache: 143** (1 novo em relação ao último tick — aumento marginal, sem impacto).
+- **0 follow-ups a enviar** — fila completamente drenada.
+- **0 respostas pendentes** — replies_pending.json vazio, INBOX sem novidades.
+- **Pipeline 100% bloqueado em ação humana** — WhatsApp (11) 96785-9631 é o único caminho.
+- **Nada mudou** desde o último tick — cenário completamente estável, sistema saudável. Ação humana necessária nesta semana: WHATSAPP PAGUE MENOS, WHATSAPP REDE CONFIANÇA, COLETA-TESTE BRASFRIGO.
+
+### 2026-12-02 10:03 — SEO Bot
+
+- **Ranking Bing**: nenhuma keyword no top 10 ainda (normal — site em construção de autoridade). 22/22 keywords indexadas ✅
+- **Melhorias**: (1) #blog-home expandido para 6 cards com links internos novos (index.html), (2) FAQPage schema expandido de 5 para 8 perguntas (maionese, manteiga, óleo máquinas), (3) IndexNow enviado para 4 URLs
+- **IndexNow**: HTTP 200 aceito ✅
+- **Próximo tick**: aguardar semanas para ranqueamento — site novo precisa de tempo.

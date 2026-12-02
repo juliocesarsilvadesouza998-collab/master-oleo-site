@@ -1,4 +1,88 @@
-## 2026-12-02 08:00 (Atendente IA - cron tick #338 - quarta-feira)
+## 2026-12-02 09:04 (Atendente IA - cron tick #339 - quarta-feira)
+
+### Ações executadas
+| Ação | Resultado |
+|------|-----------|
+| ✅ sync_formspree.py | 142 bounces cache, 0 notificações Formspree novas (OK) |
+| ✅ corrigir_emails.py | 0 bounces novos (todos os 142 já tentados; nenhum bounce novo) |
+| ✅ prospecao_followup.py | 4 FP2 follow-ups (Itu Plaza Hotel, Matsuko, Mercadão Central Itupeva, Manorama) |
+| ✅ bot_oleo.py send_sequence | 8 boas-vindas (Croissant & Cia, Wesorvetes, Sorvetes Primavera, Diqualita, Almaromi, Biscuits Du Pont, Grani Amici, Delicari) |
+| ✅ bot_oleo.py check-replies | 1 resposta (Grani Amici — SAC auto-responder, descartada). replies_pending.json zerado |
+| ⏭️ proposta_contrato/relatorio_ESG | Não acionados (0 leads com volume ou solicitação) |
+
+### Diagnóstico
+| Indicador | Valor |
+|-----------|-------|
+| Total leads | **521** |
+| `novo` | 316 (8 movidos para respondido) |
+| `respondido` | 28 (8 novos) |
+| `bounce` CSV | 104 (142 cache) |
+| `encerrado` | 20 |
+| `descartado` | 53 |
+| Follow-ups atrasados | 0 ✅ |
+| Respostas pendentes | 0 ✅ (auto-responder descartado) |
+| Fila prospecção | 0 MX-válidos ❌ |
+| Dias sem resposta humana | **69** (última: Tauste 30/09; 49 desde Pague Menos 14/10) |
+| Caixa IMAP | 0 não lidas ✅ |
+| SMTP/IMAP | OK ✅ |
+
+### 🔥 Leads QUENTES — nenhuma mudança
+- 🔴🔴🔴 SAVEGNAGO (R$7,98bi, #1 interior SP) — 69+ dias sem ação humana
+- 🔴🔴🔴 PAGUE MENOS (R$4,33bi) — Ticket 407470, 49 dias sem retorno
+- 🔴🔴🔴 REDE CONFIANÇA (Sorocaba) — Proposta 2.500 L/mês enviada
+- 🔴🔴🔴 COVABRA — AÇÃO HUMANA: cadastro fornecedor isac.ivrim.com.br (70+ dias)
+- 🔴🔴 BRASFRIGO (Salto/SP) — Coleta-teste a agendar
+- 🔴🔴 QUEIJOS ITUPEVA — Coleta-teste a agendar
+- 🟡 CONCEPTA INGREDIENTS (Inbound WhatsApp) — 6-25t/ano. Aguardando retorno.
+- 🟡 SONDA, TAUSTE, SANOFI MEDLEY, NAGUMO, SELMI, DU PORTO
+
+### 🔴 Diagnóstico estrutural
+**69º dia consecutivo sem respostas humanas no fluxo de COMPRA de óleo.** 8 boas-vindas novas enviadas para leads frescos da fila. 4 FP2 follow-ups. 1 reply auto da Grani Amici (SAC) descartada. Nada mudou no cenário de respostas humanas reais. Pipeline bloqueado em ação humana — WhatsApp (11) 96785-9631 é o único avanço possível. **Lead Concepta Ingredients** aguarda follow-up telefônico de Júlio. Sistema SMTP/IMAP operacional.
+
+---
+
+## 2026-12-02 10:10 (Atendente IA - cron tick #339 - quarta-feira)
+
+### Ações executadas
+| Ação | Resultado |
+|------|-----------|
+| ✅ sync_formspree.py | 142 bounces cache, 0 notificações Formspree novas (OK) |
+| ✅ corrigir_emails.py | 0 bounces novos (todos os 142 já tentados; nenhum bounce novo) |
+| ✅ prospecao_followup.py | 4 FP2 follow-ups (Itu Plaza Hotel, Matsuko, Mercadão Central Itupeva, Manorama) |
+| ✅ bot_oleo.py send_sequence | 8 boas-vindas (Croissant & Cia, Wesorvetes, Sorvetes Primavera, Diqualita, Almaromi, Biscuits Du Pont, Grani Amici, Delicari) |
+| ✅ bot_oleo.py check-replies | 1 resposta (Grani Amici — SAC auto-responder, descartada). replies_pending.json zerado |
+| ⏭️ proposta_contrato/relatorio_ESG | Não acionados (0 leads com volume ou solicitação) |
+
+### Diagnóstico
+| Indicador | Valor |
+|-----------|-------|
+| Total leads | **521** |
+| `novo` | 316 (8 movidos para respondido) |
+| `respondido` | 28 (8 novos) |
+| `bounce` CSV | 104 (142 cache) |
+| `encerrado` | 20 |
+| `descartado` | 53 |
+| Follow-ups atrasados | 0 ✅ |
+| Respostas pendentes | 0 ✅ (auto-responder descartado) |
+| Fila prospecção | 0 MX-válidos ❌ |
+| Dias sem resposta humana | **69** (última: Tauste 30/09; 49 desde Pague Menos 14/10) |
+| Caixa IMAP | 0 não lidas ✅ |
+| SMTP/IMAP | OK ✅ |
+
+### 🔥 Leads QUENTES — nenhuma mudança
+- 🔴🔴🔴 SAVEGNAGO (R$7,98bi, #1 interior SP) — 69+ dias sem ação humana
+- 🔴🔴🔴 PAGUE MENOS (R$4,33bi) — Ticket 407470, 49 dias sem retorno
+- 🔴🔴🔴 REDE CONFIANÇA (Sorocaba) — Proposta 2.500 L/mês enviada
+- 🔴🔴🔴 COVABRA — AÇÃO HUMANA: cadastro fornecedor isac.ivrim.com.br (70+ dias)
+- 🔴🔴 BRASFRIGO (Salto/SP) — Coleta-teste a agendar
+- 🔴🔴 QUEIJOS ITUPEVA — Coleta-teste a agendar
+- 🟡 CONCEPTA INGREDIENTS (Inbound WhatsApp) — 6-25t/ano. Aguardando retorno.
+- 🟡 SONDA, TAUSTE, SANOFI MEDLEY, NAGUMO, SELMI, DU PORTO
+
+### 🔴 Diagnóstico estrutural
+**69º dia consecutivo sem respostas humanas no fluxo de COMPRA de óleo.** 8 boas-vindas novas enviadas para leads frescos da fila. 4 FP2 follow-ups. 1 reply auto da Grani Amici (SAC) descartada. Nada mudou no cenário de respostas humanas reais. Pipeline bloqueado em ação humana — WhatsApp (11) 96785-9631 é o único avanço possível. **Lead Concepta Ingredients** aguarda follow-up telefônico de Júlio. Sistema SMTP/IMAP operacional.
+
+---
 
 ### Ações executadas
 | Ação | Resultado |

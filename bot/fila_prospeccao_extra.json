@@ -3092,5 +3092,61 @@
     "segmento": "industria de sorvetes e gelados comestiveis - NICHO PRIORITARIO (gordura vegetal)",
     "fonte": "prospector_20261202",
     "fonte_url": "https://distribuidorasdealimentos.com.br/sp/jundiai/delicari"
-  }
-]
+  },
+    {
+      "nome": "Salgados Neves",
+      "empresa": "Salgados Neves Comercio e Fabricacao de Alimentos Ltda",
+      "telefone": "(19) 3936-2706",
+      "whatsapp": "(19) 98611-4222",
+      "cnpj": "21.239.873/0001-21",
+      "site": "https://salgadosneves.com.br/",
+      "cidade": "Indaiatuba/SP",
+      "segmento": "industria de salgados fritos e assados (fritura em oleo vegetal) - NICHO PRIORITARIO (oleo de fritura usado)",
+      "fonte": "prospector_20261203",
+      "fonte_url": "https://salgadosneves.com.br/contato.php"
+    },
+    {
+      "nome": "Pitucas Industria",
+      "empresa": "Pitucas Industria e Comercio de Alimentos Ltda",
+      "telefone": "(11) 7761-6687",
+      "cnpj": "34.162.177/0001-06",
+      "cidade": "Campo Limpo Paulista/SP",
+      "segmento": "industria de biscoitos CNAE 1092-9/00 (fritura e gordura vegetal em producao) - NICHO PRIORITARIO",
+      "fonte": "prospector_20261203",
+      "fonte_url": "https://cnpja.com/municipality/3509601"
+    },
+    {
+      "nome": "Gigika Biscoitos Mineirao",
+      "empresa": "Gigika Industria e Comercio de Alimentos Ltda",
+      "telefone": "(19) 8102-3947",
+      "cnpj": "13.994.558/0001-81",
+      "cidade": "Hortolandia/SP",
+      "segmento": "industria de biscoitos de polvilho CNAE 1092-9/00 (fritura e gordura vegetal) - NICHO PRIORITARIO",
+      "fonte": "prospector_20261203",
+      "fonte_url": "https://cnpja.com/municipality/3519071"
+    },
+    {
+      "nome": "Sylvestre Ingredientes Naturais",
+      "empresa": "Sylvestre Ingredientes Naturais Ltda",
+      "telefone": "(15) 99699-4842",
+      "email": "info@sylvestre.ind.br",
+      "cnpj": "",
+      "site": "https://sylvestre.ind.br",
+      "cidade": "Tatui/SP",
+      "segmento": "industria de ingredientes naturais e oleos vegetais para alimentos e suplementos (oleo vegetal em producao e limpeza) - NICHO PRIORITARIO",
+      "fonte": "prospector_20261203",
+      "fonte_url": "https://sylvestre.ind.br/pt-br/contato/"
+    },
+    {
+      "nome": "Aguas Prata (Sorvetes Labasque/La Basque)",
+      "empresa": "Aguas Prata Ltda (Sorvetes Labasque)",
+      "telefone": "(19) 3576-1950",
+      "email": "contato@aguasprata.com.br",
+      "cnpj": "44.930.204/0001-05",
+      "site": "https://www.aguasprata.com.br/",
+      "cidade": "Campinas/SP",
+      "segmento": "industria de sorvetes e gelados comestiveis CNAE 1053-8/00 (usa gordura vegetal em producao) - NICHO PRIORITARIO",
+      "fonte": "prospector_20261203",
+      "fonte_url": "https://www.econodata.com.br/consulta-empresa/44930204000105-aguas-prata-ltda"
+    }
+  ]
