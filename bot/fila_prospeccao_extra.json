@@ -3093,60 +3093,196 @@
     "fonte": "prospector_20261202",
     "fonte_url": "https://distribuidorasdealimentos.com.br/sp/jundiai/delicari"
   },
-    {
-      "nome": "Salgados Neves",
-      "empresa": "Salgados Neves Comercio e Fabricacao de Alimentos Ltda",
-      "telefone": "(19) 3936-2706",
-      "whatsapp": "(19) 98611-4222",
-      "cnpj": "21.239.873/0001-21",
-      "site": "https://salgadosneves.com.br/",
-      "cidade": "Indaiatuba/SP",
-      "segmento": "industria de salgados fritos e assados (fritura em oleo vegetal) - NICHO PRIORITARIO (oleo de fritura usado)",
-      "fonte": "prospector_20261203",
-      "fonte_url": "https://salgadosneves.com.br/contato.php"
-    },
-    {
-      "nome": "Pitucas Industria",
-      "empresa": "Pitucas Industria e Comercio de Alimentos Ltda",
-      "telefone": "(11) 7761-6687",
-      "cnpj": "34.162.177/0001-06",
-      "cidade": "Campo Limpo Paulista/SP",
-      "segmento": "industria de biscoitos CNAE 1092-9/00 (fritura e gordura vegetal em producao) - NICHO PRIORITARIO",
-      "fonte": "prospector_20261203",
-      "fonte_url": "https://cnpja.com/municipality/3509601"
-    },
-    {
-      "nome": "Gigika Biscoitos Mineirao",
-      "empresa": "Gigika Industria e Comercio de Alimentos Ltda",
-      "telefone": "(19) 8102-3947",
-      "cnpj": "13.994.558/0001-81",
-      "cidade": "Hortolandia/SP",
-      "segmento": "industria de biscoitos de polvilho CNAE 1092-9/00 (fritura e gordura vegetal) - NICHO PRIORITARIO",
-      "fonte": "prospector_20261203",
-      "fonte_url": "https://cnpja.com/municipality/3519071"
-    },
-    {
-      "nome": "Sylvestre Ingredientes Naturais",
-      "empresa": "Sylvestre Ingredientes Naturais Ltda",
-      "telefone": "(15) 99699-4842",
-      "email": "info@sylvestre.ind.br",
-      "cnpj": "",
-      "site": "https://sylvestre.ind.br",
-      "cidade": "Tatui/SP",
-      "segmento": "industria de ingredientes naturais e oleos vegetais para alimentos e suplementos (oleo vegetal em producao e limpeza) - NICHO PRIORITARIO",
-      "fonte": "prospector_20261203",
-      "fonte_url": "https://sylvestre.ind.br/pt-br/contato/"
-    },
-    {
-      "nome": "Aguas Prata (Sorvetes Labasque/La Basque)",
-      "empresa": "Aguas Prata Ltda (Sorvetes Labasque)",
-      "telefone": "(19) 3576-1950",
-      "email": "contato@aguasprata.com.br",
-      "cnpj": "44.930.204/0001-05",
-      "site": "https://www.aguasprata.com.br/",
-      "cidade": "Campinas/SP",
-      "segmento": "industria de sorvetes e gelados comestiveis CNAE 1053-8/00 (usa gordura vegetal em producao) - NICHO PRIORITARIO",
-      "fonte": "prospector_20261203",
-      "fonte_url": "https://www.econodata.com.br/consulta-empresa/44930204000105-aguas-prata-ltda"
-    }
-  ]
+  {
+    "nome": "Salgados Neves",
+    "empresa": "Salgados Neves Comercio e Fabricacao de Alimentos Ltda",
+    "telefone": "(19) 3936-2706",
+    "whatsapp": "(19) 98611-4222",
+    "cnpj": "21.239.873/0001-21",
+    "site": "https://salgadosneves.com.br/",
+    "cidade": "Indaiatuba/SP",
+    "segmento": "industria de salgados fritos e assados (fritura em oleo vegetal) - NICHO PRIORITARIO (oleo de fritura usado)",
+    "fonte": "prospector_20261203",
+    "fonte_url": "https://salgadosneves.com.br/contato.php"
+  },
+  {
+    "nome": "Pitucas Industria",
+    "empresa": "Pitucas Industria e Comercio de Alimentos Ltda",
+    "telefone": "(11) 7761-6687",
+    "cnpj": "34.162.177/0001-06",
+    "cidade": "Campo Limpo Paulista/SP",
+    "segmento": "industria de biscoitos CNAE 1092-9/00 (fritura e gordura vegetal em producao) - NICHO PRIORITARIO",
+    "fonte": "prospector_20261203",
+    "fonte_url": "https://cnpja.com/municipality/3509601"
+  },
+  {
+    "nome": "Gigika Biscoitos Mineirao",
+    "empresa": "Gigika Industria e Comercio de Alimentos Ltda",
+    "telefone": "(19) 8102-3947",
+    "cnpj": "13.994.558/0001-81",
+    "cidade": "Hortolandia/SP",
+    "segmento": "industria de biscoitos de polvilho CNAE 1092-9/00 (fritura e gordura vegetal) - NICHO PRIORITARIO",
+    "fonte": "prospector_20261203",
+    "fonte_url": "https://cnpja.com/municipality/3519071"
+  },
+  {
+    "nome": "Sylvestre Ingredientes Naturais",
+    "empresa": "Sylvestre Ingredientes Naturais Ltda",
+    "telefone": "(15) 99699-4842",
+    "email": "info@sylvestre.ind.br",
+    "cnpj": "",
+    "site": "https://sylvestre.ind.br",
+    "cidade": "Tatui/SP",
+    "segmento": "industria de ingredientes naturais e oleos vegetais para alimentos e suplementos (oleo vegetal em producao e limpeza) - NICHO PRIORITARIO",
+    "fonte": "prospector_20261203",
+    "fonte_url": "https://sylvestre.ind.br/pt-br/contato/"
+  },
+  {
+    "nome": "Aguas Prata (Sorvetes Labasque/La Basque)",
+    "empresa": "Aguas Prata Ltda (Sorvetes Labasque)",
+    "telefone": "(19) 3576-1950",
+    "email": "contato@aguasprata.com.br",
+    "cnpj": "44.930.204/0001-05",
+    "site": "https://www.aguasprata.com.br/",
+    "cidade": "Campinas/SP",
+    "segmento": "industria de sorvetes e gelados comestiveis CNAE 1053-8/00 (usa gordura vegetal em producao) - NICHO PRIORITARIO",
+    "fonte": "prospector_20261203",
+    "fonte_url": "https://www.econodata.com.br/consulta-empresa/44930204000105-aguas-prata-ltda"
+  },
+  {
+    "nome": "Gosto Caseiro Salgados Congelados",
+    "empresa": "Gosto Caseiro Salgados Congelados",
+    "telefone": "(19) 3412-2515",
+    "email": "pedidos@gostocaseiro.com.br",
+    "site": "https://gostocaseiro.com.br/",
+    "cidade": "Piracicaba/SP",
+    "segmento": "industria de salgados congelados (fritura alto volume, desde 1978) - NICHO PRIORITARIO (oleo de fritura usado)",
+    "fonte": "prospector_20261203",
+    "fonte_url": "https://gostocaseiro.com.br/contato/"
+  },
+  {
+    "nome": "Panhoca Industria de Panificacao",
+    "empresa": "Panhoca Industria de Panificacao e Confeitaria",
+    "telefone": "(19) 3414-2616",
+    "email": "contato@panhoca.com.br",
+    "site": "https://panhoca.com.br/",
+    "cidade": "Piracicaba/SP",
+    "segmento": "industria de panificacao e confeitaria (salgados fritos, congelados, gordura vegetal em producao) - NICHO PRIORITARIO",
+    "fonte": "prospector_20261203",
+    "fonte_url": "https://panhoca.com.br/sobre-nos/"
+  },
+  {
+    "nome": "Luccia Industria de Alimentos",
+    "empresa": "Luccia Industria, Comercio e Distribuidora de Produtos Alimenticios",
+    "telefone": "(19) 99838-3380",
+    "email": "vendas@luccia.com.br",
+    "site": "https://www.luccia.com.br/",
+    "cidade": "Piracicaba/SP",
+    "segmento": "industria de farinaceos, temperos, especiarias, conservas (oleo vegetal em producao) - NICHO PRIORITARIO",
+    "fonte": "prospector_20261203",
+    "fonte_url": "https://www.luccia.com.br/"
+  },
+  {
+    "nome": "TTF Alimentos Sorocaba",
+    "empresa": "TTF Alimentos",
+    "telefone": "(15) 3141-0062",
+    "email": "",
+    "site": "https://ttfalimentos.com.br/",
+    "cidade": "Sorocaba/SP",
+    "segmento": "industria de alimentos (fabricacao de produtos alimenticios) - NICHO PRIORITARIO",
+    "fonte": "prospector_20261203",
+    "fonte_url": "https://ttfalimentos.com.br/trabalhe-conosco/"
+  },
+  {
+    "nome": "Norac do Brasil",
+    "empresa": "Norac do Brasil Industria e Comercio de Produtos Alimenticios Ltda",
+    "telefone": "(15) 3249-9100",
+    "email": "",
+    "cnpj": "12.695.141/0001-55",
+    "cidade": "Ibiuna/SP",
+    "segmento": "industria de preparacoes salgadas para aperitivos e panificacao industrial (fritura e gordura vegetal) - NICHO PRIORITARIO",
+    "fonte": "prospector_20261203",
+    "fonte_url": "https://cnpj.biz/12695141000155"
+  },
+  {
+    "nome": "Kamoka Alimentos",
+    "empresa": "Kamoka Alimentos",
+    "telefone": "(19) 3407-5808",
+    "email": "",
+    "site": "https://www.kamoka.com.br/",
+    "cidade": "Santa Barbara d'Oeste/SP",
+    "segmento": "industria de temperos, molhos, azeites, doces, farinaceos (oleos vegetais em producao) - NICHO PRIORITARIO",
+    "fonte": "prospector_20261203",
+    "fonte_url": "https://www.kamoka.com.br/kamoka"
+  },
+  {
+    "nome": "Bigua Alimentos",
+    "empresa": "Bigua Alimentos (industria de alimentos)",
+    "telefone": "(19) 3227-4555",
+    "email": "vendas@biguaalimentos.com.br",
+    "site": "https://www.biguaalimentos.com.br/",
+    "cidade": "Campinas/SP",
+    "segmento": "industria de alimentos - NICHO PRIORITARIO",
+    "fonte": "prospector_20261203",
+    "fonte_url": "https://www.biguaalimentos.com.br/contato.html"
+  },
+  {
+    "nome": "Pizza B2B Industria de Alimentos",
+    "empresa": "Pizza B2B Industria de Alimentos Ltda",
+    "telefone": "(11) 4126-1500",
+    "email": "contato@pizzab2b.com.br",
+    "cnpj": "54.746.980/0001-03",
+    "site": "https://pizzab2b.com.br/",
+    "cidade": "Salto/SP",
+    "segmento": "fabricacao de massas alimenticias CNAE 1094-5/00 (massas para pizza, gordura vegetal) - NICHO PRIORITARIO - MESMA CIDADE DA MASTER OLEO!",
+    "fonte": "prospector_20261203",
+    "fonte_url": "https://cnpja.com/activity/1094500"
+  },
+  {
+    "nome": "Titos Industria de Alimentos",
+    "empresa": "Titos Industria de Alimentos Ltda",
+    "telefone": "(15) 3329-4281",
+    "email": "",
+    "cnpj": "60.752.335/0001-98",
+    "site": "",
+    "cidade": "Sorocaba/SP",
+    "segmento": "fabricacao de biscoitos e bolachas CNAE 1092-9/00 (fritura e gordura vegetal em producao) - NICHO PRIORITARIO",
+    "fonte": "prospector_20261203",
+    "fonte_url": "https://casadosdados.com.br/solucao/cnpj/titos-industria-de-alimentos-ltda-60752335000198"
+  },
+  {
+    "nome": "Latec Ingredientes",
+    "empresa": "Latec Ingredientes",
+    "telefone": "(15) 3202-1017",
+    "email": "",
+    "site": "http://latecingredientes.com.br/",
+    "cidade": "Sorocaba/SP",
+    "segmento": "industria de ingredientes alimenticios (oleos e gorduras em producao) - NICHO PRIORITARIO",
+    "fonte": "prospector_20261203",
+    "fonte_url": "http://latecingredientes.com.br/contato"
+  },
+  {
+    "nome": "Industria Integrada de Alimentos",
+    "empresa": "Roberto Basso Ltda (Industria Integrada de Alimentos)",
+    "telefone": "(19) 99811-8200",
+    "email": "",
+    "cnpj": "37.683.626/0001-50",
+    "site": "",
+    "cidade": "Campinas/SP",
+    "segmento": "fabricacao de especiarias, molhos, temperos e condimentos CNAE 1095-3/00 (oleos vegetais em producao) - NICHO PRIORITARIO",
+    "fonte": "prospector_20261203",
+    "fonte_url": "https://www.econodata.com.br/consulta-empresa/37683626000150-roberto-basso-ltda"
+  },
+  {
+    "nome": "Guidara Industria de Alimentos",
+    "empresa": "Guidara Industria e Comercio de Alimentos Ltda",
+    "telefone": "(19) 2109-7322",
+    "email": "",
+    "cnpj": "18.293.459/0002-77",
+    "site": "",
+    "cidade": "Jundiai/SP",
+    "segmento": "industria de alimentos (fabricacao de produtos de carne, gordura animal e oleo de fritura) - NICHO PRIORITARIO",
+    "fonte": "prospector_20261203",
+    "fonte_url": "https://www.econodata.com.br/consulta-empresa/18293459000358-guidara-industria-e-comercio-de-alimentos-ltda"
+  }
+]

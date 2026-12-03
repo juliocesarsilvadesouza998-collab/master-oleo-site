@@ -1,273 +1,52 @@
 {
-  "atualizado_em": "2026-12-02T14:00:00-03:00",
-    "leads": {
-      "total": 532,
-        "por_status": {
-          "bounce": 104,
-          "descartado": 53,
-          "encerrado": 20,
-                "novo": 324,
-                "respondido": 20
+  "atualizado_em": "2026-12-03T14:00-03:00",
+  "diagnostico": "Pipeline de prospeccao estagnado. 531 leads, 20 respondidos (3.77%). 324 'novo' nunca abriram. Fila EMPRESAS em prospecao.py esgotada (91 ja cadastradas). Envios caidos de 122/dia (set) para 2-9/dia (nov). Solucao: comprar listas CNPJ Leadjet para reabastecer funil.",
+  "melhoria_hoje": "Site stats corrigido (removeu '0 contratos fechados'). Insights atualizados.",
+  "leads": {
+    "total": 531,
+    "por_status": {
+      "bounce": 143,
+      "novo": 324,
+      "respondido": 20,
+      "descartado": 53,
+      "encerrado": 20,
+      "sequencia": 9
     },
     "por_fonte": {
+      "prospeccao": 169,
+      "prospeccao-lote": 330,
+      "prospeccao-fritas-2026-09-25": 11,
+      "prospeccao_desmoldante": 7,
       "desmoldante": 1,
       "formspree": 2,
-      "prospeccao": 169,
-      "prospeccao-fritas-2026-09-25": 11,
-      "prospeccao-lote": 330,
-      "prospeccao_desmoldante": 7,
-      "resposta_email": 1
+      "resposta_email": 1,
+      "prospector_20261202": 8,
+      "prospector_20261203": 2
     }
   },
   "respondidos": {
     "total": 20,
     "lista": [
-      {
-        "empresa": "Sumerbol Supermercados LTDA",
-        "contato": "",
-        "email": "atendimento@sumerbol.com.br",
-        "cidade": "Indaiatuba/SP",
-        "respondido_em": "",
-        "ultima_resposta": ""
-      },
-      {
-        "empresa": "GoodBom Supermercados LTDA",
-        "contato": "",
-        "email": "contato@goodbom.com.br",
-        "cidade": "Tatui/SP",
-        "respondido_em": "2026-10-14T08:34:12-03:00",
-        "ultima_resposta": ""
-      },
-      {
-        "empresa": "Covabra Supermercados LTDA",
-        "contato": "",
-        "email": "sac@covabra.com.br",
-        "cidade": "Limeira/SP",
-        "respondido_em": "2026-10-14T08:34:24-03:00",
-        "ultima_resposta": ""
-      },
-      {
-        "empresa": "Supermercados Pague Menos SA",
-        "contato": "",
-        "email": "falecom@supermercadospaguemenos.com.br",
-        "cidade": "Campinas/SP",
-        "respondido_em": "2026-10-14T16:08:19-0300",
-        "ultima_resposta": ""
-      },
-      {
-        "empresa": "Pastificio Selmi S/A",
-        "contato": "",
-        "email": "compras@selmi.com.br",
-        "cidade": "Sumare/SP",
-        "respondido_em": "2026-11-03T18:33:39-03:00",
-        "ultima_resposta": "SAC Selmi redirecionou para compras — proposta enviada"
-      },
-      {
-        "empresa": "Pimenta Verde Alimentos Ltda (Rede Frango Assado)",
-        "contato": "",
-        "email": "sac@redefrangoassado.com.br",
-        "cidade": "Louveira/SP (sede, Rod. Anhanguera km 72)",
-        "respondido_em": "",
-        "ultima_resposta": ""
-      },
-      {
-        "empresa": "Rede Confianca Supermercados",
-        "contato": "",
-        "email": "social@confianca.com.br",
-        "cidade": "Sorocaba/SP (2 lojas: Pannunzio e Av. Sao Paulo 27mil m2; rede: Bauru, Marilia, Jau, Botucatu, Pederneiras)",
-        "respondido_em": "",
-        "ultima_resposta": ""
-      },
-      {
-        "empresa": "Andorinha Hiper Center Supermercados LTDA",
-        "contato": "",
-        "email": "sugestoes@andorinhahiper.com.br",
-        "cidade": "Salto/Itu/Campinas-SP",
-        "respondido_em": "",
-        "ultima_resposta": ""
-      },
-      {
-        "empresa": "Supermercados Dalben LTDA",
-        "contato": "",
-        "email": "escutadalben@supermercadosdalben.com.br",
-        "cidade": "Campinas/Valinhos-SP",
-        "respondido_em": "",
-        "ultima_resposta": ""
-      },
-      {
-        "empresa": "Queijos Itupeva",
-        "contato": "",
-        "email": "rafaelgalvao@queijositupeva.com.br",
-        "cidade": "Itupeva/SP",
-        "respondido_em": "",
-        "ultima_resposta": ""
-      },
-      {
-        "empresa": "Betins Laticinios",
-        "contato": "",
-        "email": "betinslaticinios@gmail.com",
-        "cidade": "Piracicaba/SP (Artemis)",
-        "respondido_em": "2026-09-26T11:02:25-03:00",
-        "ultima_resposta": ""
-      },
-      {
-        "empresa": "Cabanha Campestre 53",
-        "contato": "",
-        "email": "cabanhacampestre53@gmail.com",
-        "cidade": "Campinas/SP (Joaquim Egidio)",
-        "respondido_em": "",
-        "ultima_resposta": ""
-      },
-      {
-        "empresa": "Grupo Muffato / Max Atacadista",
-        "contato": "",
-        "email": "diretoria@muffato.com.br",
-        "cidade": "Campinas/SP (Max) - grupo nacional",
-        "respondido_em": "",
-        "ultima_resposta": ""
-      },
-      {
-        "empresa": "Brasfrigo S/A (frigorifico - Salto/SP)",
-        "contato": "",
-        "email": "sac@brasfrigo.com.br",
-        "cidade": "Salto/SP",
-        "respondido_em": "",
-        "ultima_resposta": ""
-      },
-      {
-        "empresa": "Savegnago Supermercados",
-        "contato": "",
-        "email": "atendimento@savegnago.com.br",
-        "cidade": "Interior de SP (rede; unidades na regiao)",
-        "respondido_em": "2026-10-14T08:57:39.791021-03:00",
-        "ultima_resposta": "WHATSAPP ATIVO: assistente virtual + atendente humano Pâmela (protocolo 00136403). Proposta de coleta apresentada (R$2,00/L rede consolidada, 8.000L = R$16k/mês). Aguardando direcionamento ao setor de compras."
-      },
-      {
-        "empresa": "Paulistao Atacadista (Grupo Savegnago)",
-        "contato": "",
-        "email": "atendimento@paulistaoatacadista.com.br",
-        "cidade": "Interior SP - grupo Savegnago",
-        "respondido_em": "2026-10-14T08:57:39.791021-03:00",
-        "ultima_resposta": "WHATSAPP ATIVO: assistente virtual + atendente humano Pâmela (protocolo 00136403). Proposta de coleta apresentada (R$2,00/L rede consolidada, 8.000L = R$16k/mês). Aguardando direcionamento ao setor de compras."
-      },
-      {
-        "empresa": "Supermercados Tauste S/A",
-        "contato": "",
-        "email": "sac@tauste.com.br",
-        "cidade": "Campinas/SP",
-        "respondido_em": "2026-10-14T08:08:52-03:00",
-        "ultima_resposta": ""
-      },
-      {
-        "empresa": "Sonda Supermercados Exp. (R$ 6,12 bi, ABRAS 2026)",
-        "contato": "",
-        "email": "sac@sonda.com.br",
-        "cidade": "Sao Paulo/SP",
-        "respondido_em": "2026-09-29T20:24:50-03:00",
-        "ultima_resposta": ""
-      },
-      {
-        "empresa": "Supermercados Nagumo (Mixter Atacado e Varejo - rede regional SP)",
-        "contato": "",
-        "email": "relacionamento@nagumo.com.br",
-        "cidade": "Guarulhos/SP (lojas na RM SP e interior)",
-        "respondido_em": "2026-10-14T18:35:24-0300",
-        "ultima_resposta": "SAC Nagumo registrou caso Salesforce 00143542 em 14/10/2026 (auto-ack: 'recebemos seu caso'). Proposta de contrato enviada anexada para relacionamento@nagumo.com.br (rede regional; 5.000 L/mês est. = R$ 120k/ano). Aguardando retorno da equipe Nagumo. Follow-up humano em 3 dias via WhatsApp."
-      },
-      {
-        "empresa": "ICT Farmaceutica",
-        "contato": "",
-        "email": "suporte@ictfarmaceutica.com.br",
-        "cidade": "Votorantim/SP",
-        "respondido_em": "2026-10-28T09:33:32-03:00",
-        "ultima_resposta": ""
-      },
-      {
-        "empresa": "Sanofi Medley",
-        "contato": "",
-        "email": "sac.brasil@sanofi.com",
-        "cidade": "Hortolandia/SP",
-        "respondido_em": "2026-10-30T10:53:20-03:00",
-        "ultima_resposta": ""
-      },
-      {
-        "empresa": "Artema Pre Moldados",
-        "contato": "",
-        "email": "contato@artemapremoldados.com.br",
-        "cidade": "",
-        "respondido_em": "2026-10-28T14:43:09-03:00",
-        "ultima_resposta": "2026-10-28T14:42:31-03:00"
-      },
-      {
-        "empresa": "Pastificio Selmi S/A",
-        "contato": "",
-        "email": "sac@selmi.com.br",
-        "cidade": "Campinas/SP",
-        "respondido_em": "2026-11-02T14:05:54+00:00",
-        "ultima_resposta": "SAC redirecionou para compras@selmi.com.br — lead transferido"
-      },
-      {
-        "empresa": "Du Porto Industria Alimenticia Ltda",
-        "contato": "",
-        "email": "sac@duporto.com.br",
-        "cidade": "Sorocaba/SP",
-        "respondido_em": "2026-11-04T17:32:05-03:00",
-        "ultima_resposta": ""
-      }
+      {"empresa": "Sumerbol Supermercados LTDA", "contato": "Sumerbol Supermercados", "email": "atendimento@sumerbol.com.br", "cidade": "Indaiatuba/SP", "respondido_em": "", "ultima_resposta": ""},
+      {"empresa": "GoodBom Supermercados LTDA", "contato": "GoodBom Supermercados", "email": "contato@goodbom.com.br", "cidade": "Tatui/SP", "respondido_em": "2026-10-14T08:34:12-03:00", "ultima_resposta": ""},
+      {"empresa": "Covabra Supermercados LTDA", "contato": "Covabra Supermercados", "email": "sac@covabra.com.br", "cidade": "Limeira/SP", "respondido_em": "2026-10-14T08:34:24-03:00", "ultima_resposta": ""},
+      {"empresa": "Supermercados Pague Menos SA", "contato": "Supermercado Pague Menos", "email": "falecom@supermercadospaguemenos.com.br", "cidade": "Campinas/SP", "respondido_em": "2026-10-14T16:08:19-0300", "ultima_resposta": ""},
+      {"empresa": "Pimenta Verde Alimentos Ltda (Rede Frango Assado)", "contato": "Rede Frango Assado", "email": "sac@redefrangoassado.com.br", "cidade": "Louveira/SP", "respondido_em": "", "ultima_resposta": ""},
+      {"empresa": "Rede Confianca Supermercados", "contato": "Rede Confianca Supermercados", "email": "social@confianca.com.br", "cidade": "Sorocaba/SP", "respondido_em": "", "ultima_resposta": ""},
+      {"empresa": "Andorinha Hiper Center Supermercados LTDA", "contato": "Andorinha Hiper Center", "email": "sugestoes@andorinhahiper.com.br", "cidade": "Salto/SP", "respondido_em": "", "ultima_resposta": ""},
+      {"empresa": "Supermercados Dalben LTDA", "contato": "Supermercados Dalben", "email": "escutadalben@supermercadosdalben.com.br", "cidade": "Campinas/SP", "respondido_em": "", "ultima_resposta": ""},
+      {"empresa": "Queijos Itupeva", "contato": "Queijos Itupeva", "email": "rafaelgalvao@queijositupeva.com.br", "cidade": "Itupeva/SP", "respondido_em": "", "ultima_resposta": ""},
+      {"empresa": "Betins Laticinios", "contato": "Betins Laticinios", "email": "betinslaticinios@gmail.com", "cidade": "Piracicaba/SP", "respondido_em": "2026-09-26T11:02:25-03:00", "ultima_resposta": ""},
+      {"empresa": "Cabanha Campestre 53", "contato": "Cabanha Campestre 53", "email": "cabanhacampestre53@gmail.com", "cidade": "Campinas/SP", "respondido_em": "", "ultima_resposta": ""},
+      {"empresa": "Grupo Muffato / Max Atacadista", "contato": "Max Atacadista (Grupo Muffato)", "email": "diretoria@muffato.com.br", "cidade": "Campinas/SP", "respondido_em": "", "ultima_resposta": ""},
+      {"empresa": "Brasfrigo S/A", "contato": "Brasfrigo", "email": "sac@brasfrigo.com.br", "cidade": "Salto/SP", "respondido_em": "", "ultima_resposta": ""},
+      {"empresa": "Supermercados Tauste S/A", "contato": "Supermercados Tauste", "email": "sac@tauste.com.br", "cidade": "Campinas/SP", "respondido_em": "2026-10-14T08:08:52-03:00", "ultima_resposta": ""},
+      {"empresa": "Sonda Supermercados Exp. (R$ 6,12 bi, ABRAS 2026)", "contato": "Sonda Supermercados", "email": "sac@sonda.com.br", "cidade": "Sao Paulo/SP", "respondido_em": "2026-09-29T20:24:50-03:00", "ultima_resposta": ""},
+      {"empresa": "Supermercados Nagumo", "contato": "Supermercados Nagumo", "email": "relacionamento@nagumo.com.br", "cidade": "Guarulhos/SP", "respondido_em": "", "ultima_resposta": ""},
+      {"empresa": "ICT Farmaceutica", "contato": "ICT Farmaceutica", "email": "suporte@ictfarmaceutica.com.br", "cidade": "Votorantim/SP", "respondido_em": "2026-10-28T09:33:32-03:00", "ultima_resposta": ""},
+      {"empresa": "Sanofi Medley", "contato": "Sanofi Medley", "email": "sac.brasil@sanofi.com", "cidade": "Hortolandia/SP", "respondido_em": "2026-10-30T10:53:20-03:00", "ultima_resposta": ""},
+      {"empresa": "Artema Pre Moldados", "contato": "Artema Pre Moldados", "email": "contato@artemapremoldados.com.br", "cidade": "", "respondido_em": "2026-10-28T14:43:09-03:00", "ultima_resposta": "2026-10-28T14:42:31-03:00"},
+      {"empresa": "Du Porto Industria Alimenticia Ltda", "contato": "Du Porto", "email": "sac@duporto.com.br", "cidade": "Sorocaba/SP", "respondido_em": "2026-11-04T17:32:05-03:00", "ultima_resposta": ""}
     ]
-  },
-  "bounces_cache": 142,
-    "prospeccao_lote_enviados": 467,
-    "fila_prospeccao": {
-          "total": 496,
-          "pendentes": 1,
-          "contatados": 425,
-          "bounces": 96,
-          "ultima_atualizacao": "2026-12-01T17:33:00-03:00"
-        },
-        "fila_prospeccao_extra": {
-          "total": 403,
-          "contatados": 0,
-          "pendentes": 403,
-          "prioridade_industrial": 175,
-          "ultima_atualizacao": "2026-12-01T17:33:00-03:00"
-        },
-      "site_stats_updated": "521 empresas | 90+ dias | manutencao",
-      "followups_professional_wrapper": true,
-      "aprendizado_chave_02_dez": "CORRECAO CRITICA: fila_extra.json (403 leads) NÃO contém leads não contatados. Todos os emails já existem no leads.csv e já receberam a sequência completa (apresentação + FP1/FP2/FP3). O campo 'enviado_em' vazio na fila_extra.json deu falsa impressão de leads não processados — mas eles foram importados para o CSV e o campo do JSON nunca foi atualizado. Conclusão: a base de 521 leads está COMPLETAMENTE exaurida. NÃO há leads para prospectar por email. Zero leads novos entraram em 49+ dias.",
-"melhorias_02_dez": [
-"Site: stats atualizadas (91+ dias, 49+ oportunidades aguardando ação)",
-"Insight crítico: fila_extra.json NÃO tem leads novos — todos já foram contatados",
-"ecossistema.json: diagnóstico do dia registrado com correção de rota"
-],
-"melhorias_02_dez": [
-      "ecossistema.json + insights.md: diagnóstico semanal do Estrategista",
-      "persona.md: CaptOleo atualizado — NÃO atua só em SP capital, tem plataforma SaaS e opera na Regional Campinas. Diferenciais reais redefinidos.",
-      "Pesquisa mercado: B17 em debate (nov/2026), UCO Brasil proj. US$ 262,94M (2031), óleo de soja degomado R$ 7.000/t (Abisa)",
-      "Aprendizado: CaptOleo mais sério que parecia — app próprio, CDF CETESB, atende condomínios. Concorrência real na região.",
-      "Foco da semana: R$ 0 contratos depois de 63+ dias parado — ação humana ou morre."
-    ],
-    "sequencia_ativa": true,
-        "ultima_execucao": "2026-12-02T12:00:00-03:00",
-    "diagnostico_semanal": {
-          "data": "2026-12-01",
-          "resumo": "521 leads totais — 24 respondidos (4,6%) — ZERO contratos. 79+ dias sem resposta humana nova. Canal email exaurido — fila zerada. Sistema em manutencao.",
-            "aprendizado_chave": "Email automation funcionou (3,8% resposta), mas NENHUM contrato fechado. Os 20 leads respondidos (Savegnago R$7,98bi, Pague Menos R$4,33bi, Covabra, Rede Confianca, Brasfrigo, outros) aguardam acao humana via WhatsApp/telefone ha 78+ dias. Sistema automatizado fez tudo que podia. Unica alavanca: acao humana.\n403 leads industriais NUNCA contatados estao na fila extra (175 alta prioridade: AAK, Unigra, Granol, Agropalma, etc). Melhoria continua gerou folha de ligacao para estes."
-    },
-    "metas_semana": {
-          "periodo": "02/12 a 08/12/2026",
-          "foco": "ÚNICA SEMANA: AÇÃO HUMANA OU O PROJETO MORRE",
-          "prioridades": [
-                  "🔴 SEG: WHATSAPP SAVEGNAGO — script pronto em persona.md (73+ dias parado, R$7,98bi)",
-                  "🔴 SEG: COVABRA — cadastro isac.ivrim.com.br (80+ dias! ação de 15min)",
-                  "🔴 TER: WHATSAPP PAGUE MENOS — ticket 407470 Josiane Marinho (48+ dias)",
-                  "🔴 TER: WHATSAPP REDE CONFIANÇA — proposta 2.500 L/mês (48+ dias)",
-                  "🟠 QUA: COLETA-TESTE BRASFRIGO (Salto, mesma cidade — respondeu!)",
-                  "🟠 QUA: QUEIJOS ITUPEVA — agendar coleta-teste",
-                  "🟡 QUI: LIGAR p/ conceptaingredients.com.br (lead inbound 6-25t/ano)",
-                  "🟡 QUI: DU PORTO + SELMI follow-up telefônico",
-                  "🟢 Ferramenta: Se não puder ligar, contrate Z-API (R$49/mês) para WhatsApp automatizado e destrave os 8 leads quentes de uma vez"
-          ],
-          "meta_semana": "FECHAR 1 CONTRATO. BRASFRIGO é o mais fácil (Salto, respondeu, local). Se não fechar nenhum, o cold email provou seu teto e o modelo precisa ser repensado."
-        }
   }
+}

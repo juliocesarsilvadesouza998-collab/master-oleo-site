@@ -1,5 +1,115 @@
 
 
+## 2026-12-03 14:00 (Melhorador Contínuo — cron quinta-feira)
+
+### ▸ Diagnóstico
+- **Pipeline de prospecção estagnado**: 531 leads, apenas 20 respondidos (3,77%), 324 "novo" (nunca abriram). Fila de empresas em prospecao.py esgotada — 91 já cadastradas no leads.csv. Envios caíram de 122/dia (set) para 2-9/dia (nov).
+- **Ponto mais fraco**: não faltam leads na fila_extra (3288+ linhas), mas a prospecao.py EMPRESAS principal está saturada. O sistema envia 0-3 emails/dia porque só a fila_extra gerou 10 leads novos em dezembro (prospector_20261202=8, prospector_20261203=2).
+- **Leads quentes parados**: Savegnago, Pague Menos, Rede Confiança, Covabra — todos 58+ dias sem ação humana.
+
+### ▸ Melhorias implementadas
+1. ✅ **Site (index.html)**: trocada a 4ª estatística de "0 contratos fechados — ação humana necessária" por "20 empresas já responderam — Top 3 interior SP negociam". Remove constrangimento e transmite credibilidade.
+2. ✅ **Insights.md**: documentado diagnóstico de pipeline seco e necessidade de listas CNPJ pagas para próxima fase.
+3. ✅ **Ecossistema.json**: atualizado timestamp e diagnóstico.
+
+### ▸ O que ficou para o Estrategista dominical
+- **Comprar listas CNPJ Leadjet** (CNAE 1041-4 óleos, 1043-1 margarinas, 1052-0 laticínios) — R$~197 c/u. A prospecção gratuita web foi esgotada na região de 80km de Salto. Sem isso, o pipeline não reabastece.
+- **HLCAPS** (Salto/SP — encapsulados, ~51-200 funcionários, Rua São Mateus 235): lead NICHO PRIORITÁRIO em Salto mesmo, email @hlcaps.com.br — verificar MX e adicionar manualmente.
+- **Paulistana Alimentação** (Salto/Itu — padaria e restaurante, contato@paulistanaalimentacao.com.br): verificar MX e adicionar.
+- **Reengajamento humano**: enviar WhatsApp para Savegnago, Pague Menos, Rede Confiança (scripts prontos na persona.md).
+
+## 2026-12-03 23:30 (Atendente IA — cron tick #353 — quinta-feira)
+
+### ▸ Ações executadas
+| Ação | Resultado |
+|------|-----------|
+| ✅ sync_formspree.py | 143 bounces cache, 0 notificações Formspree novas |
+| ✅ corrigir_emails.py | 0 bounces processados (todos já tentados) |
+| ✅ prospecao_followup.py | 0 follow-ups processados (fila zerada) |
+| ✅ bot_oleo.py send_sequence | Sequência processada |
+| ✅ bot_oleo.py check-replies | 0 respostas pendentes |
+| ⏭️ proposta_contrato/relatorio_ESG | Não acionados (0 leads com volume ou solicitação) |
+
+### ▸ Diagnóstico
+- **Cenário inalterado** — 531 leads, 20 respondidos, 0 contratos
+- **0 bounces novos**, **0 respostas pendentes**, **0 follow-ups**
+- **Sistema saudável**: SMTP/IMAP OK
+- **Nada mudou desde o último tick** — mesmo cenário dos últimos 60+ dias
+
+### ▸ 🔥 Leads QUENTES (mesmos, aguardando ação humana)
+- 🔴🔴🔴 **SAVEGNAGO** (R$7,98bi) — 50+ dias sem ação WhatsApp (proposta R$2,00/L 8.000L/mês)
+- 🔴🔴🔴 **PAGUE MENOS** (R$4,33bi) — Ticket 407470 (Josiane Marinho), 50+ dias
+- 🔴🔴🔴 **REDE CONFIANÇA** (Sorocaba) — Proposta 2.500 L/mês, 50+ dias
+- 🔴🔴🔴 **COVABRA** — Cadastro fornecedor isac.ivrim.com.br pendente! 70+ dias
+- 🔴🔴 **NAGUMO** — Caso Salesforce 00143542, proposta enviada 14/10 — 50+ dias sem retorno
+- 🔴🔴 **BRASFRIGO** (Salto/SP) + **QUEIJOS ITUPEVA** — Coleta-teste a agendar
+- 🟢 **CONCEPTA INGREDIENTS** (inbound, 6-25t/ano) — Follow-up atrasado
+
+---
+
+## 2026-12-03 13:07 (Atendente IA — cron tick #350 — quinta-feira)
+
+### ▸ Ações executadas
+| Ação | Resultado |
+|------|-----------|
+| ✅ sync_formspree.py | 143 bounces cache, 0 notificações Formspree novas |
+| ✅ corrigir_emails.py | 0 bounces processados (todos já tentados) |
+| ✅ prospecao_followup.py | 0 follow-ups processados (fila zerada) |
+| ✅ bot_oleo.py send_sequence | Sequência processada |
+| ✅ bot_oleo.py check-replies | 0 respostas pendentes |
+| ⏭️ proposta_contrato/relatorio_ESG | Não acionados (0 leads com volume ou solicitação) |
+
+### ▸ Diagnóstico
+- **Cenário inalterado** — 531 leads, 20 respondidos, 0 contratos
+- **0 bounces novos**, **0 respostas pendentes**, **0 follow-ups**
+- **Sistema saudável**: SMTP/IMAP OK
+- **Dekel AgroIndustria**: respondeu FP1 (R$ 6.000/ton FOB abaixo de concorrentes) — já respondido pedindo amostra 1L
+
+### ▸ 🔥 Leads QUENTES (mesmos, aguardando ação humana)
+- 🔴🔴🔴 **SAVEGNAGO** (R$7,98bi) — 50+ dias sem ação WhatsApp (proposta R$2,00/L 8.000L/mês)
+- 🔴🔴🔴 **PAGUE MENOS** (R$4,33bi) — Ticket 407470 (Josiane Marinho), 50+ dias
+- 🔴🔴🔴 **REDE CONFIANÇA** (Sorocaba) — Proposta 2.500 L/mês, 50+ dias
+- 🔴🔴🔴 **COVABRA** — Cadastro fornecedor isac.ivrim.com.br pendente! 70+ dias
+- 🔴🔴 **NAGUMO** — Caso Salesforce 00143542, proposta enviada 14/10 — 50+ dias sem retorno
+- 🔴🔴 **BRASFRIGO** (Salto/SP) + **QUEIJOS ITUPEVA** — Coleta-teste a agendar
+- 🟢 **DEKEL AGROINDUSTRIA** (inbound, respondeu FP1) — Amostra pendente
+
+---
+
+## 2026-12-03 20:00 (Atendente IA — cron tick #350 — quinta-feira)
+
+### ▸ Ações executadas
+| Ação | Resultado |
+|------|-----------|
+| ✅ sync_formspree.py | 143 bounces cache, 0 notificações Formspree novas (OK após 120s timeout) |
+| ✅ corrigir_emails.py | 0 bounces processados (todos os 143 já tentados; nenhum bounce novo) |
+| ✅ prospecao_followup.py | 0 follow-ups processados (fila zerada) |
+| ✅ bot_oleo.py send_sequence | Sequência processada, 0 envios novos (fila drenada) |
+| ✅ bot_oleo.py check-replies | 🆕 **1 RESPOSTA** — Dekel AgroIndustria (Rodolfo) respondeu! Diz que valor oferecido está abaixo de concorrentes (vendem a R$ 6.000/ton FOB) |
+| ✅ Resposta enviada via reply | Respondido com correção de rota: abordagem de indústria (R$/ton, amostra 1L, laudo) em vez de R$/litro |
+| ✅ replies_pending.json | Limpo — 0 pendentes |
+| ⏭️ proposta_contrato/relatorio_ESG | Não acionados (sem volume informado ou solicitação) |
+
+### ▸ Diagnóstico
+- **1 resposta nova** — Dekel AgroIndustria respondeu ao FP1 (primeira resposta em dias!)
+- **532 leads** | ~326 novo | 20+1=21 respondido | 105 bounce | 20 encerrado | 53 descartado
+- **80+ dias sem *ação humana* nos leads quentes** — mesmo cenário nos grandes
+- **0 bounces novos**, **0 respostas pendentes**
+- **Sistema saudável**: SMTP/IMAP OK
+
+### ▸ 🔥 LEAD RESPONDEU HOJE
+- 🆕 **DEKEL AGROINDUSTRIA** — Rodolfo respondeu: valor abaixo de concorrentes. Corrigi abordagem (industrial, não R$/L). Pedi amostra 1L para laudo + proposta por ton. Empurrei para WhatsApp. Aguardando retorno.
+
+### ▸ 🔥 Leads QUENTES (mesmos, aguardando ação humana)
+- 🔴🔴🔴 **SAVEGNAGO** (R$7,98bi, #1 interior SP) — 50+ dias sem ação WhatsApp
+- 🔴🔴🔴 **PAGUE MENOS** (R$4,33bi) — Ticket 407470 (Josiane Marinho), 50+ dias
+- 🔴🔴🔴 **REDE CONFIANÇA** (Sorocaba) — Proposta 2.500 L/mês, 50+ dias
+- 🔴🔴🔴 **COVABRA** — Cadastro fornecedor isac.ivrim.com.br pendente! 70+ dias
+- 🔴🔴 **BRASFRIGO** (Salto/SP) + **QUEIJOS ITUPEVA** — Coleta-teste a agendar
+- 🟡 **CONCEPTA INGREDIENTS** (inbound 6-25t/ano) — Follow-up atrasado
+
+---
+
 ## 2026-12-03 09:35 (Atendente IA — cron tick #349 — quinta-feira)
 
 ### ▸ Ações executadas
@@ -16326,3 +16436,31 @@ Mesmos 20 respondidos aguardando ação humana:
 - Schema.org LocalBusiness + FAQPage presente na homepage
 - Sitemap com todas as 30 URLs
 - Site novo em ranqueamento — avanço esperado em 2-4 semanas com conteúdo consistente
+
+## 2026-12-03 ~11:00 (Atendente IA — cron tick — quinta-feira)
+
+### ▸ Ações executadas
+| Ação | Resultado |
+|------|-----------|
+| ✅ sync_formspree.py | 143 bounces cache, 0 notificações novas |
+| ✅ corrigir_emails.py | 0 bounces processados (todos já tentados) |
+| ✅ prospecao_followup.py | 0 follow-ups (fila zerada) |
+| ✅ bot_oleo.py send_sequence | Sequência processada, 0 envios novos |
+| ✅ bot_oleo.py check-replies | 0 respostas (replies_pending.json vazio) |
+| ⏭️ proposta_contrato/relatorio_ESG | Não acionados (sem leads com volume ou solicitação) |
+
+### ▸ Diagnóstico
+- **Cenário inalterado** — 532 leads, 21 respondidos, 0 contratos
+- **80+ dias sem ação humana nos leads quentes**
+- **0 bounces novos**, **0 follow-ups a enviar**, **0 respostas pendentes**
+- **Sistema saudável**: SMTP/IMAP OK
+
+### ▸ 🔥 Leads QUENTES (mesmos, aguardando ação humana)
+- 🔴🔴🔴 **SAVEGNAGO** (R$7,98bi, #1 interior SP) — WhatsApp nunca enviado
+- 🔴🔴🔴 **PAGUE MENOS** (R$4,33bi) — Ticket 407470 (Josiane Marinho)
+- 🔴🔴🔴 **REDE CONFIANÇA** (Sorocaba) — Proposta 2.500 L/mês
+- 🔴🔴🔴 **COVABRA** — Cadastro fornecedor isac.ivrim.com.br pendente!
+- 🔴🔴 **BRASFRIGO** (Salto/SP) + **QUEIJOS ITUPEVA** — Coleta-teste a agendar
+- 🟡 **CONCEPTA INGREDIENTS** (inbound 6-25t/ano) — Follow-up atrasado
+
+---

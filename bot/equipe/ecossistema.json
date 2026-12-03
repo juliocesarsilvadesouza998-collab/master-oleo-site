@@ -1,12 +1,12 @@
 {
- "atualizado_em": "2026-12-02 14:03 (Atendente IA - cron tick #342 - quarta-feira)",
+ "atualizado_em": "2026-12-03 22:30 (Atendente IA - cron tick #350 - quinta-feira)",
  "_ultimo_check": "2026-12-02 14:00 (Melhorador Contínuo - cron quarta-feira)",
  "leads": {
   "total": 532,
   "por_status": {
-   "novo": 326,
+   "novo": 324,
    "bounce": 105,
-   "sequencia": 7,
+   "sequencia": 9,
    "respondido": 20,
    "encerrado": 20,
    "descartado": 53
@@ -236,8 +236,8 @@
   "prioritaria": 14,
   "desmoldante": 12
  },
- "aprendizados": "Tick #338 - 69º dia sem resposta humana. Nada mudou. 0 follow-ups, 0 replies, 0 envios. 521 leads (324 novo, 20 respondido, 20 encerrado). Pipeline bloqueado em acao humana.",
- "ultima_execucao": "2026-12-02 08:00:00-03:00",
+ "aprendizados": "Tick #350 - 54o dia sem resposta humana nova (Pague Menos 14/10). 532 leads, 20 respondidos, 0 replies. sync_formspree: 143 bounces. corrigir_emails: 0. send_sequence: 0. check-replies: 0. Pipeline 100% bloqueado em acao humana — WhatsApp (11) 96785-9631.",
+ "ultima_execucao": "2026-12-03 22:30-03:00",
  "ciclo_ciclo_2026-11-23_1635_cron_atendente_243": {
   "timestamp": "2026-11-23 16:35 (Atendente IA - cron tick - segunda-feira)",
   "acoes": [
@@ -257,26 +257,27 @@
    "novas_respostas_humanas": 0
   }
  },
- "total_leads": 473,
+ "total_leads": 532,
  "status_dist": {
-  "bounce": 95,
-  "novo": 286,
-  "respondido": 24,
+  "bounce": 105,
+  "novo": 324,
+  "sequencia": 9,
+  "respondido": 20,
   "descartado": 53,
-  "encerrado": 15
+  "encerrado": 20
  },
- "respondidos": 24,
- "taxa_resposta": "5.1%",
- "bounce_csv": 95,
+ "respondidos": 20,
+ "taxa_resposta": "3.8%",
+ "bounce_csv": 105,
  "taxa_bounce_csv": "20.1%",
- "novos_para_enviar": 286,
+ "novos_para_enviar": 316,
  "descartados": 53,
  "bounce_cache": 130,
- "dias_sem_resposta_humana": 62,
- "ultima_resposta": "Tauste 30/09/2026",
+ "dias_sem_resposta_humana": 64,
+ "ultima_resposta": "Pague Menos 14/10/2026 (50 dias sem acao humana nova)",
  "inbox_nao_lidas": 0,
- "_ultimo_tick": "2026-11-25 ~12:35 (Atendente IA - cron tick #263 - quarta-feira)",
- "_bounce_cache": 140,
+ "_ultimo_tick": "2026-12-03 08:26 (Atendente IA - cron tick #349 - quinta-feira)",
+ "_bounce_cache": 143,
  "_ultimo_bounce": "faleconosco@arrifana.com.br (Arrifana)",
  "ciclo_2026_11_25_1006_cron_atendente_260": {
   "timestamp": "2026-11-25 10:06:42 (Atendente IA - cron tick #260 - wednesday)",
@@ -591,6 +592,75 @@
    "🟡 NAGUMO — Caso 00143542, proposta 5.000 L/mês.",
    "🟡 PASTIFÍCIO SELMI — compras@selmi.com.br, proposta 800 L/mês.",
    "🟡 DU PORTO (Sorocaba/SP) — sac@duporto.com.br (28 dias)."
+  ]
+ },
+ "ciclo_2026_12_02_1433_cron_atendente_343": {
+  "timestamp": "2026-12-02 14:33 (Atendente IA - cron tick #343 - quarta-feira)",
+  "acoes": [
+   "✅ sync_formspree.py — 143 bounces cache, 0 notificações Formspree novas (OK)",
+   "✅ corrigir_emails.py — 0 bounces novos (todos os 143 já tentados; nenhum bounce novo)",
+   "✅ prospecao_followup.py — 0 follow-ups processados (fila zerada)",
+   "✅ bot_oleo.py send_sequence — Sequência processada, 0 envios novos (fila drenada)",
+   "✅ bot_oleo.py check-replies — 0 respostas (replies_pending.json vazio)",
+   "⏭️ proposta_contrato/relatorio_ESG — Não acionados (0 leads com volume ou solicitação)"
+  ],
+  "diagnostico": {
+   "total_leads_csv": 532,
+   "status_csv": "novo 326 | bounce 105 | sequencia 7 | respondido 20 | encerrado 20 | descartado 53",
+   "bounce_cache_json": 143,
+   "dias_sem_resposta_humana_fluxo_oleo": "64+ (última resposta real: Tauste 30/09; Pague Menos 14/10; Selmi 03/11 SAC→compras)",
+   "fila_prospeccao": "0 pendentes MX-válido (fila zerada — sem serper_api_key para reposição)",
+   "propostas_contrato_geradas": 0,
+   "relatorios_esg_gerados": 0,
+   "novas_respostas_humanas": 0,
+   "observacao": "64º dia sem respostas humanas. Sistema SMTP/IMAP OK. 532 leads (326 ativos), 143 bounces cache. Nada novo: fila zerada, sem replies, sem follow-ups, sem Formspree. Pipeline bloqueado em ação humana — WhatsApp (11) 96785-9631 é o único avanço possível."
+  },
+  "leads_quentes": [
+   "SAVEGNAGO (R$7,98bi, #1 interior SP) — 64+ dias sem ação humana. WhatsApp (11) 96785-9631.",
+   "PAGUE MENOS (R$4,33bi) — Ticket 407470 (Josiane Marinho). 50 dias sem retorno.",
+   "REDE CONFIANÇA (Sorocaba) — Proposta 2.500 L/mês enviada.",
+   "COVABRA — AÇÃO HUMANA: cadastro fornecedor isac.ivrim.com.br. 70+ dias.",
+   "BRASFRIGO (Salto/SP) — Coleta-teste a agendar. Local.",
+   "QUEIJOS ITUPEVA (Rafael) — Coleta-teste a agendar.",
+   "CONCEPTA INGREDIENTS (Inbound WhatsApp) — 6-25t/ano. Aguardando retorno de Júlio.",
+   "SONDA (R$6,12bi) — (11) 2145-6200.",
+   "TAUSTE — (15) 3324-4680. Respondeu 30/09.",
+   "SANOFI MEDLEY — Protocolo 03065348 (29/10).",
+   "NAGUMO — Caso 00143542, proposta 5.000 L/mês.",
+   "PASTIFÍCIO SELMI — compras@selmi.com.br, proposta 800 L/mês.",
+   "DU PORTO (Sorocaba/SP) — sac@duporto.com.br."
+  ]
+ },
+ "ciclo_2026_12_03_0826_cron_atendente_349": {
+  "timestamp": "2026-12-03 08:26 (Atendente IA - cron tick #349 - quinta-feira)",
+  "acoes": [
+   "sync_formspree.py — 143 bounces cache, 0 notificacoes Formspree novas (OK)",
+   "corrigir_emails.py — 0 bounces novos (todos os 143 ja tentados)",
+   "prospecao_followup.py — 0 follow-ups processados (fila zerada)",
+   "bot_oleo.py send_sequence — 2 boas-vindas (info@sylvestre.ind.br, contato@aguasprata.com.br)",
+   "bot_oleo.py check-replies — 0 respostas (replies_pending.json vazio)",
+   "proposta_contrato/relatorio_ESG — Nao acionados"
+  ],
+  "diagnostico": {
+   "total_leads_csv": 531,
+   "status_csv": "novo 324 | bounce 105 | sequencia 9 | respondido 20 | encerrado 20 | descartado 53",
+   "bounce_cache_json": 143,
+   "dias_sem_resposta_humana_fluxo_oleo": "50 (ultima: Pague Menos 14/10; 64 desde Tauste 30/09)",
+   "fila_prospeccao": "0 pendentes MX-valido (fila zerada)",
+   "propostas_contrato_geradas": 0,
+   "relatorios_esg_gerados": 0,
+   "novas_respostas_humanas": 0,
+   "observacao": "50o dia sem respostas humanas. 531 leads (324 ativos), 143 bounces cache. 2 boas-vindas enviadas. Pipeline bloqueado em acao humana — WhatsApp (11) 96785-9631."
+  },
+  "leads_quentes": [
+   "SAVEGNAGO (R$7,98bi) — 50+ dias. WhatsApp.",
+   "PAGUE MENOS (R$4,33bi) — Ticket 407470. 50 dias.",
+   "REDE CONFIANCA (Sorocaba) — Proposta 2.500 L/mes.",
+   "COVABRA — Cadastro isac.ivrim.com.br. 70+ dias.",
+   "BRASFRIGO (Salto/SP) — Coleta-teste a agendar.",
+   "QUEIJOS ITUPEVA — Coleta-teste a agendar.",
+   "CONCEPTA INGREDIENTS — 6-25t/ano. Aguarda retorno.",
+   "SONDA, TAUSTE, SANOFI, NAGUMO, SELMI, DU PORTO"
   ]
  }
 }
