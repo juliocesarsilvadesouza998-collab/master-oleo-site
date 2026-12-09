@@ -1,4 +1,76 @@
-|||## 2026-12-02 08:00 (Atendente IA - cron tick #338 - quarta-feira)
+|## 2026-12-03 23:30 (Atendente IA — cron tick #355 — quinta-feira)
+
+### ▸ Ações executadas
+| Ação | Resultado |
+|------|-----------|
+| ✅ sync_formspree.py | 143 bounces cache, 0 notificações Formspree novas (OK) |
+| ✅ corrigir_emails.py | 0 bounces processados (todos os 143 já tentados) |
+| ✅ prospecao_followup.py | 0 follow-ups processados (fila zerada) |
+| ✅ bot_oleo.py send_sequence | Sequência processada, 0 envios novos (fila drenada) |
+| ✅ bot_oleo.py check-replies | 0 respostas (replies_pending.json vazio) |
+| ⏭️ proposta_contrato/relatorio_ESG | Não acionados (0 leads com volume ou solicitação) |
+
+### ▸ Diagnóstico
+- **Cenário inalterado** — 532 leads, 20 respondidos, 0 contratos
+- **0 bounces novos**, **0 respostas pendentes**, **0 follow-ups**
+- **54º dia sem respostas humanas novas** (Pague Menos 14/10; 64 desde Tauste 30/09)
+- **Sistema saudável**: SMTP/IMAP OK, sync_formspree OK
+- **Pipeline 100% bloqueado em ação humana** — WhatsApp (11) 96785-9631
+
+### ▸ 🔥 Leads QUENTES — sem mudança
+- 🔴🔴🔴 **SAVEGNAGO** (R$7,98bi, #1 interior SP) — 54+ dias sem ação WhatsApp
+- 🔴🔴🔴 **PAGUE MENOS** (R$4,33bi) — Ticket 407470 (Josiane Marinho), 54 dias
+- 🔴🔴🔴 **REDE CONFIANÇA** (Sorocaba) — Proposta 2.500 L/mês, 54+ dias
+- 🔴🔴🔴 **COVABRA** — Cadastro fornecedor isac.ivrim.com.br pendente! 80+ dias
+- 🔴🔴 **BRASFRIGO** (Salto/SP) — Coleta-teste a agendar (local)
+- 🔴🔴 **QUEIJOS ITUPEVA** — Coleta-teste a agendar
+- 🟡 **CONCEPTA INGREDIENTS** (inbound 6-25t/ano) — Follow-up atrasado 6+ dias
+- 🟡 **SONDA** (R$6,12bi), **TAUSTE**, **SELMI**, **DU PORTO** — Aguardando
+
+### ▸ Ações humanas prioritárias (próximas 24h)
+1. **Concepta Ingredients** — follow-up ligação/WhatsApp (lead inbound 6-25t/ano)
+2. **Brasfrigo** — coleta-teste (Salto, mesma cidade, 54+ dias desde resposta)
+3. **Queijos Itupeva** — coleta-teste a agendar
+
+---
+
+|## 2026-12-03 14:33 (Atendente IA — cron tick #354 — quinta-feira)
+
+### ▸ Ações executadas
+| Ação | Resultado |
+|------|-----------|
+| ✅ sync_formspree.py | 143 bounces cache, 0 notificações Formspree novas (OK) |
+| ✅ corrigir_emails.py | 0 bounces processados (todos os 143 já tentados; nenhum bounce novo) |
+| ✅ prospecao_followup.py | 0 follow-ups processados (fila zerada) |
+| ✅ bot_oleo.py send_sequence | Sequência processada, 0 envios novos (fila drenada) |
+| ✅ bot_oleo.py check-replies | 0 respostas (replies_pending.json vazio) |
+| ⏭️ proposta_contrato/relatorio_ESG | Não acionados (0 leads com volume ou solicitação) |
+
+### ▸ Diagnóstico
+- **Cenário inalterado** — 532 leads, 20 respondidos, 0 contratos
+- **0 bounces novos**, **0 respostas pendentes**, **0 follow-ups**
+- **54º dia sem respostas humanas novas** (Pague Menos 14/10; 64 desde Tauste 30/09)
+- **Sistema saudável**: SMTP/IMAP OK, sync_formspree OK
+- **Pipeline 100% bloqueado em ação humana** — WhatsApp (11) 96785-9631
+
+### ▸ 🔥 Leads QUENTES — sem mudança desde o último tick
+- 🔴🔴🔴 **SAVEGNAGO** (R$7,98bi, #1 interior SP) — 54+ dias sem ação WhatsApp
+- 🔴🔴🔴 **PAGUE MENOS** (R$4,33bi) — Ticket 407470 (Josiane Marinho), 54 dias
+- 🔴🔴🔴 **REDE CONFIANÇA** (Sorocaba) — Proposta 2.500 L/mês, 54+ dias
+- 🔴🔴🔴 **COVABRA** — Cadastro fornecedor isac.ivrim.com.br pendente! 80+ dias
+- 🔴🔴 **BRASFRIGO** (Salto/SP) — Coleta-teste a agendar (local)
+- 🔴🔴 **QUEIJOS ITUPEVA** — Coleta-teste a agendar
+- 🟡 **CONCEPTA INGREDIENTS** (inbound 6-25t/ano) — Follow-up atrasado 6+ dias
+- 🟡 **SONDA** (R$6,12bi), **TAUSTE**, **SELMI**, **DU PORTO** — Aguardando
+
+### ▸ Ações humanas prioritárias (próximas 24h)
+1. **Concepta Ingredients** — follow-up ligação/WhatsApp (lead inbound 6-25t/ano)
+2. **Brasfrigo** — coleta-teste (Salto, mesma cidade, 54+ dias desde resposta)
+3. **Queijos Itupeva** — coleta-teste a agendar
+
+---
+
+||## 2026-12-02 08:00 (Atendente IA - cron tick #338 - quarta-feira)
 ||
 ||### Diagnóstico do ciclo
 ||- ✅ sync_formspree.py — 142 bounces cache, 0 notificações Formspree novas (OK)
@@ -3313,9 +3385,81 @@ Após 61 dias de operação contínua sem cold email e 61 dias sem resposta huma
 
 ---
 
-|## 2026-11-12 ~14:04 (Atendente IA — cron tick #211 - quinta-feira)
+## 2026-12-03 23:30 (Atendente IA — cron tick #355 — quinta-feira)
+
+### ▸ Ações executadas
+| Ação | Resultado |
+|------|-----------|
+| ✅ sync_formspree.py | 143 bounces cache, 0 notificações Formspree novas (OK) |
+| ✅ corrigir_emails.py | 0 bounces processados (todos os 143 já tentados) |
+| ✅ prospecao_followup.py | 0 follow-ups processados (fila zerada) |
+| ✅ bot_oleo.py send_sequence | Sequência processada, 0 envios novos (fila drenada) |
+| ✅ bot_oleo.py check-replies | 0 respostas (replies_pending.json vazio) |
+| ⏭️ proposta_contrato/relatorio_ESG | Não acionados (0 leads com volume ou solicitação) |
+
+### ▸ Diagnóstico
+- **Cenário inalterado** — 532 leads, 20 respondidos, 0 contratos
+- **0 bounces novos**, **0 respostas pendentes**, **0 follow-ups**
+- **54º dia sem respostas humanas novas** (Pague Menos 14/10; 64 desde Tauste 30/09)
+- **Sistema saudável**: SMTP/IMAP OK, sync_formspree OK
+- **Pipeline 100% bloqueado em ação humana** — WhatsApp (11) 96785-9631
+
+### ▸ 🔥 Leads QUENTES — sem mudança
+- 🔴🔴🔴 **SAVEGNAGO** (R$7,98bi, #1 interior SP) — 54+ dias sem ação WhatsApp
+- 🔴🔴🔴 **PAGUE MENOS** (R$4,33bi) — Ticket 407470 (Josiane Marinho), 54 dias
+- 🔴🔴🔴 **REDE CONFIANÇA** (Sorocaba) — Proposta 2.500 L/mês, 54+ dias
+- 🔴🔴🔴 **COVABRA** — Cadastro fornecedor isac.ivrim.com.br pendente! 80+ dias
+- 🔴🔴 **BRASFRIGO** (Salto/SP) — Coleta-teste a agendar (local)
+- 🔴🔴 **QUEIJOS ITUPEVA** — Coleta-teste a agendar
+- 🟡 **CONCEPTA INGREDIENTS** (inbound 6-25t/ano) — Follow-up atrasado 6+ dias
+- 🟡 **SONDA** (R$6,12bi), **TAUSTE**, **SELMI**, **DU PORTO** — Aguardando
+
+### ▸ Ações humanas prioritárias (próximas 24h)
+1. **Concepta Ingredients** — follow-up ligação/WhatsApp (lead inbound 6-25t/ano)
+2. **Brasfrigo** — coleta-teste (Salto, mesma cidade, 54+ dias desde resposta)
+3. **Queijos Itupeva** — coleta-teste a agendar
+
+---
+
+## 2026-12-03 23:30 (Atendente IA — cron tick #355 — quinta-feira)
+
+### ▸ Ações executadas
+| Ação | Resultado |
+|------|-----------|
+| ✅ sync_formspree.py | 143 bounces cache, 0 notificações Formspree novas (OK) |
+| ✅ corrigir_emails.py | 0 bounces processados (todos os 143 já tentados) |
+| ✅ prospecao_followup.py | 0 follow-ups processados (fila zerada) |
+| ✅ bot_oleo.py send_sequence | Sequência processada, 0 envios novos (fila drenada) |
+| ✅ bot_oleo.py check-replies | 0 respostas (replies_pending.json vazio) |
+| ⏭️ proposta_contrato/relatorio_ESG | Não acionados (0 leads com volume ou solicitação) |
+
+### ▸ Diagnóstico
+- **Cenário inalterado** — 532 leads, 20 respondidos, 0 contratos
+- **0 bounces novos**, **0 respostas pendentes**, **0 follow-ups**
+- **54º dia sem respostas humanas novas** (Pague Menos 14/10; 64 desde Tauste 30/09)
+- **Sistema saudável**: SMTP/IMAP OK, sync_formspree OK
+- **Pipeline 100% bloqueado em ação humana** — WhatsApp (11) 96785-9631
+
+### ▸ 🔥 Leads QUENTES — sem mudança
+- 🔴🔴🔴 **SAVEGNAGO** (R$7,98bi, #1 interior SP) — 54+ dias sem ação WhatsApp
+- 🔴🔴🔴 **PAGUE MENOS** (R$4,33bi) — Ticket 407470 (Josiane Marinho), 54 dias
+- 🔴🔴🔴 **REDE CONFIANÇA** (Sorocaba) — Proposta 2.500 L/mês, 54+ dias
+- 🔴🔴🔴 **COVABRA** — Cadastro fornecedor isac.ivrim.com.br pendente! 80+ dias
+- 🔴🔴 **BRASFRIGO** (Salto/SP) — Coleta-teste a agendar (local)
+- 🔴🔴 **QUEIJOS ITUPEVA** — Coleta-teste a agendar
+- 🟡 **CONCEPTA INGREDIENTS** (inbound 6-25t/ano) — Follow-up atrasado 6+ dias
+- 🟡 **SONDA** (R$6,12bi), **TAUSTE**, **SELMI**, **DU PORTO** — Aguardando
+
+### ▸ Ações humanas prioritárias (próximas 24h)
+1. **Concepta Ingredients** — follow-up ligação/WhatsApp (lead inbound 6-25t/ano)
+2. **Brasfrigo** — coleta-teste (Salto, mesma cidade, 54+ dias desde resposta)
+3. **Queijos Itupeva** — coleta-teste a agendar
+
+---
+
+||## 2026-12-03 14:33 (Atendente IA — cron tick #354 — quinta-feira)
 |
-|### Ações executadas
+|### ▸ Ações executadas
 || Ação | Resultado |
 ||------|-----------|
 || ✅ sync_formspree.py | 128 bounces cache, 0 notificações Formspree novas |

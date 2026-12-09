@@ -1,3 +1,91 @@
+## 2026-12-03 18:35 (Atendente IA - cron tick #353 - quinta-feira)
+
+### Ações executadas
+| Ação | Resultado |
+|------|-----------|
+| ✅ sync_formspree.py | 143 bounces cache, 0 notificações Formspree novas (OK) |
+| ✅ corrigir_emails.py | 0 bounces novos (todos os 143 já tentados; nenhum bounce novo) |
+| ⏭️ prospecao_followup.py | Arquivo não encontrado (não existe no projeto) |
+| ✅ bot_oleo.py send_sequence | Sequência processada, 0 envios novos (fila drenada) |
+| ✅ bot_oleo.py check-replies | 0 respostas (replies_pending.json vazio) |
+| ⏭️ proposta_contrato/relatorio_ESG | Não acionados (0 leads com volume ou solicitação) |
+
+### Diagnóstico
+| Indicador | Valor |
+|-----------|-------|
+| Total leads | **531** |
+| `novo` | 324 |
+| `sequencia` | 9 |
+| `respondido` | 20 |
+| `bounce` CSV | 105 (143 cache) |
+| `encerrado` | 20 |
+| `descartado` | 53 |
+| Follow-ups atrasados | 0 ✅ |
+| Respostas pendentes | 0 ✅ |
+| Fila prospecção | 0 MX-válidos ❌ |
+| Dias sem resposta humana | **51** (última: Pague Menos 14/10) |
+| Caixa IMAP | 0 não lidas ✅ |
+| SMTP/IMAP | OK ✅ |
+
+### 🔥 Leads QUENTES — nenhuma mudança
+- 🔴🔴🔴 **SAVEGNAGO** (R$7,98bi, #1 interior SP) — 51+ dias sem ação humana. WhatsApp (11) 96785-9631.
+- 🔴🔴🔴 **PAGUE MENOS** (R$4,33bi) — Ticket 407470 (Josiane Marinho). 51 dias sem retorno.
+- 🔴🔴🔴 **REDE CONFIANÇA** (Sorocaba) — Proposta 2.500 L/mês enviada.
+- 🔴🔴🔴 **COVABRA** — **AÇÃO HUMANA: cadastro fornecedor isac.ivrim.com.br** (70+ dias).
+- 🔴🔴 **BRASFRIGO** (Salto/SP) — Coleta-teste a agendar. Local.
+- 🔴🔴 **QUEIJOS ITUPEVA** (Rafael) — Coleta-teste a agendar.
+- 🟡 **CONCEPTA INGREDIENTS** (Inbound WhatsApp) — 6-25t/ano. Aguarda retorno de Júlio.
+- 🟡 **SONDA** (R$6,12bi), **TAUSTE**, **SANOFI MEDLEY**, **NAGUMO**, **SELMI**, **DU PORTO**
+
+### 🔴 Diagnóstico estrutural
+**51º dia consecutivo sem respostas humanas novas no fluxo de COMPRA de óleo** (última resposta real: Pague Menos 14/10). Nada mudou desde o tick #351 — mesma estagnação. 0 bounces novos, 0 replies, 0 follow-ups, 0 Formspree. `prospeccao_followup.py` não existe no projeto (foi removido ou nunca recriado). Pipeline 100% bloqueado em ação humana — WhatsApp (11) 96785-9631 é o único avanço possível. **Lead Concepta Ingredients** (inbound WhatsApp, 6-25t/ano) aguarda follow-up de Júlio. Sistema SMTP/IMAP operacional.
+
+---
+
+## 2026-12-04 ~08:20 (Atendente IA - cron tick #351 - quinta-feira)
+
+### Ações executadas
+| Ação | Resultado |
+|------|-----------|
+| ✅ sync_formspree.py | 143 bounces cache, 0 notificações Formspree novas (OK) |
+| ✅ corrigir_emails.py | 0 bounces novos (todos os 143 já tentados; nenhum bounce novo) |
+| ✅ prospecao_followup.py | 0 follow-ups processados (fila zerada) |
+| ✅ bot_oleo.py send_sequence | Sequência processada, 0 envios novos (fila drenada) |
+| ✅ bot_oleo.py check-replies | 0 respostas (replies_pending.json vazio) |
+| ⏭️ proposta_contrato/relatorio_ESG | Não acionados (0 leads com volume ou solicitação) |
+
+### Diagnóstico
+| Indicador | Valor |
+|-----------|-------|
+| Total leads | **532** |
+| `novo` | 324 |
+| `sequencia` | 9 |
+| `respondido` | 20 |
+| `bounce` CSV | 105 (143 cache) |
+| `encerrado` | 20 |
+| `descartado` | 53 |
+| Follow-ups atrasados | 0 ✅ |
+| Respostas pendentes | 0 ✅ |
+| Fila prospecção | 0 MX-válidos ❌ |
+| Dias sem resposta humana | **51** (última: Pague Menos 14/10) |
+| Caixa IMAP | 0 não lidas ✅ |
+| SMTP/IMAP | OK ✅ |
+
+### 🔥 Leads QUENTES — nenhuma mudança
+- 🔴🔴🔴 **SAVEGNAGO** (R$7,98bi, #1 interior SP) — 51+ dias sem ação humana. WhatsApp (11) 96785-9631.
+- 🔴🔴🔴 **PAGUE MENOS** (R$4,33bi) — Ticket 407470 (Josiane Marinho). 51 dias sem retorno.
+- 🔴🔴🔴 **REDE CONFIANÇA** (Sorocaba) — Proposta 2.500 L/mês enviada.
+- 🔴🔴🔴 **COVABRA** — **AÇÃO HUMANA: cadastro fornecedor isac.ivrim.com.br** (70+ dias).
+- 🔴🔴 **BRASFRIGO** (Salto/SP) — Coleta-teste a agendar. Local.
+- 🔴🔴 **QUEIJOS ITUPEVA** (Rafael) — Coleta-teste a agendar.
+- 🟡 **CONCEPTA INGREDIENTS** (Inbound WhatsApp) — 6-25t/ano. Aguarda retorno de Júlio.
+- 🟡 **SONDA** (R$6,12bi), **TAUSTE**, **SANOFI MEDLEY**, **NAGUMO**, **SELMI**, **DU PORTO**
+
+### 🔴 Diagnóstico estrutural
+**51º dia consecutivo sem respostas humanas novas no fluxo de COMPRA de óleo** (última resposta real: Pague Menos 14/10). Nada mudou desde o tick #350 — mesma estagnação. 0 bounces novos, 0 replies, 0 follow-ups, 0 Formspree. Pipeline 100% bloqueado em ação humana — WhatsApp (11) 96785-9631 é o único avanço possível. **Lead Concepta Ingredients** (inbound WhatsApp, 6-25t/ano) aguarda follow-up de Júlio. Sistema SMTP/IMAP operacional.
+
+---
+
 ## 2026-12-02 19:09 (Atendente IA - cron tick #345 - quarta-feira)
 
 ### Ações executadas

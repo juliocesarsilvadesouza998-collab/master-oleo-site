@@ -454,15 +454,19 @@ def prospecao(args):
             print(f"✅ Enviado: {lead_info['empresa']} <{email_addr}>")
             
             # Adiciona ao leads.csv
+            agora = now_iso()
             new_lead = {"id": str(len(leads)+1), "nome": lead_info["nome"],
                         "empresa": lead_info["empresa"], "email": email_addr,
                         "tipo": "industria" if "industria" in lead_info["segmento"].lower() else "outro",
                         "volume": "", "segmento": lead_info.get("segmento",""),
                         "cidade": lead_info.get("cidade",""),
                         "fonte": "prospeccao", "status": "novo",
-                        "criado_em": now_iso(), "boas_vindas_em": "",
+                        "criado_em": agora,
+                        "apresentacao_em": agora,  # ← BUG FIX: campo estava vazio; follow-up usava fallback criado_em
+                        "boas_vindas_em": "",
                         "follow1_em": "", "follow2_em": "", "follow3_em": "",
                         "apresentacao_msgid": msg["Message-ID"],
+                        "fp1_em": "", "fp2_em": "", "fp3_em": "",
                         "ultima_resposta": "", "respondido_em": "", "respondido_por": ""}
             leads.append(new_lead)
             existing.add(email_addr)

@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "2026-12-03T14:00-03:00",
-  "diagnostico": "Pipeline de prospeccao estagnado. 531 leads, 20 respondidos (3.77%). 324 'novo' nunca abriram. Fila EMPRESAS em prospecao.py esgotada (91 ja cadastradas). Envios caidos de 122/dia (set) para 2-9/dia (nov). Solucao: comprar listas CNPJ Leadjet para reabastecer funil.",
-  "melhoria_hoje": "Site stats corrigido (removeu '0 contratos fechados'). Insights atualizados.",
+  "atualizado_em": "2026-12-09T17:22-03:00",
+  "diagnostico": "Pipeline de prospeccao estagnado. 531 leads, 20 respondidos (3.77%), 324 'novo' sem resposta. Fila EMPRESAS esgotada. 30 follow-ups FP3/FP2 processados em 09/12. Pipeline 100% bloqueado em acao humana — 56º dia sem acao humana nova.",
+  "melhoria_hoje": "09/12: (1) prospecao_followup.py → 30 follow-ups (27 FP3 + 3 FP2); (2) prospecao.py bug fix — `apresentacao_em` agora preenchido no envio (antes ficava vazio); (3) site stats atualizadas (531 leads, US$15,16bi mercado global); (4) ecossistema.json e insights.md atualizados.",
   "leads": {
     "total": 531,
     "por_status": {
-      "bounce": 143,
+      "bounce": 105,
       "novo": 324,
       "respondido": 20,
       "descartado": 53,
