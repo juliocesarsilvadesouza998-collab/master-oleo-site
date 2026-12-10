@@ -3424,5 +3424,140 @@
     "segmento": "industria de farinhas e misturas para empanados (oleo vegetal em producao de misturas para fritura) - 50 anos, 11-50 funcionarios - NICHO PRIORITARIO",
     "fonte": "prospector_20261209",
     "fonte_url": "https://contactout.com/company/Baptistella-Alimentos-97644/headquarters"
+  },
+  {
+    "nome": "Indisa",
+    "empresa": "Indisa Industria de Alimentos Ltda",
+    "telefone": "(19) 3765-6000",
+    "email": "contato@indisa.com.br",
+    "site": "https://www.indisa.com.br/",
+    "cidade": "Campinas/SP",
+    "segmento": "industria de alimentos (massas, biscoitos, snacks - fritura industrial em volume) - NICHO PRIORITARIO (oleo de fritura usado)",
+    "fonte": "prospector_20261210",
+    "fonte_url": "https://www.indisa.com.br/contact/"
+  },
+  {
+    "nome": "Freskimassas",
+    "empresa": "Freskimassas Ltda",
+    "telefone": "(19) 3979-7700",
+    "email": "freskimassas@freskimassas.com.br",
+    "site": "http://freskimassas.com.br/",
+    "cidade": "Monte Mor/SP",
+    "segmento": "industria de panificacao (pao de queijo e salgados congelados, fritura diaria, uma das maiores distribuidoras de pao de queijo da America do Sul) - NICHO PRIORITARIO (oleo de fritura usado)",
+    "fonte": "prospector_20261210",
+    "fonte_url": "http://freskimassas.com.br/"
+  },
+  {
+    "nome": "MKS Alimentos",
+    "empresa": "MKS Alimentos Ltda",
+    "telefone": "(19) 3243-6114",
+    "email": "",
+    "site": "https://mksalimentos.com/",
+    "cidade": "Campinas/SP",
+    "segmento": "industria de massas e salgados congelados (pasteis, nhoque, salgados, mini pizzas - fritura em volume) - NICHO PRIORITARIO (oleo de fritura usado)",
+    "fonte": "prospector_20261210",
+    "fonte_url": "https://mksalimentos.com/"
+  },
+  {
+    "nome": "Barcelona Alimentos",
+    "empresa": "Barcelona Alimentos Ltda",
+    "telefone": "(15) 3011-1488",
+    "email": "",
+    "site": "http://barcelonaalimentos.com.br/",
+    "cidade": "Sorocaba/SP",
+    "segmento": "industria de alimentos (fritura e oleo vegetal em producao) - NICHO PRIORITARIO",
+    "fonte": "prospector_20261210",
+    "fonte_url": "http://barcelonaalimentos.com.br/"
+  },
+  {
+    "nome": "Kaapi Ingredients",
+    "empresa": "Kaapi Ingredients Ltda",
+    "telefone": "(19) 3288-0502",
+    "email": "",
+    "site": "https://kaapiingredients.com/",
+    "cidade": "Campinas/SP",
+    "segmento": "industria de oleos essenciais e ingredientes naturais (oleos vegetais em producao e limpeza de maquinas) - NICHO PRIORITARIO",
+    "fonte": "prospector_20261210",
+    "fonte_url": "https://kaapiingredients.com/contact/"
+  },
+  {
+    "nome": "Quinoa Salgados Integrais",
+    "empresa": "Quinoa Industria de Alimentos Ltda",
+    "telefone": "(15) 99646-6557",
+    "email": "",
+    "site": "",
+    "cnpj": "28.163.059/0001-10",
+    "cidade": "Sorocaba/SP",
+    "segmento": "fabricacao de alimentos e pratos prontos CNAE 1096-1/00 (salgados integrais, fritura em producao) - NICHO PRIORITARIO (oleo de fritura usado)",
+    "fonte": "prospector_20261210",
+    "fonte_url": "https://www.econodata.com.br/consulta-empresa/28163059000110-quinoa-industria-de-alimentos-ltda"
+  },
+  {
+    "nome": "Armazem do Sorvete",
+    "empresa": "Armazem do Sorvete Ltda",
+    "telefone": "(11) 4525-9293",
+    "email": "vendas@armazemdosorvete.com.br",
+    "site": "https://armazemdosorvete.com.br/",
+    "cidade": "Jundiai/SP",
+    "segmento": "industria de sorvetes e gelados comestiveis (gordura vegetal em producao) - NICHO PRIORITARIO",
+    "fonte": "prospector_20261210",
+    "fonte_url": "https://armazemdosorvete.com.br/"
+  },
+  {
+    "nome": "Uai Salgados Piracicaba",
+    "empresa": "HBG Congelados Ltda (Uai Salgados)",
+    "telefone": "(19) 99941-8137",
+    "email": "uaisalgados.americana@gmail.com",
+    "site": "https://www.uaisalgados.com.br/",
+    "cidade": "Piracicaba/SP",
+    "segmento": "industria de salgados congelados (fritura alto volume, 30 anos de mercado, distribuicao nacional) - NICHO PRIORITARIO (oleo de fritura usado)",
+    "fonte": "prospector_20261210",
+    "fonte_url": "https://www.uaisalgados.com.br/"
+  },
+  {
+    "nome": "Natural Oleos Vegetais",
+    "empresa": "Natural Oleos Vegetais e Alimentos Ltda (em Recuperacao Judicial)",
+    "telefone": "(11) 3135-0886",
+    "email": "",
+    "site": "",
+    "cnpj": "08.529.643/0001-39",
+    "cidade": "Cajamar/SP",
+    "segmento": "fabricacao de oleos vegetais refinados CNAE 1042-2/00 (exceto oleo de milho) - NICHO PRIORITARIO MAXIMO (oleos e gorduras vencidos >40% gordura) - EM RECUPERACAO JUDICIAL (verificar situacao antes de abordar)",
+    "fonte": "prospector_20261210",
+    "fonte_url": "https://www.econodata.com.br/consulta-empresa/08529643000139-natural-oleos-vegetais-e-alimentos-ltda-em-recuperacao-judicial"
+  },
+  {
+    "nome": "Joli Alimentos",
+    "empresa": "Joli Alimentos Ltda",
+    "telefone": "(19) 3256-8067",
+    "email": "sac@jolialimentos.com.br",
+    "site": "https://jolialimentos.com.br/",
+    "cidade": "Campinas/SP",
+    "segmento": "industria de molhos, temperos e condimentos (oleos vegetais em producao, vencidos >40% gordura) - NICHO PRIORITARIO",
+    "fonte": "prospector_20261210",
+    "fonte_url": "https://jolialimentos.com.br/site/contato/"
+  },
+  {
+    "nome": "Garlic Foods",
+    "empresa": "Garlic Foods Ltda",
+    "telefone": "(15) 4411-9474",
+    "email": "adm@garlicfoods.com.br",
+    "site": "",
+    "cidade": "Atibaia/SP",
+    "segmento": "industria de temperos, molhos e condimentos CNAE 1095-3/00 (oleos vegetais em producao, vencidos >40% gordura) - NICHO PRIORITARIO",
+    "fonte": "prospector_20261210",
+    "fonte_url": "https://distribuidorasdealimentos.com.br/sp/atibaia/garlic-foods"
+  },
+  {
+    "nome": "Ferreira & Lourencon",
+    "empresa": "Ferreira & Lourencon Industria e Comercio de Produtos Alimenticios Ltda",
+    "telefone": "(11) 4584-4058",
+    "email": "",
+    "site": "",
+    "cnpj": "61.498.192/0001-00",
+    "cidade": "Jundiai/SP",
+    "segmento": "fabricacao de especiarias, molhos, temperos e condimentos CNAE 1095-3/00 (oleos vegetais em producao, vencidos >40% gordura) - NICHO PRIORITARIO",
+    "fonte": "prospector_20261210",
+    "fonte_url": "https://www.econodata.com.br/consulta-empresa/61498192000100-ferreira-lourencon-industria-e-comercio-de-produtos-alimenticios-e-bebidas-ltda"
   }
 ]

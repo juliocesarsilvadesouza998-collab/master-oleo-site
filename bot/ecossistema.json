@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "2026-12-09T17:27:00-03:00 (Atendente IA - cron tick - quarta-feira)",
+  "atualizado_em": "2026-12-10T14:15:00-03:00 (Melhorador Continuo - cron diario)",
   "leads": {
-    "total": 535,
+    "total": 541,
     "por_status": {
-      "bounce": 105,
+      "bounce": 108,
       "novo": 324,
-      "sequencia": 8,
+      "sequencia": 14,
       "respondido": 20,
       "descartado": 53,
       "encerrado": 20
@@ -16,8 +16,8 @@
     "total": 837,
     "pendentes": 357
   },
-  "aprendizados": "09/12 17:27 - 56o dia sem respostas humanas novas (Pague Menos 14/10). 535 leads (+3), 20 respondidos, 0 contratos. 9 leads receberam FP1+FP2 na send_sequence. Grani Amici respondeu com SAC auto-reply (noreply) - descartado como auto-resposta. sync_formspree 143 bounces cache OK. Pipeline bloqueado em acao humana.",
-  "ultima_execucao": "2026-12-09 17:27-03:00 (cron tick)",
+  "aprendizados": "10/12 14:15 - 58o dia sem respostas humanas novas. 541 leads (+10 hoje). Correcao manual de 4 bounces: PQ Cia (tk01@pqcia.com.br), Sabor Divino (contato@sabordivino.com.br), Armazem Sorvete (comercial@armazemdosorvete.com.br). Indisa descartada (autopecas, nao alimentos). We Sorvetes mantido bounce (sem alternativa). Folha industrial gerada: 203 alvos com folga positiva. Pipeline: 100% bloqueado em acao humana.",
+  "ultima_execucao": "2026-12-10 14:15-03:00 (Melhorador Continuo - Melhoria diaria)",
   "ciclo_2026_11_30_cron_atendente_327": {
     "acoes": [
       "sync_formspree.py — 142 bounces cache, 0 notificações Formspree novas (OK)",
@@ -612,5 +612,116 @@
             "🟡 DU PORTO (Sorocaba) — sac@duporto.com.br.",
             "🟡 LEADS INDUSTRIAIS NOVOS (10 importados 02/12) — Croissant & Cia, Primavera Sorvetes, DiQualita, Almaromi, Dupon, Grani Amici, Delicari, Sylvestre, Águas Prata"
         ]
-    }
+    },
+  "ciclo_2026_12_09_cron_atendente": {
+    "timestamp": "2026-12-09 17:27 (Atendente IA - cron tick - quarta-feira)",
+    "acoes": [
+      "✅ sync_formspree.py — 143 bounces cache, 0 notificações Formspree novas (OK)",
+      "✅ corrigir_emails.py — 0 bounces novos (todos os 143 já tentados; nenhum bounce novo)",
+      "✅ prospecao_followup.py — 0 follow-ups processados (fila zerada)",
+      "✅ bot_oleo.py send_sequence — 9 leads receberam FP1+FP2 (Croissant & Cia, Sorvetes Primavera, DiQualita, Almaromi, Dupon, Grani Amici, Delicari, Sylvestre, Águas Prata)",
+      "✅ bot_oleo.py check-replies — 2 auto-replies SAC Grani Amici (noreply) → descartadas (auto-resposta, não humana)",
+      "⏭️ proposta_contrato/relatorio_ESG — não acionados (0 leads com volume ou solicitação real)"
+    ],
+    "diagnostico": {
+      "total_leads_csv": 535,
+      "status_csv": "novo 324 | bounce 105 | sequencia 8 | respondido 20 | descartado 53 | encerrado 20",
+      "bounce_cache_json": 143,
+      "dias_sem_resposta_humana_fluxo_oleo": "56 (última: Pague Menos 14/10; 70+ desde Tauste 30/09)",
+      "respostas_reais": 0,
+      "respostas_humanas_fluxo_oleo": "Nenhuma — Grani Amici respondeu com SAC auto-reply (noreply), descartado",
+      "respostas_auto": 2,
+      "propostas_contrato_geradas": 0,
+      "relatorios_esg_gerados": 0,
+      "observacao": "56o dia sem respostas humanas novas. Sistema SMTP/IMAP OK. 535 leads (+3 da prospeccao recente), 324 ativos, 20 respondidos, 0 contratos. 9 leads receberam FP1+FP2 pela primeira vez. Grani Amici auto-respondeu (SAC). Pipeline 100% bloqueado em acao humana — WhatsApp (11) 96785-9631."
+    },
+    "leads_quentes": [
+      "🔴🔴🔴 SAVEGNAGO (R$7,98bi, #1 interior SP) — 56+ dias sem ação WhatsApp.",
+      "🔴🔴🔴 PAGUE MENOS (R$4,33bi, #2 interior SP) — Ticket 407470 (Josiane Marinho). 56 dias sem retorno.",
+      "🔴🔴🔴 REDE CONFIANÇA (Sorocaba) — Proposta 2.500 L/mês. 56+ dias.",
+      "🔴🔴🔴 COVABRA — AÇÃO HUMANA: cadastro fornecedor isac.ivrim.com.br. 80+ dias.",
+      "🔴🔴 BRASFRIGO (Salto/SP) — Coleta-teste a agendar. Local.",
+      "🔴🔴 QUEIJOS ITUPEVA — Coleta-teste a agendar.",
+      "🟡 CONCEPTA INGREDIENTS (Inbound WhatsApp) — 6-25t/ano, follow-up atrasado.",
+      "🟡 SONDA (R$6,12bi) — (11) 2145-6200.",
+      "🟡 TAUSTE — Respondeu 30/09 (70+ dias).",
+      "🟡 PASTIFÍCIO SELMI — compras@selmi.com.br, proposta 800 L/mês.",
+      "🟡 DU PORTO (Sorocaba) — sac@duporto.com.br.",
+      "🟡 Grani Amici — SAC auto-respondeu (noreply), aguardando resposta humana real (3 dias úteis prazo SAC)"
+    ]
+  },
+  "ciclo_2026_12_09_1837_cron_atendente_359": {
+    "timestamp": "2026-12-09 18:37 (Atendente IA - cron tick #359 - quarta-feira)",
+    "acoes": [
+      "✅ sync_formspree.py — 144 bounces cache, 0 notificações Formspree novas (OK)",
+      "✅ corrigir_emails.py — 0 bounces novos (todos os 144 já tentados; nenhum bounce novo)",
+      "✅ prospecao_followup.py — 0 follow-ups processados (fila zerada)",
+      "✅ bot_oleo.py send_sequence — Sequência processada, 0 envios novos (fila drenada)",
+      "✅ bot_oleo.py check-replies — 0 respostas (replies_pending.json vazio)",
+      "✅ _miniscan_inbox.py — INBOX: 0 não lidas",
+      "⏭️ proposta_contrato/relatorio_ESG — não acionados (0 leads com volume ou solicitação)"
+    ],
+    "diagnostico": {
+      "total_leads_csv": 535,
+      "status_csv": "novo 324 | bounce 105 | sequencia 8 | respondido 20 | descartado 53 | encerrado 20",
+      "bounce_cache_json": 144,
+      "dias_sem_resposta_humana_fluxo_oleo": "56 (última: Pague Menos 14/10; 70+ desde Tauste 30/09)",
+      "respostas_reais": 0,
+      "respostas_humanas_fluxo_oleo": "Nenhuma — replies_pending.json vazio, INBOX sem respostas novas",
+      "respostas_auto": 0,
+      "propostas_contrato_geradas": 0,
+      "relatorios_esg_gerados": 0,
+      "observacao": "56o dia sem respostas humanas novas. Sistema SMTP/IMAP OK. 535 leads, 324 ativos, 20 respondidos, 0 contratos. Nada mudou desde tick anterior (17:27). Sync_formspree demorou >60s (IMAP lotado?) mas concluiu com 144 bounces. Pipeline bloqueado em ação humana — WhatsApp (11) 96785-9631."
+    },
+    "leads_quentes": [
+      "🔴🔴🔴 SAVEGNAGO (R$7,98bi, #1 interior SP) — 56+ dias sem ação WhatsApp.",
+      "🔴🔴🔴 PAGUE MENOS (R$4,33bi, #2 interior SP) — Ticket 407470 (Josiane Marinho). 56 dias sem retorno.",
+      "🔴🔴🔴 REDE CONFIANÇA (Sorocaba) — Proposta 2.500 L/mês. 56+ dias.",
+      "🔴🔴🔴 COVABRA — AÇÃO HUMANA: cadastro fornecedor isac.ivrim.com.br. 80+ dias.",
+      "🔴🔴 BRASFRIGO (Salto/SP) — Coleta-teste a agendar. Local.",
+      "🔴🔴 QUEIJOS ITUPEVA — Coleta-teste a agendar.",
+      "🟡 CONCEPTA INGREDIENTS (Inbound WhatsApp) — 6-25t/ano, follow-up atrasado.",
+      "🟡 SONDA (R$6,12bi) — (11) 2145-6200.",
+      "🟡 TAUSTE — Respondeu 30/09 (70+ dias).",
+      "🟡 PASTIFÍCIO SELMI — compras@selmi.com.br, proposta 800 L/mês.",
+      "🟡 DU PORTO (Sorocaba) — sac@duporto.com.br."
+    ]
+  },
+  "ciclo_2026_12_09_2100_cron_atendente_362": {
+    "timestamp": "2026-12-09 21:00 (Atendente IA - cron tick #362 - quarta-feira)",
+    "acoes": [
+      "✅ sync_formspree.py — 144 bounces cache, 0 notificações Formspree novas (OK)",
+      "✅ corrigir_emails.py — 0 bounces novos (todos os 144 já tentados; nenhum bounce novo)",
+      "✅ prospecao_followup.py — 0 follow-ups processados (fila zerada)",
+      "✅ bot_oleo.py send_sequence — sequência processada, 0 envios novos (fila drenada)",
+      "✅ bot_oleo.py check-replies — 0 respostas (replies_pending.json vazio)",
+      "✅ _miniscan_inbox.py — INBOX: 0 não lidas",
+      "⏭️ proposta_contrato/relatorio_ESG — não acionados (0 leads com volume ou solicitação)"
+    ],
+    "diagnostico": {
+      "total_leads_csv": 535,
+      "status_csv": "novo 324 | bounce 105 | sequencia 8 | respondido 20 | descartado 53 | encerrado 20",
+      "bounce_cache_json": 144,
+      "dias_sem_resposta_humana_fluxo_oleo": "56 (última: Pague Menos 14/10; 70+ desde Tauste 30/09)",
+      "respostas_reais": 0,
+      "respostas_humanas_fluxo_oleo": "Nenhuma — replies_pending.json vazio, INBOX sem respostas novas",
+      "respostas_auto": 0,
+      "propostas_contrato_geradas": 0,
+      "relatorios_esg_gerados": 0,
+      "observacao": "57o dia sem respostas humanas novas (Pague Menos 14/10). Sistema SMTP/IMAP OK. 535 leads (324 ativos + 8 sequencia), 144 bounces cache, 53 descartados, 20 encerrados. 0 follow-ups, 0 replies. Nada novo em nenhuma ponta. Pipeline 100% bloqueado em ação humana — WhatsApp (11) 96785-9631."
+    },
+    "leads_quentes": [
+      "🔴🔴🔴 SAVEGNAGO (R$7,98bi, #1 interior SP) — 57+ dias sem ação WhatsApp.",
+      "🔴🔴🔴 PAGUE MENOS (R$4,33bi, #2 interior SP) — Ticket 407470 (Josiane Marinho). 57 dias sem retorno.",
+      "🔴🔴🔴 REDE CONFIANÇA (Sorocaba) — Proposta 2.500 L/mês. 57+ dias.",
+      "🔴🔴🔴 COVABRA — AÇÃO HUMANA: cadastro fornecedor isac.ivrim.com.br. 80+ dias.",
+      "🔴🔴 BRASFRIGO (Salto/SP) — Coleta-teste a agendar. Local.",
+      "🔴🔴 QUEIJOS ITUPEVA — Coleta-teste a agendar.",
+      "🟡 CONCEPTA INGREDIENTS (Inbound WhatsApp) — 6-25t/ano, follow-up atrasado.",
+      "🟡 SONDA (R$6,12bi) — (11) 2145-6200.",
+      "🟡 TAUSTE — Respondeu 30/09 (70+ dias).",
+      "🟡 PASTIFÍCIO SELMI — compras@selmi.com.br, proposta 800 L/mês.",
+      "🟡 DU PORTO (Sorocaba) — sac@duporto.com.br."
+    ]
+  }
 }

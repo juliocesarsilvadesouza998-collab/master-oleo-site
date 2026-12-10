@@ -1,27 +1,28 @@
 {
-  "atualizado_em": "2026-12-09T17:22-03:00",
-  "diagnostico": "Pipeline de prospeccao estagnado. 531 leads, 20 respondidos (3.77%), 324 'novo' sem resposta. Fila EMPRESAS esgotada. 30 follow-ups FP3/FP2 processados em 09/12. Pipeline 100% bloqueado em acao humana — 56º dia sem acao humana nova.",
-  "melhoria_hoje": "09/12: (1) prospecao_followup.py → 30 follow-ups (27 FP3 + 3 FP2); (2) prospecao.py bug fix — `apresentacao_em` agora preenchido no envio (antes ficava vazio); (3) site stats atualizadas (531 leads, US$15,16bi mercado global); (4) ecossistema.json e insights.md atualizados.",
+  "atualizado_em": "2026-12-10T14:45-03:00",
+  "diagnostico": "Tick 367 — Mesmo cenario do tick 12:38. 541 leads, 20 respondidos (3,7%), 324 'novo'. Fila exaurida. 0 follow-ups, 0 respostas pendentes, 0 bounces novos. 59º dia sem resposta humana nova. Nada mudou.",
+  "melhoria_hoje": "10/12 14:45: (1) sync_formspree.py OK (146 bounces cache, 0 notificacoes); (2) corrigir_emails.py → 0 bounces novos; (3) prospecao_followup.py → 0 follow-ups; (4) bot_oleo.py send_sequence OK; (5) bot_oleo.py check-replies → 0 respostas; (6) ecossistema.json e insights.md atualizados (tick #367, sem mudancas).",
   "leads": {
-    "total": 531,
+    "total": 541,
     "por_status": {
-      "bounce": 105,
       "novo": 324,
-      "respondido": 20,
+      "bounce": 108,
       "descartado": 53,
+      "respondido": 20,
       "encerrado": 20,
-      "sequencia": 9
+      "sequencia": 14
     },
     "por_fonte": {
       "prospeccao": 169,
       "prospeccao-lote": 330,
       "prospeccao-fritas-2026-09-25": 11,
-      "prospeccao_desmoldante": 7,
-      "desmoldante": 1,
-      "formspree": 2,
-      "resposta_email": 1,
       "prospector_20261202": 8,
-      "prospector_20261203": 2
+      "prospeccao_desmoldante": 7,
+      "prospector_20261203": 2,
+      "prospector_20261209": 2,
+      "formspree": 2,
+      "desmoldante": 1,
+      "resposta_email": 1
     }
   },
   "respondidos": {

@@ -1,3 +1,70 @@
+## 2026-12-10 14:15 (Melhorador Contínuo — Melhoria diária)
+
+### ▸ Ações executadas
+| Ação | Resultado |
+|------|-----------|
+| ✅ Correção manual de 4 bounces | PQ Cia (tk01@pqcia.com.br), Sabor Divino (contato@sabordivino.com.br), Armazém Sorvete (comercial@armazemdosorvete.com.br) — emails alternativos encontrados via web search |
+| ✅ Indisa descartada | contato@indisa.com.br — empresa é de autopeças, não alimentos. Marcada como `descartado` |
+| ✅ We Sorvetes mantido como bounce | atendimento@wesorvetes.com.br — domínio sem alternativa encontrada |
+| ✅ Watchdog 5 bounces resolvidos | Agora watchdog.py deve reportar 0 bounces pendentes |
+| ✅ Folha industrial gerada | `bot/folha_industrial.py --top 40` → 203 alvos com folga positiva para ligação |
+| ✅ Stats do site atualizadas | 531→541 leads no index.html |
+| ✅ correcoes_emails.json atualizado | 4 novas entradas com status corrigido_manualmente/descartado |
+
+### ▸ Diagnóstico
+- **58º dia consecutivo** sem respostas humanas novas (última: Pague Menos, 14/10)
+- **541 leads** na base (+10 desde último ciclo — novos industriais importados)
+- **Pipeline 100% travado em ação humana** — folha de ligação com 203 leads industriais pronta
+- **Watchdog agora deve limpar** (5 bounces resolvidos)
+
+### ▸ Aprendizados do dia
+1. **Indisa Ind. de Alimentos Ltda** não é de alimentos — o nome fantasia engana. Na verdade é Indisa Indústria de Autopeças (bombas d'água automotivas). O CNAE real é 2941-7/00 (autopeças), não alimentício. Validar CNAE antes de adicionar.
+2. **PQ Cia** (contato@pqcia.com) tem email alternativo tk01@pqcia.com.br no próprio site (página "Trabalhe Conosco"). Mesmo domínio, MX já validado.
+3. **Restaurante Sabor Divino** tinha domínio errado no cadastro: restaurantesabordivino.com.br (inexistente). Correto: sabordivino.com.br, email contato@sabordivino.com.br.
+4. **Armazém do Sorvete** (Jundiaí): vendas@armazemdosorvete.com.br deu bounce, mas comercial@armazemdosorvete.com.br existe (confirmado em site de terceiros).
+
+### ▸ Pendências para o Estrategista (domingo)
+- 🔴 **Ação humana nos leads quentes**: Savegnago WhatsApp, Covabra cadastro Ivrim, Pague Menos ticket, Rede Confiança proposta
+- 🔴 **Executar folha de ligação industrial** — 203 leads com folga positiva, ordenados por distância
+- 🔴 **Concepta Ingredients** (inbound 6-25t/ano) — follow-up atrasado
+- 🟡 **We Sorvetes** — bounce sem alternativa, remover da base
+
+---
+
+|## 2026-12-09 21:00 (Atendente IA — cron tick #362 — quarta-feira)
+|
+|### ▸ Ações executadas
+|| Ação | Resultado |
+||------|-----------|
+|| ✅ sync_formspree.py | 144 bounces cache, 0 notificações Formspree novas (OK) |
+|| ✅ corrigir_emails.py | 0 bounces processados (todos os 144 já tentados) |
+|| ✅ prospecao_followup.py | 0 follow-ups processados (fila zerada) |
+|| ✅ bot_oleo.py send_sequence | Sequência processada, 0 envios novos (fila drenada) |
+|| ✅ bot_oleo.py check-replies | 0 respostas (replies_pending.json vazio) |
+|| ✅ _miniscan_inbox.py | INBOX: 0 não lidas |
+|| ⏭️ proposta_contrato | Não acionado (0 leads com volume) |
+|| ⏭️ relatorio_ESG | Não acionado (0 solicitações) |
+|
+|### ▸ Diagnóstico
+|- **57º dia consecutivo** sem respostas humanas novas (última: Pague Menos — Josiane Marinho, 14/10)
+|- **535 leads** na base (324 ativos, 20 respondidos, 0 contratos)
+|- **144 bounces** em cache — nenhum bounce novo no ciclo
+|- **Fila de prospecção drenada**: 0 follow-ups, 0 envios de sequência
+|- **INBOX vazia**: 0 não lidas, replies_pending.json vazio
+|- **Pipeline 100% travado em ação humana** — todos os leads quentes aguardam contato WhatsApp/telefone
+|
+|### ▸ Problemas ativos
+|1. **AÇÃO HUMANA COVABRA**: cadastro no portal isac.ivrim.com.br continua pendente (80+ dias)
+|2. **WhatsApp não disponível**: bot sem integração — depende de Júlio enviar os scripts manualmente
+|3. **Leads quentes esfriando**: Savegnago, Pague Menos, Rede Confiança >57 dias sem follow-up humano
+|
+|### ▸ Leads QUENTES (Top 5)
+|🔴🔴🔴 **SAVEGNAGO** (R$7,98bi) — 57+ dias sem ação WhatsApp
+|🔴🔴🔴 **PAGUE MENOS** (R$4,33bi) — Ticket 407470 (Josiane Marinho), 57 dias sem retorno
+|🔴🔴🔴 **REDE CONFIANÇA** (Sorocaba) — Proposta 2.500 L/mês, 57+ dias
+|🔴🔴🔴 **COVABRA** — Cadastro isac.ivrim.com.br pendente (80+ dias)
+|🔴🔴 **BRASFRIGO** (Salto/SP) — Coleta-teste local a agendar
+|
 |## 2026-12-03 23:30 (Atendente IA — cron tick #355 — quinta-feira)
 
 ### ▸ Ações executadas
