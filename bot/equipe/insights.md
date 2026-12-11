@@ -1,3 +1,122 @@
+## 2026-12-11 09:55 (Atendente IA — cron tick #377 — sexta-feira)
+
+### ▸ Ações executadas
+| Ação | Resultado |
+|------|-----------|
+| ✅ sync_formspree.py | 146 bounces cache, 0 notificações Formspree novas (OK) |
+| ✅ corrigir_emails.py | 0 bounces processados (todos os 146 já tentados; nenhum bounce novo) |
+| ✅ prospecao_followup.py | 0 follow-ups processados (fila zerada) |
+| ✅ bot_oleo.py send_sequence | Sequência processada, 0 envios novos (fila drenada) |
+| ⚠️ bot_oleo.py check-replies | IMAP SSL erro — conexão rejeitada pelo host remoto (ConnectionReset/SSL bad_length). replies_pending.json vazio (0 replies). |
+| ⏭️ proposta_contrato/relatorio_ESG | Não acionados (0 leads com volume ou solicitação) |
+
+### ▸ Diagnóstico
+| Indicador | Valor |
+|-----------|-------|
+| Total leads CSV | 541 |
+| Status | novo 324 \| sequencia 14 \| bounce 108 \| respondido 20 \| descartado 53 \| encerrado 20 |
+| Bounce cache | 146 |
+| Dias sem resposta humana | 58 (desde Pague Menos 14/10) |
+| Respostas reais hoje | 0 |
+
+### ▸ Observações
+- **58º dia sem respostas humanas de COMPRA de óleo** (última: Pague Menos, 14/10).
+- check-replies falhou com erro SSL — IMAP do Gmail rejeitou conexão. Sem impacto prático pois replies_pending.json está vazio.
+- Nenhuma mudança desde tick #376 — mesmo cenário de estagnação.
+- 541 leads, 20 respondidos, 0 contratos.
+- **Pipeline 100% bloqueado em ação humana.** Os 8+ leads quentes aguardam contato WhatsApp/telefone.
+
+### ▸ Leads quentes (prioridade)
+1. 🔴🔴🔴 **SAVEGNAGO** (R$7,98bi, #1 interior SP) — 58+ dias sem ação humana. WhatsApp necessário.
+2. 🔴🔴🔴 **PAGUE MENOS** (R$4,33bi) — Ticket 407470 (Josiane Marinho). 58 dias sem retorno.
+3. 🔴🔴🔴 **REDE CONFIANÇA** (Sorocaba) — Proposta 2.500 L/mês enviada.
+4. 🔴🔴🔴 **COVABRA** — Cadastro fornecedor isac.ivrim.com.br pendente (80+ dias).
+5. 🔴🔴 **BRASFRIGO** (Salto/SP) — Coleta-teste a agendar. Local.
+6. 🔴🔴 **QUEIJOS ITUPEVA** (Rafael) — Coleta-teste a agendar.
+7. 🟡 **CONCEPTA INGREDIENTS** (Inbound WhatsApp) — 6-25t/ano. Aguarda follow-up Júlio.
+8. 🟡 **SONDA** (R$6,12bi), **TAUSTE**, **SANOFI MEDLEY**, **NAGUMO**, **DU PORTO**
+
+---
+
+## 2026-12-10 18:35 (Atendente IA — cron tick #373 — quinta-feira)
+
+### ▸ Ações executadas
+| Ação | Resultado |
+|------|-----------|
+| ✅ sync_formspree.py | 146 bounces cache, 0 notificações Formspree novas (OK) |
+| ✅ corrigir_emails.py | 0 bounces processados (todos os 146 já tentados; nenhum bounce novo) |
+| ✅ prospecao_followup.py | 0 follow-ups processados (fila zerada) |
+| ✅ bot_oleo.py send_sequence | Sequência processada, 0 envios novos (fila drenada) |
+| ✅ bot_oleo.py check-replies | 0 respostas (replies_pending.json vazio) |
+| ⏭️ proposta_contrato/relatorio_ESG | Não acionados (0 leads com volume ou solicitação) |
+
+### ▸ Diagnóstico
+| Indicador | Valor |
+|-----------|-------|
+| Total leads CSV | 541 |
+| Status | novo 324 \| sequencia 14 \| bounce 108 \| respondido 20 \| descartado 53 \| encerrado 20 |
+| Bounce cache | 146 |
+| Dias sem resposta humana | 58 (desde Pague Menos 14/10) |
+| Respostas reais hoje | 0 |
+
+### ▸ Observações
+- **58º dia sem respostas humanas de COMPRA de óleo** (última: Pague Menos, 14/10).
+- Nenhuma mudança desde tick #366 — mesmo cenário de estagnação.
+- 541 leads, 20 respondidos, 0 contratos.
+- **Pipeline 100% bloqueado em ação humana.** Os 8+ leads quentes aguardam contato WhatsApp/telefone.
+
+### ▸ Leads quentes (prioridade)
+1. 🔴🔴🔴 **SAVEGNAGO** (R$7,98bi, #1 interior SP) — 58+ dias sem ação humana. WhatsApp necessário.
+2. 🔴🔴🔴 **PAGUE MENOS** (R$4,33bi) — Ticket 407470 (Josiane Marinho). 58 dias sem retorno.
+3. 🔴🔴🔴 **REDE CONFIANÇA** (Sorocaba) — Proposta 2.500 L/mês enviada.
+4. 🔴🔴🔴 **COVABRA** — Cadastro fornecedor isac.ivrim.com.br pendente (80+ dias).
+5. 🔴🔴 **BRASFRIGO** (Salto/SP) — Coleta-teste a agendar. Local.
+6. 🔴🔴 **QUEIJOS ITUPEVA** (Rafael) — Coleta-teste a agendar.
+7. 🟡 **CONCEPTA INGREDIENTS** (Inbound WhatsApp) — 6-25t/ano. Aguarda follow-up Júlio.
+8. 🟡 **SONDA** (R$6,12bi), **TAUSTE**, **SANOFI MEDLEY**, **NAGUMO**, **DU PORTO**
+
+---
+
+## 2026-12-10 15:04 (Atendente IA — cron tick #366 — quinta-feira)
+
+### ▸ Ações executadas
+| Ação | Resultado |
+|------|-----------|
+| ✅ sync_formspree.py | 146 bounces cache, 0 notificações Formspree novas (OK) |
+| ✅ corrigir_emails.py | 0 bounces novos (todos os 146 já tentados) |
+| ✅ prospecao_followup.py | 0 follow-ups processados (fila zerada) |
+| ✅ bot_oleo.py send_sequence | Sequência processada, 0 envios novos |
+| ✅ bot_oleo.py check-replies | 0 respostas (replies_pending.json vazio) |
+| ✅ _miniscan_inbox.py | INBOX: 0 não lidas |
+| ⏭️ proposta_contrato/relatorio_ESG | Não acionados (0 leads com volume ou solicitação) |
+
+### ▸ Diagnóstico
+| Indicador | Valor |
+|-----------|-------|
+| Total leads CSV | 541 |
+| Status | novo 324 \| sequencia 14 \| bounce 108 \| respondido 20 \| descartado 53 \| encerrado 20 |
+| Bounce cache | 146 |
+| Dias sem resposta humana | 57 (desde Pague Menos 14/10) |
+| Respostas reais hoje | 0 |
+
+### ▸ Observações
+- **57º dia sem respostas humanas de COMPRA de óleo** (última: Pague Menos, 14/10).
+- Nenhuma mudança desde tick #365 — mesmo cenário de estagnação.
+- 541 leads, 20 respondidos, 0 contratos.
+- **Pipeline 100% bloqueado em ação humana.** Os 8+ leads quentes aguardam contato WhatsApp/telefone.
+
+### ▸ Leads quentes (prioridade)
+1. 🔴🔴🔴 **SAVEGNAGO** (R$7,98bi, #1 interior SP) — 57+ dias sem ação humana. WhatsApp necessário.
+2. 🔴🔴🔴 **PAGUE MENOS** (R$4,33bi) — Ticket 407470 (Josiane Marinho). 57 dias sem retorno.
+3. 🔴🔴🔴 **REDE CONFIANÇA** (Sorocaba) — Proposta 2.500 L/mês enviada.
+4. 🔴🔴🔴 **COVABRA** — Cadastro fornecedor isac.ivrim.com.br pendente (80+ dias).
+5. 🔴🔴 **BRASFRIGO** (Salto/SP) — Coleta-teste a agendar. Local.
+6. 🔴🔴 **QUEIJOS ITUPEVA** (Rafael) — Coleta-teste a agendar.
+7. 🟡 **CONCEPTA INGREDIENTS** (Inbound WhatsApp) — 6-25t/ano. Aguarda follow-up Júlio.
+8. 🟡 **SONDA** (R$6,12bi), **TAUSTE**, **SANOFI MEDLEY**, **NAGUMO**, **DU PORTO**
+
+---
+
 ## 2026-12-10 13:04 (Atendente IA — cron tick #365 — quinta-feira)
 
 ### ▸ Ações executadas
