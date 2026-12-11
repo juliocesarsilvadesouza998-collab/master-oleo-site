@@ -1,172 +1,103 @@
 {
-  "atualizado_em": "2026-12-11T09:55-03:00",
-  "diagnostico": "541 leads, 20 respondidos (3,7%). 58º dia sem resposta humana nova. 324 leads 'novo' (59,9%). Bounce 108 (19,9%). Cold email saturou — 58+ dias sem retorno humano. PREÇO DE MERCADO ATUALIZADO: UCO subiu de R$1,70 para R$3,80/L (alta de 124% em 2026). Todos os templates foram corrigidos (estavam em R$1,00-2,50/L). Foco da semana: reativar 20 leads respondidos via WhatsApp + iniciar envio para 324 'novo' com preços atualizados.",
-  "melhoria_hoje": "11/12 09:55: (1) DESCOBERTA — baixados 4 PDFs de rede credenciada da Prefeitura de Tietê com 8.276 emails de supermercados/padarias/mercados de 9 cidades (Tietê, Cerquilho, Capivari, Itu, Sorocaba, Piracicaba, Tatui, Porto Feliz, Laranjal Paulista); (2) IMPORTADOS 8.248 novos leads para fila_prospeccao_extra.json (total: 8.720); (3) Site index.html atualizado — stats 8.700+ empresas mapeadas, cidades Tiete/Cerquilho/Capivari adicionadas.",
+  "atualizado_em": "2026-12-11T14:00:00-03:00",
   "leads": {
-    "total": 541,
+    "total": 547,
     "por_status": {
-      "novo": 324,
       "bounce": 108,
-      "descartado": 53,
+      "novo": 324,
       "respondido": 20,
-      "encerrado": 20,
-      "sequencia": 14
+      "descartado": 53,
+      "encerrado": 27,
+      "sequencia": 7,
+      "Jundiai/SP": 1,
+      "prospector_20261209": 1
     },
     "por_fonte": {
       "prospeccao": 169,
       "prospeccao-lote": 330,
       "prospeccao-fritas-2026-09-25": 11,
-      "prospector_20261202": 8,
       "prospeccao_desmoldante": 7,
-      "prospector_20261203": 2,
-      "prospector_20261209": 2,
-      "formspree": 2,
       "desmoldante": 1,
-      "resposta_email": 1
+      "formspree": 2,
+      "resposta_email": 1,
+      "prospector_20261202": 8,
+      "prospector_20261203": 2,
+      "SIF proprio) - fritura industrial continua - NICHO PRIORITARIO (oleo de fritura usado)": 1,
+      "Valinhos/SP": 1,
+      "prospector_20261209": 2,
+      "prospector_20261210": 6
     }
   },
   "respondidos": {
     "total": 20,
     "lista": [
       {
-        "empresa": "Sumerbol Supermercados LTDA",
-        "contato": "Sumerbol Supermercados",
-        "email": "atendimento@sumerbol.com.br",
-        "cidade": "Indaiatuba/SP",
-        "respondido_em": "",
-        "ultima_resposta": ""
-      },
-      {
-        "empresa": "GoodBom Supermercados LTDA",
-        "contato": "GoodBom Supermercados",
-        "email": "contato@goodbom.com.br",
-        "cidade": "Tatui/SP",
-        "respondido_em": "2026-10-14T08:34:12-03:00",
-        "ultima_resposta": ""
-      },
-      {
-        "empresa": "Covabra Supermercados LTDA",
-        "contato": "Covabra Supermercados",
-        "email": "sac@covabra.com.br",
-        "cidade": "Limeira/SP",
-        "respondido_em": "2026-10-14T08:34:24-03:00",
-        "ultima_resposta": ""
-      },
-      {
-        "empresa": "Supermercados Pague Menos SA",
-        "contato": "Supermercado Pague Menos",
-        "email": "falecom@supermercadospaguemenos.com.br",
-        "cidade": "Campinas/SP",
-        "respondido_em": "2026-10-14T16:08:19-0300",
-        "ultima_resposta": ""
-      },
-      {
-        "empresa": "Pimenta Verde Alimentos Ltda (Rede Frango Assado)",
-        "contato": "Rede Frango Assado",
-        "email": "sac@redefrangoassado.com.br",
-        "cidade": "Louveira/SP",
-        "respondido_em": "",
-        "ultima_resposta": ""
-      },
-      {
-        "empresa": "Rede Confianca Supermercados",
-        "contato": "Rede Confianca Supermercados",
-        "email": "social@confianca.com.br",
+        "empresa": "Du Porto Industria Alimenticia Ltda",
+        "contato": "",
+        "email": "sac@duporto.com.br",
         "cidade": "Sorocaba/SP",
-        "respondido_em": "",
+        "respondido_em": "2026-11-04T17:32:05-03:00",
         "ultima_resposta": ""
       },
       {
-        "empresa": "Andorinha Hiper Center Supermercados LTDA",
-        "contato": "Andorinha Hiper Center",
-        "email": "sugestoes@andorinhahiper.com.br",
-        "cidade": "Salto/SP",
-        "respondido_em": "",
-        "ultima_resposta": ""
+        "empresa": "Pastificio Selmi S/A",
+        "contato": "",
+        "email": "compras@selmi.com.br",
+        "cidade": "Sumare/SP",
+        "respondido_em": "2026-11-03T18:33:39-03:00",
+        "ultima_resposta": "SAC Selmi redirecionou para compras — proposta enviada | 30/11/2026: Julio ligou, nao deu certo - en"
       },
       {
-        "empresa": "Supermercados Dalben LTDA",
-        "contato": "Supermercados Dalben",
-        "email": "escutadalben@supermercadosdalben.com.br",
+        "empresa": "Pastificio Selmi S/A",
+        "contato": "",
+        "email": "sac@selmi.com.br",
         "cidade": "Campinas/SP",
-        "respondido_em": "",
-        "ultima_resposta": ""
+        "respondido_em": "2026-11-02T14:05:54+00:00",
+        "ultima_resposta": "SAC redirecionou para compras@selmi.com.br — lead transferido | 30/11/2026: Julio ligou, nao deu cer"
       },
       {
-        "empresa": "Queijos Itupeva",
-        "contato": "Queijos Itupeva",
-        "email": "rafaelgalvao@queijositupeva.com.br",
-        "cidade": "Itupeva/SP",
-        "respondido_em": "",
-        "ultima_resposta": ""
+        "empresa": "Oba Hortifruti SA",
+        "contato": "",
+        "email": "ouvidoria@redeoba.com.br",
+        "cidade": "Sumare/SP",
+        "respondido_em": "2026-10-30T11:34:57-03:00",
+        "ultima_resposta": "2026-10-30T11:34:57-03:00"
       },
       {
-        "empresa": "Betins Laticinios",
-        "contato": "Betins Laticinios",
-        "email": "betinslaticinios@gmail.com",
-        "cidade": "Piracicaba/SP",
-        "respondido_em": "2026-09-26T11:02:25-03:00",
-        "ultima_resposta": ""
+        "empresa": "Grupo Oba Hortifruti",
+        "contato": "",
+        "email": "atendimento@redeoba.com.br",
+        "cidade": "SP",
+        "respondido_em": "2026-10-30T11:34:57-03:00",
+        "ultima_resposta": "2026-10-30T11:34:57-03:00"
       },
       {
-        "empresa": "Cabanha Campestre 53",
-        "contato": "Cabanha Campestre 53",
-        "email": "cabanhacampestre53@gmail.com",
-        "cidade": "Campinas/SP",
-        "respondido_em": "",
-        "ultima_resposta": ""
+        "empresa": "Thermas de Sao Pedro Resort",
+        "contato": "",
+        "email": "reservas@saopedrothermasresort.com.br",
+        "cidade": "Sao Pedro/SP",
+        "respondido_em": "2026-10-30T11:32:20-03:00",
+        "ultima_resposta": "2026-09-14T12:43:44+00:00"
       },
       {
-        "empresa": "Grupo Muffato / Max Atacadista",
-        "contato": "Max Atacadista (Grupo Muffato)",
-        "email": "diretoria@muffato.com.br",
-        "cidade": "Campinas/SP",
-        "respondido_em": "",
-        "ultima_resposta": ""
+        "empresa": "Granol Industria, Comercio e Exportacao S/A",
+        "contato": "",
+        "email": "sac@granol.com.br",
+        "cidade": "Bebedouro/Osvaldo Cruz-SP (fabricas)",
+        "respondido_em": "2026-10-30T11:32:20-03:00",
+        "ultima_resposta": "2026-09-14T12:44:32+00:00"
       },
       {
-        "empresa": "Brasfrigo S/A",
-        "contato": "Brasfrigo",
-        "email": "sac@brasfrigo.com.br",
-        "cidade": "Salto/SP",
-        "respondido_em": "",
-        "ultima_resposta": ""
-      },
-      {
-        "empresa": "Supermercados Tauste S/A",
-        "contato": "Supermercados Tauste",
-        "email": "sac@tauste.com.br",
-        "cidade": "Campinas/SP",
-        "respondido_em": "2026-10-14T08:08:52-03:00",
-        "ultima_resposta": ""
-      },
-      {
-        "empresa": "Sonda Supermercados Exp. (R$ 6,12 bi, ABRAS 2026)",
-        "contato": "Sonda Supermercados",
-        "email": "sac@sonda.com.br",
-        "cidade": "Sao Paulo/SP",
-        "respondido_em": "2026-09-29T20:24:50-03:00",
-        "ultima_resposta": ""
-      },
-      {
-        "empresa": "Supermercados Nagumo",
-        "contato": "Supermercados Nagumo",
-        "email": "relacionamento@nagumo.com.br",
-        "cidade": "Guarulhos/SP",
-        "respondido_em": "",
-        "ultima_resposta": ""
-      },
-      {
-        "empresa": "ICT Farmaceutica",
-        "contato": "ICT Farmaceutica",
-        "email": "suporte@ictfarmaceutica.com.br",
-        "cidade": "Votorantim/SP",
-        "respondido_em": "2026-10-28T09:33:32-03:00",
-        "ultima_resposta": ""
+        "empresa": "Mococa S/A Produtos Alimenticios",
+        "contato": "",
+        "email": "sac@mococa.com.br",
+        "cidade": "Mococa/SP",
+        "respondido_em": "2026-10-30T11:32:20-03:00",
+        "ultima_resposta": "2026-09-14T12:49:47+00:00"
       },
       {
         "empresa": "Sanofi Medley",
-        "contato": "Sanofi Medley",
+        "contato": "",
         "email": "sac.brasil@sanofi.com",
         "cidade": "Hortolandia/SP",
         "respondido_em": "2026-10-30T10:53:20-03:00",
@@ -174,20 +105,104 @@
       },
       {
         "empresa": "Artema Pre Moldados",
-        "contato": "Artema Pre Moldados",
+        "contato": "",
         "email": "contato@artemapremoldados.com.br",
         "cidade": "",
         "respondido_em": "2026-10-28T14:43:09-03:00",
         "ultima_resposta": "2026-10-28T14:42:31-03:00"
       },
       {
-        "empresa": "Du Porto Industria Alimenticia Ltda",
-        "contato": "Du Porto",
-        "email": "sac@duporto.com.br",
-        "cidade": "Sorocaba/SP",
-        "respondido_em": "2026-11-04T17:32:05-03:00",
+        "empresa": "ICT Farmaceutica",
+        "contato": "",
+        "email": "suporte@ictfarmaceutica.com.br",
+        "cidade": "Votorantim/SP",
+        "respondido_em": "2026-10-28T09:33:32-03:00",
+        "ultima_resposta": ""
+      },
+      {
+        "empresa": "Supermercados Nagumo (Mixter Atacado e Varejo - rede regional SP)",
+        "contato": "",
+        "email": "relacionamento@nagumo.com.br",
+        "cidade": "Guarulhos/SP (lojas na RM SP e interior)",
+        "respondido_em": "2026-10-14T18:35:24-0300",
+        "ultima_resposta": "SAC Nagumo registrou caso Salesforce 00143542 em 14/10/2026 (auto-ack: 'recebemos seu caso'). Propos"
+      },
+      {
+        "empresa": "Supermercados Pague Menos SA",
+        "contato": "",
+        "email": "falecom@supermercadospaguemenos.com.br",
+        "cidade": "Campinas/SP",
+        "respondido_em": "2026-10-14T16:08:19-0300",
+        "ultima_resposta": ""
+      },
+      {
+        "empresa": "Savegnago Supermercados",
+        "contato": "",
+        "email": "atendimento@savegnago.com.br",
+        "cidade": "Interior de SP (rede; unidades na regiao)",
+        "respondido_em": "2026-10-14T08:57:39.791021-03:00",
+        "ultima_resposta": "WHATSAPP ATIVO: assistente virtual + atendente humano Pâmela (protocolo 00136403). Proposta de colet"
+      },
+      {
+        "empresa": "Paulistao Atacadista (Grupo Savegnago)",
+        "contato": "",
+        "email": "atendimento@paulistaoatacadista.com.br",
+        "cidade": "Interior SP - grupo Savegnago",
+        "respondido_em": "2026-10-14T08:57:39.791021-03:00",
+        "ultima_resposta": "WHATSAPP ATIVO: assistente virtual + atendente humano Pâmela (protocolo 00136403). Proposta de colet"
+      },
+      {
+        "empresa": "Covabra Supermercados LTDA",
+        "contato": "",
+        "email": "sac@covabra.com.br",
+        "cidade": "Limeira/SP",
+        "respondido_em": "2026-10-14T08:34:24-03:00",
+        "ultima_resposta": ""
+      },
+      {
+        "empresa": "GoodBom Supermercados LTDA",
+        "contato": "",
+        "email": "contato@goodbom.com.br",
+        "cidade": "Tatui/SP",
+        "respondido_em": "2026-10-14T08:34:12-03:00",
+        "ultima_resposta": ""
+      },
+      {
+        "empresa": "Supermercados Tauste S/A",
+        "contato": "",
+        "email": "sac@tauste.com.br",
+        "cidade": "Campinas/SP",
+        "respondido_em": "2026-10-14T08:08:52-03:00",
+        "ultima_resposta": ""
+      },
+      {
+        "empresa": "Sonda Supermercados Exp. (R$ 6,12 bi, ABRAS 2026)",
+        "contato": "",
+        "email": "sac@sonda.com.br",
+        "cidade": "Sao Paulo/SP",
+        "respondido_em": "2026-09-29T20:24:50-03:00",
+        "ultima_resposta": ""
+      },
+      {
+        "empresa": "Betins Laticinios",
+        "contato": "",
+        "email": "betinslaticinios@gmail.com",
+        "cidade": "Piracicaba/SP (Artemis)",
+        "respondido_em": "2026-09-26T11:02:25-03:00",
         "ultima_resposta": ""
       }
     ]
-  }
+  },
+  "bounces_cache": 106,
+  "bounces_limpos": true,
+  "bounces_orphans_removed": 42,
+  "prospeccao_lote_enviados": 467,
+  "sequencia_ativa": true,
+  "ultima_execucao": "2026-12-11T14:00:00-03:00",
+  "melhorias_do_dia": [
+    "bounces.json limpo: 42 orphans removidos (148 → 106)",
+    "Site (industrias.html): +521 → +547 empresas",
+    "Script clean_bounces.py criado e executado",
+    "Script validar_mx_fila_extra.py criado (valida MX dos 8.726 leads da fila_extra)"
+  ]
 }
